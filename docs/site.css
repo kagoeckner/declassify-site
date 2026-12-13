@@ -33,11 +33,11 @@ nav a, summary, footer a { padding-block: .55rem }
 .hero { background: var(--navy); color: white }
 .hero .wrap, section { padding-block: clamp(2.35rem, 5.4vw, 4.75rem) }
 .label, figcaption, dt { font-weight: 730; letter-spacing: .12em; text-transform: uppercase; font-size: .79rem; color: var(--link) }
-.hero .label { color: var(--gold) }
+.hero h1 { margin-top: 0 }
 h1, h2 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.09; margin-block: .85rem 1.2rem; letter-spacing: -.025em; font-weight: 500; text-wrap: balance }
 h1 { font-size: clamp(1.9rem, 4.3vw, 3.85rem); overflow-wrap: anywhere }
 h2 { color: var(--navy); font-size: clamp(1.85rem, 3.5vw, 2.65rem) }
-.lead { color: #e2edf6; font-size: 1.17rem; max-width: 45ch }
+.lead { color: #e2edf6; font-size: 1.17rem; max-width: 45ch; text-wrap: pretty }
 .actions { margin-top: 1.6rem; gap: .8rem }
 .button { text-decoration: none; padding: .75rem 1.1rem; border: 1px solid transparent; font-weight: 680; border-radius: .28rem; line-height: 1.4; gap: .65rem }
 .button span { font-size: .72em; letter-spacing: .05em; border-left: 1px solid; padding-left: .6rem }
@@ -74,6 +74,34 @@ footer { padding-block: 1.1rem }
   header { flex-direction: column; align-items: start; gap: .2rem; padding-bottom: .5rem }
   .actions { align-items: stretch; flex-direction: column }
   .button { justify-content: center }
+}
+.home-header { justify-content: flex-start; column-gap: 2rem }
+.home-header nav { margin-left: auto }
+.login { padding: .66rem 1.3rem; justify-content: center }
+.access { padding-block: clamp(2rem, 4vw, 3.5rem) }
+.access h2 { margin-block: 0 .65rem }
+.requests { grid-template-columns: 1fr 1fr; gap: 2.4rem; align-items: start; margin-block: 1.75rem }
+.requests h3 { color: var(--navy); margin-bottom: .4rem }
+.requests p { max-width: 51ch }
+.requests summary { list-style: none }
+.requests summary::-webkit-details-marker { display: none }
+.requests summary::after { content: ""; width: .48rem; height: .48rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.1rem) rotate(45deg); margin-left: .25rem }
+.requests details[open] summary::after { transform: translateY(.1rem) rotate(225deg) }
+.instructions { margin-top: .85rem; padding: 1.1rem; background: white; border: 1px solid var(--line); border-radius: .25rem }
+.draft { border-left: 3px solid var(--gold); padding-left: .85rem; margin-top: .8rem }
+.copy { color: var(--link); font: inherit; font-weight: 650; padding: .5rem 0; background: transparent; border: 0; text-decoration: underline; text-underline-offset: .19em; cursor: pointer }
+.instructions [role="status"] { display: block; font-size: .94rem }
+.repo-links { display: flex; flex-wrap: wrap; gap: .7rem 2rem; border-top: 1px solid var(--line); padding-top: 1.3rem; font-weight: 600 }
+@media (max-width: 46rem) {
+  .home-header { display: grid; grid-template-columns: 1fr auto; gap: .5rem; padding-bottom: .5rem; align-items: center }
+  .home-header nav { grid-area: 2 / 1 / 3 / 3; margin-left: 0; gap: clamp(.85rem, 6vw, 2rem); font-size: .93rem }
+  .home-header .login { grid-area: 1 / 2; padding: .6rem .8rem }
+  .requests { grid-template-columns: 1fr; gap: 1.7rem }
+}
+@media (max-width: 23rem) {
+  .home-header .brand { font-size: 1.17rem; gap: .35rem }
+  .home-header .brand img { width: 33px; height: 33px }
+  .home-header .login, .requests summary { font-size: .93rem; padding: .7rem }
 }
 .reading { width: min(42rem, 90%); margin-inline: auto; padding-block: 2rem 4rem; font-size: 1.1rem; line-height: 1.7 }
 .reading h1 { font-size: clamp(1.85rem, 7vw, 3.2rem); color: var(--navy) }

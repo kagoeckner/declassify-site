@@ -4,25 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="description" content="A cloud prototype for government records declassification. See how a reviewer checks an AI draft against the original record and documents a recommendation.">
-  <title>declassify · Government records review</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Help reviewers work through government records sooner and document their decisions in support of transparency and accountability.">
+  <title>declassify · Faster review of government records</title>
+  <script src="access.js" defer></script>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap">
+  <header class="wrap home-header">
     <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
-    <nav aria-label="Project"><a href="#materials">Paper and slides</a><a href="#deployment">Deployment</a></nav>
+    <nav aria-label="Project">
+      <a href="#materials">Paper and slides</a>
+      <a href="#deployment">Request access</a>
+    </nav>
+    <a class="button navy login" id="login" href="#sign-in">Log in</a>
   </header>
   <main id="main">
     <div class="hero">
       <div class="wrap pair">
         <div>
-          <p class="label">Cloud computing project</p>
-          <h1>Government records declassification</h1>
-          <p class="lead">Reviewers need to explain why they recommend a decision. This workspace keeps the original passage, an AI draft and the reviewer’s reasoning together.</p>
+          <h1>Declassify government records sooner</h1>
+          <p class="lead">Government transparency and accountability depend on timely access to records. AI helps reviewers find key passages so they can focus on what still needs protection and explain their recommendations.</p>
           <div class="actions">
             <a class="button gold" href="government-records-overview.pdf">View presentation <span>PDF</span></a>
             <a class="button outline" href="#deployment">Review deployment</a>
@@ -30,15 +34,53 @@
         </div>
         <figure>
           <figcaption>Review example <span>Fictional record</span></figcaption>
-          <blockquote>“The team <mark>plans to send</mark> the final report by 14 May.”</blockquote>
+          <blockquote>“The board published its findings on 14 May <mark>without the appendix</mark>.”</blockquote>
           <dl>
-            <dt>AI draft</dt>
-            <dd>The team sent the report on 14 May.</dd>
+            <dt>Review question</dt>
+            <dd>Can we recommend declassifying the entire report?</dd>
             <dt>Reviewer’s note</dt>
-            <dd>14 May was the target. I’d need a delivery receipt to confirm when the report went out.</dd>
+            <dd>I checked the public report. I recommend declassifying the matching passages and reviewing the appendix separately.</dd>
           </dl>
         </figure>
       </div>
+    </div>
+    <div class="tint">
+      <section class="wrap access" id="deployment" aria-labelledby="access">
+        <h2 id="access">Project access</h2>
+        <p id="sign-in" tabindex="-1"><strong>Already invited?</strong> Open the private sign-in link in your demo invitation and use your assigned account during the scheduled session.</p>
+        <div class="pair requests">
+          <div>
+            <h3>Try the workspace</h3>
+            <p>Use a demo account to review a fictional record, check an AI draft and save a recommendation.</p>
+            <details>
+              <summary class="button navy">Request a demo account</summary>
+              <div class="instructions">
+                <p>Send this message privately to the person who shared the project. Include a contact email so they can arrange a time.</p>
+                <p class="draft">I’d like a demo account for declassify. Could we schedule a session?</p>
+                <button type="button" class="copy" hidden>Copy request</button>
+                <span role="status"></span>
+              </div>
+            </details>
+          </div>
+          <div>
+            <h3>Review the private repository</h3>
+            <p>Inspect the application code, backend, deployment configuration and test results on GitHub.</p>
+            <details>
+              <summary class="button navy">Request repository access</summary>
+              <div class="instructions">
+                <p>Send this message privately to the person who shared the project. Add your GitHub username and the purpose of your review.</p>
+                <p class="draft">I’d like to review the private declassify repository. My GitHub username is ___ and my reason for review is ___.</p>
+                <button type="button" class="copy" hidden>Copy request</button>
+                <span role="status"></span>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="repo-links">
+          <a rel="noreferrer" href="https://github.com/kagoeckner/declassify-site">Public site repository</a>
+          <a rel="noreferrer" href="https://github.com/kagoeckner/declassify">Private repository for invited reviewers</a>
+        </div>
+      </section>
     </div>
     <section class="wrap materials" id="materials" aria-labelledby="read">
       <p class="label">Paper and slides</p>
@@ -57,20 +99,6 @@
         </article>
       </div>
     </section>
-    <div class="tint">
-      <section class="wrap" id="deployment" aria-labelledby="access">
-        <p class="label">Review deployment</p>
-        <h2 id="access">Project and demo access</h2>
-        <p>GitHub Pages serves this overview. The private repository includes the web application, backend, deployment instructions and test results. A demo account lets you try the workspace during a scheduled session. Each requires a separate invitation.</p>
-        <div class="actions">
-          <a class="button navy" rel="noreferrer" href="https://github.com/kagoeckner/declassify-site">Public site repository</a>
-        </div>
-        <details>
-          <summary>Already invited to the private repository?</summary>
-          <p>Accept the invitation and sign in to GitHub with the invited account to <a rel="noreferrer" href="https://github.com/kagoeckner/declassify">open the private repository</a>. GitHub hides this page from other accounts.</p>
-        </details>
-      </section>
-    </div>
   </main>
   <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
 </body>
