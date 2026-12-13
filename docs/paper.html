@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="A cloud workspace for checking sources and documenting decisions. Read the full public paper, including the review example, tests and limitations.">
+  <title>Government Records Declassification · Public paper · declassify</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
+    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Deployment</a></nav>
+  </header>
+  <main class="reading" id="main">
+    <p class="label">Public edition</p>
+    <h1>Government Records Declassification</h1>
+    <p>A cloud workspace for checking sources and documenting decisions</p>
+    <p>By Kyle GW · <a href="government-records-review.pdf">Read the paper as a PDF (2 pages)</a></p>
+
+    <h2>Abstract</h2>
+    <p>When a government record comes up for declassification review, the person reading it needs to explain what the record supports and what still needs checking. I built a cloud prototype that keeps the original passage, a draft answer and the reviewer’s reasoning together. A reviewer can ask a question, compare the answer with the source and return to the same work later. This paper uses a fictional example to show why a plausible answer can still leave an important question open.</p>
+    <p><strong>Index terms</strong> — Cloud computing, document review, declassification, human judgment.</p>
+
+    <h2>I. Why I built it</h2>
+    <p>I started with a simple question. If I picked up a review a week after putting it down, could I still tell why I had made a recommendation? A one-line answer might remind me of my conclusion. It would tell me very little about how I got there.</p>
+    <p>That matters when a reviewer has to work through older records on a schedule. A date in a file might describe a plan, a deadline or an event that actually took place. The distinction can disappear when someone copies a single sentence into a separate set of notes.</p>
+    <p>My first version was a browser exercise about how a person should evaluate a proposed decision. I wanted the next version to let a reviewer sign in from another computer and continue the work with the relevant passage still in view.</p>
+    <p>The paper was optional. I wrote it to work through the choices I made while building the prototype and to have something I could refer back to when discussing the project later.</p>
+
+    <h2>II. One question, two dates</h2>
+    <p>Consider a fictional file about a footbridge. A work order calls for repairs to finish by June 18. A June 20 inspection note says that the repairs are complete and the gate will stay closed pending a final check.</p>
+    <p>Suppose I ask, “When did the bridge reopen?” A draft might offer June 18. That date appears in the file, so a search would find a match. The work order only gives the contractor a target for finishing the repairs.</p>
+    <p>June 20 is a tempting second answer. But the inspection note tells me the gate was still closed. I would record that the file does not establish a reopening date and look for a later notice confirming when people could use the bridge.</p>
+    <p>In a declassification review, a date like this might matter if the guidance calls for another look after an event takes place. I would need evidence that the event occurred before relying on that condition. The reviewer would still need to consider the whole record and explain the recommendation.</p>
+
+    <h2>III. Keeping the source in view</h2>
+    <p>The workspace gives the reviewer a queue of records. In a preview, the reviewer can read a document and ask a question before taking on the assignment. The answer comes with the passages selected for that question. A reviewer can open them and read the surrounding text.</p>
+    <p>I kept the reviewer’s explanation separate from the conversation. In the bridge example, I would want the next reader to see why neither date answered the question, even if the draft sounded convincing. I would also want that reader to know exactly which document to look for next. Figure 1 shows the three steps I had in mind.</p>
+    <figure>
+      <ol>
+        <li><strong>Read the record.</strong> Ask a narrow question. Find the relevant passage.</li>
+        <li><strong>Check the draft.</strong> Compare the answer with the original wording.</li>
+        <li><strong>Explain the finding.</strong> Record the reason and what still needs checking.</li>
+      </ol>
+      <figcaption>Figure 1. <span>The reviewer checks the source before deciding what to recommend.</span></figcaption>
+    </figure>
+
+    <h2>IV. Why use the cloud?</h2>
+    <p>A browser can display a document on its own. The harder part is letting a person change computers and pick up the same review without sending copies of the record and notes back and forth.</p>
+    <p>The cloud service keeps a reviewer’s work with the account. When a reviewer asks a factual question, the application selects passages from records the reviewer can read. A language model uses those passages to draft a reply. The application keeps the result with the source so the reviewer can reopen it later.</p>
+    <p>Retrieving that reply is different from asking the model the same question twice. The second answer could change. To understand an earlier recommendation, I need to see the answer that was available at the time.</p>
+    <p>Some questions are simpler. If I ask how many records are in my queue, the application can count them directly. Using a model to estimate the answer would add work and give it a chance to get an exact count wrong.</p>
+
+    <h2>V. What I checked</h2>
+    <p>I tried the workflow with separate administrator and reviewer accounts. The reviewer asked a question and signed out. After restarting the application, I signed back in and compared the saved answer with the original. The text matched.</p>
+    <p>I also checked what happened when access ended. The administrator revoked the test account while a reviewer’s session was open. The reviewer could no longer retrieve the answer or sign in again.</p>
+    <p>The most useful check was reading the source. In one exercise, a model identified the subject of a record but skipped a distinction between what was planned and what the available material confirmed. The answer helped me find my bearings. I still had to read the passage to understand what I could reasonably conclude.</p>
+    <p>Table I separates these observations. A successful sign-in and an accurate reading of a document are two different things to test.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Prototype checks">
+      <table>
+        <caption>Table I. What the checks on the cloud prototype established</caption>
+        <thead>
+          <tr>
+            <th scope="col">Check</th>
+            <th scope="col">Observed result</th>
+            <th scope="col">Limit of the result</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Return to a record</th>
+            <td>A reviewer retrieved the same answer after the application restarted.</td>
+            <td>This did not test recovery after the loss of the underlying storage.</td>
+          </tr>
+          <tr>
+            <th scope="row">End access</th>
+            <td>Revocation blocked both an open session and a new sign-in.</td>
+            <td>The check covered a test account and the actions exercised.</td>
+          </tr>
+          <tr>
+            <th scope="row">Check an answer</th>
+            <td>One draft identified the subject but missed a qualification in the record.</td>
+            <td>A useful summary can still leave a material detail unresolved.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>VI. Other uses</h2>
+    <p><strong>Procurement records.</strong> A records officer might need a contract closeout date to apply a retention schedule. If a file contains a final invoice but no signed closeout notice, the reviewer could flag the missing notice and explain why the date remains open.</p>
+    <p><strong>Legal discovery.</strong> Two emails might give different delivery dates for the same order. A reviewer could save both passages with a note explaining the discrepancy for counsel to consider.</p>
+    <p>Both are proposals. Each would need its own review rules and permissions.</p>
+
+    <h2>VII. What remains open</h2>
+    <p>I tested the prototype with fictional records. I have yet to measure whether it saves time or improves the quality of recommendations. A useful next step would be to compare reviews of unfamiliar files with and without model assistance.</p>
+    <p>I would track missed qualifications as well as time. A faster review would mean little to me if another reader had to reopen the file to reconstruct the decision. The practical test is whether that reader can find the source and follow the reasoning.</p>
+
+    <h2>Author’s note</h2>
+    <p>I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the project materials. Reviewers remain responsible for checking sources and explaining their recommendations.</p>
+  </main>
+  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

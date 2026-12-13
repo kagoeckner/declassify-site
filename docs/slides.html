@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Read the eight-slide presentation on government records declassification, including text descriptions of the review process and cloud workspace.">
+  <title>Government records declassification · Presentation outline · declassify</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
+    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Deployment</a></nav>
+  </header>
+  <main class="reading" id="main">
+    <p class="label">Presentation outline</p>
+    <h1>Government records declassification</h1>
+    <p>This outline includes the text and diagrams from all eight slides. <a href="government-records-overview.pdf">View the presentation (PDF)</a>.</p>
+
+    <h2 id="slide-1">Slide 1 · A cloud workspace for review</h2>
+    <p>An analyst can ask a question, compare an AI draft with the record and explain a recommendation in their own words.</p>
+    <p>This is a prototype using fictional records. The reviewer works through three questions in order.</p>
+    <ol>
+      <li><strong>Record</strong> — What does the source say?</li>
+      <li><strong>Check</strong> — What can I verify?</li>
+      <li><strong>Recommendation</strong> — What should happen next?</li>
+    </ol>
+
+    <h2 id="slide-2">Slide 2 · What does the date actually tell us?</h2>
+    <p>A reviewer needs to establish when a report was sent. The file contains a planning note.</p>
+    <dl>
+      <dt>Planning note, 8 May</dt>
+      <dd>“The team <strong>plans to send</strong> the final report by 14 May.”</dd>
+      <dt>A possible AI draft</dt>
+      <dd>“The team sent the report on 14 May.”</dd>
+      <dt>The reviewer’s finding</dt>
+      <dd>The team planned to send it by 14 May. The actual date is still unknown.</dd>
+    </dl>
+    <p>The note gives a target date. The file contains no delivery receipt. The words “plans to” change what a reviewer can reasonably conclude.</p>
+
+    <h2 id="slide-3">Slide 3 · How a reviewer builds a recommendation</h2>
+    <p>In a declassification review, the analyst checks the source and explains what still needs verification.</p>
+    <ol>
+      <li><strong>Open a record.</strong> Read the assigned record. Identify the passages that bear on the question under review.</li>
+      <li><strong>Ask a question.</strong> Ask the assistant a narrow question. Open the passages that informed its reply.</li>
+      <li><strong>Check the answer.</strong> Compare the draft with the original wording. Identify what the source leaves unresolved.</li>
+      <li><strong>Explain the next step.</strong> Record a recommendation, the supporting passage and any evidence still needed.</li>
+    </ol>
+
+    <h2 id="slide-4">Slide 4 · Why use a shared workspace?</h2>
+    <p>A reviewer can return from another browser and recover the conversation with its source.</p>
+    <p>The diagram follows a question from the reviewer to the cloud workspace. The workspace handles both the AI request and the saved conversation.</p>
+    <ol>
+      <li><strong>Reviewer.</strong> Sign in and ask about a record.</li>
+      <li><strong>Cloud workspace.</strong> Check access and select the relevant source passages.
+        <ul>
+          <li><strong>AI assistance.</strong> Draft a reply using the selected passages.</li>
+          <li><strong>Saved work.</strong> Keep the reply and source with the reviewer’s account.</li>
+        </ul>
+      </li>
+    </ol>
+    <p>Reopening a saved conversation retrieves the original reply without asking the model again.</p>
+
+    <h2 id="slide-5">Slide 5 · What should the next reviewer see?</h2>
+    <p>The planning note gives the next reviewer a starting point. The rationale explains what to verify.</p>
+    <dl>
+      <dt>Question</dt>
+      <dd>When did the team send the final report?</dd>
+      <dt>Source</dt>
+      <dd>Planning note, 8 May. The team planned to send the report by 14 May.</dd>
+      <dt>Finding</dt>
+      <dd>The file does not establish when the team sent the report.</dd>
+      <dt>Recommendation</dt>
+      <dd>Request a delivery receipt before relying on the date.</dd>
+    </dl>
+    <p>A later reviewer can see which source to open and why the date remains unresolved.</p>
+
+    <h2 id="slide-6">Slide 6 · How the prototype was tested</h2>
+    <p>The tests used separate administrator and reviewer accounts with fictional records.</p>
+    <dl>
+      <dt>Read a source</dt>
+      <dd>A reviewer asked about a record from its preview, opened the supporting passage and compared it with the model’s answer.</dd>
+      <dt>Return to saved work</dt>
+      <dd>In a separate test, the reviewer signed in after an application restart and retrieved the original answer.</dd>
+      <dt>End account access</dt>
+      <dd>After the administrator revoked access, the open session could no longer retrieve the conversation. A new sign-in also failed.</dd>
+    </dl>
+    <p>These checks tested access and persistence. Model accuracy needs its own evaluation.</p>
+
+    <h2 id="slide-7">Slide 7 · Where else could this approach help?</h2>
+    <p>Other reviewers also need to show how a particular passage supports a finding.</p>
+    <h3>Government procurement</h3>
+    <p>In a purchase file, an invoice lists 12 units. The receiving report accounts for only 10. A records reviewer could flag the discrepancy and ask for the remaining delivery documents.</p>
+    <h3>Legal discovery</h3>
+    <p>In the correspondence, two emails describe different dates for the same contract change. A reviewer could save both passages and ask counsel to assess their relevance.</p>
+    <p>Both examples would require new review criteria, permissions and approval steps.</p>
+
+    <h2 id="slide-8">Slide 8 · What would a pilot need to establish?</h2>
+    <p>A pilot would need to test the quality of the review as well as the operation of the software.</p>
+    <dl>
+      <dt>Accuracy</dt>
+      <dd>Compare answers with records that reviewers have checked independently. Track missed qualifications and unsupported claims.</dd>
+      <dt>Usefulness</dt>
+      <dd>Measure time spent reviewing and correcting drafts. Compare that with the time needed to review the same task without assistance.</dd>
+      <dt>Readiness</dt>
+      <dd>Use fictional cases to test permissions, handoffs and recovery. Confirm who can make each decision before expanding the pilot.</dd>
+    </dl>
+    <p>The analyst explains the recommendation. The responsible authority makes the decision.</p>
+  </main>
+  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

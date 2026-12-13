@@ -75,3 +75,24 @@ footer { padding-block: 1.1rem }
   .actions { align-items: stretch; flex-direction: column }
   .button { justify-content: center }
 }
+.reading { width: min(42rem, 90%); margin-inline: auto; padding-block: 2rem 4rem; font-size: 1.1rem; line-height: 1.7 }
+.reading h1 { font-size: clamp(1.85rem, 7vw, 3.2rem); color: var(--navy) }
+.reading h2 { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.2; margin: 2.3rem 0 .65rem; padding-top: 1.6rem; border-top: 1px solid var(--line) }
+.reading h3 { margin-top: 1.35rem; color: var(--navy) }
+.reading p, .reading li, .reading dd { margin-block: 0 1rem }
+.reading ol, .reading ul { padding-left: 1.45rem }
+.reading dl, .reading figure { padding: 1.2rem; background: var(--tint); margin-block: 1.5rem }
+.reading dt:first-child, .reading ol:first-child { margin-top: 0 }
+.reading figcaption, .reading caption { text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--navy); text-align: left; font-weight: 650 }
+.reading .table-scroll { overflow-x: auto; margin: 1.25rem 0 }
+.reading table { border-collapse: collapse; width: 100%; min-width: 32rem; line-height: 1.45; font-size: 1rem }
+.reading caption { padding-bottom: .7rem }
+.reading th, .reading td { text-align: left; vertical-align: top; border: 1px solid var(--line); padding: .65rem }
+.reading th { background: var(--tint); color: var(--navy) }
+.reading thead th { background: var(--navy); color: white }
+@media print {
+  .skip, nav, footer { display: none }
+  .reading { width: 100%; font-size: 11pt }
+  .reading h2, .reading h3, .reading dt { break-after: avoid }
+  .reading tr, .reading figure { break-inside: avoid }
+}
