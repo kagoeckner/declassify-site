@@ -5,112 +5,175 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="description" content="Read the eight-slide presentation on reviewing government records for public release, including text descriptions of the review process and cloud workspace.">
-  <title>Reviewing Government Records for Public Release · Presentation outline · Public Release Review</title>
+  <meta name="description" content="Read the 14-slide technical presentation on AI-assisted review of government records for public release. The outline includes text descriptions of the diagrams and test results.">
+  <title>Reviewing Government Records for Public Release · Technical presentation · declassify</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">Public Release Review</a>
-    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Repositories</a></nav>
+    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
   </header>
   <main class="reading" id="main">
-    <p class="label">Presentation outline</p>
+    <p class="label">CSC 510 · Fundamentals of Cloud Computing</p>
     <h1>Reviewing Government Records for Public Release</h1>
-    <p>This outline includes the text and diagrams from all eight slides. <a href="government-records-overview.pdf">View the presentation (PDF)</a>.</p>
+    <p>This outline includes the text and diagrams from all 14 slides. <a href="government-records-overview.pdf">View the presentation (PDF)</a>.</p>
 
-    <h2 id="slide-1">Slide 1 · A cloud workspace for review</h2>
-    <p>People need reliable information about how government works. Reviewers can check an AI draft against the original record and explain what they recommend releasing.</p>
-    <p>This is a prototype using fictional records. The reviewer works through three questions in order.</p>
+    <h2 id="slide-1">Slide 1 · AI-assisted review in the cloud</h2>
+    <p>If I return to a review after the application restarts, can I still see the exact AI draft and the passage behind my recommendation?</p>
+    <p>A prototype using fictional records. The diagram follows a question through three steps.</p>
     <ol>
-      <li><strong>Record</strong> — What does the source say?</li>
-      <li><strong>Check</strong> — What can I verify?</li>
-      <li><strong>Recommendation</strong> — What should happen next?</li>
+      <li><strong>Ask a question</strong> Start with a record.</li>
+      <li><strong>Check the draft</strong> Read it against the record.</li>
+      <li><strong>Reopen the work</strong> Retrieve the saved reply.</li>
     </ol>
-
-    <h2 id="slide-2">Slide 2 · What does the date actually tell us?</h2>
-    <p>A reviewer preparing a public timeline needs to know when a report was sent. The file contains a planning note.</p>
+    <h2 id="slide-2">Slide 2 · Why the reviewer needs the original passage</h2>
+    <p>For AI 504, my ethics class, I built a browser exercise about when a reviewer should trust an AI suggestion.</p>
+    <h3>A fictional repair file</h3>
     <dl>
-      <dt>Planning note, 8 May</dt>
-      <dd>“The team <strong>plans to send</strong> the final report by 14 May.”</dd>
+      <dt>Work order</dt>
+      <dd>The contractor plans to finish the footbridge repairs by June 18.</dd>
+      <dt>Inspection note · June 20</dt>
+      <dd>The repairs are complete. The gate will stay closed until a final check.</dd>
+    </dl>
+    <h3>When did the bridge reopen?</h3>
+    <dl>
       <dt>A possible AI draft</dt>
-      <dd>“The team sent the report on 14 May.”</dd>
-      <dt>The reviewer’s finding</dt>
-      <dd>The team planned to send it by 14 May. The actual date is still unknown.</dd>
+      <dd>“The bridge reopened on June 18.” The date appears in the file.</dd>
+      <dt>Reviewer’s finding</dt>
+      <dd>June 18 was a target. The inspection two days later still found the gate closed.</dd>
     </dl>
-    <p>The note gives a target date. The file contains no delivery receipt. The words “plans to” change what a reviewer can reasonably conclude.</p>
-
-    <h2 id="slide-3">Slide 3 · How a reviewer builds a recommendation</h2>
-    <p>Before recommending public release, the reviewer checks the source and explains what still needs verification.</p>
-    <ol>
-      <li><strong>Open a record.</strong> Read the assigned record. Identify the passages that bear on the question under review.</li>
-      <li><strong>Ask a question.</strong> Ask the assistant a narrow question. Open the passages that informed its reply.</li>
-      <li><strong>Check the answer.</strong> Compare the draft with the original wording. Identify what the source leaves unresolved.</li>
-      <li><strong>Explain the next step.</strong> Record a recommendation, the supporting passage and any evidence still needed.</li>
-    </ol>
-
-    <h2 id="slide-4">Slide 4 · Why use a shared workspace?</h2>
-    <p>A reviewer can return from another browser and recover the conversation with its source.</p>
-    <p>The diagram follows a question from the reviewer to the cloud workspace. The workspace handles both the AI request and the saved conversation.</p>
-    <ol>
-      <li><strong>Reviewer.</strong> Ask about an assigned record.</li>
-      <li><strong>Cloud workspace.</strong> Check access and select the relevant source passages.
-        <ul>
-          <li><strong>AI assistance.</strong> Draft a reply using the selected passages.</li>
-          <li><strong>Saved work.</strong> Keep the reply and source with the reviewer’s account.</li>
-        </ul>
-      </li>
-    </ol>
-    <p>Reopening a saved conversation retrieves the original reply without asking the model again.</p>
-
-    <h2 id="slide-5">Slide 5 · What should the next reviewer see?</h2>
-    <p>The planning note gives the next reviewer a starting point. The rationale explains what to verify.</p>
+    <p>The cloud version lets a reviewer reopen the draft and its source on another computer.</p>
+    <h2 id="slide-3">Slide 3 · One public entry point, three container services</h2>
+    <p>Docker Compose runs the application on an AWS EC2 virtual machine. Only the reverse proxy publishes web ports.</p>
+    <p>A browser sends a question over HTTPS to NGINX. The proxy terminates TLS and forwards the request to FastAPI. Two internal Docker networks separate proxy traffic from inference traffic.</p>
+    <p>FastAPI checks the user, selects text and saves the reply. It calls vLLM to run the open-weight model on the CPU. It also uses SQLite on encrypted Elastic Block Store (EBS) storage. SQLite is a file the application opens directly.</p>
+    <p>The browser cannot call the model directly. SQLite has no network listener.</p>
+    <h2 id="slide-4">Slide 4 · Why I chose a small model on one machine</h2>
+    <p>I pinned the model revision and container images. vLLM reads the cached model weights from a read-only mount.</p>
     <dl>
-      <dt>Question</dt>
-      <dd>When did the team send the final report?</dd>
-      <dt>Source</dt>
-      <dd>Planning note, 8 May. The team planned to send the report by 14 May.</dd>
-      <dt>Finding</dt>
-      <dd>The file does not establish when the team sent the report.</dd>
-      <dt>Recommendation</dt>
-      <dd>Request a delivery receipt before relying on the date.</dd>
+      <dt>Host memory</dt>
+      <dd>8 GiB</dd>
+      <dt>Model container limit</dt>
+      <dd>6 GiB</dd>
+      <dt>Model CPU limit</dt>
+      <dd>2 vCPUs</dd>
     </dl>
-    <p>A later reviewer can see which source to open and why the date remains unresolved.</p>
-
-    <h2 id="slide-6">Slide 6 · How the prototype was tested</h2>
-    <p>The tests used separate administrator and reviewer accounts with fictional records.</p>
     <dl>
-      <dt>Read a source</dt>
-      <dd>A reviewer asked about a record from its preview, opened the supporting passage and compared it with the model’s answer.</dd>
-      <dt>Return to saved work</dt>
-      <dd>In a separate test, the reviewer reopened the saved conversation after an application restart and retrieved the original answer.</dd>
-      <dt>End account access</dt>
-      <dd>After the administrator revoked access, the open session could no longer retrieve the conversation. A new session was also denied.</dd>
+      <dt>Model choice</dt>
+      <dd>The small Qwen model fits a CPU-only demonstration. A larger model would need a new memory budget and a fresh quality evaluation.</dd>
     </dl>
-    <p>These checks tested access and persistence. Model accuracy needs its own evaluation.</p>
-
-    <h2 id="slide-7">Slide 7 · Where else could this approach help?</h2>
-    <p>Other reviewers also need to show how a particular passage supports a finding.</p>
-    <h3>Government procurement</h3>
-    <p>In a purchase file, an invoice lists 12 units. The receiving report accounts for only 10. A records reviewer could flag the discrepancy and ask for the remaining delivery documents.</p>
-    <h3>Legal discovery</h3>
-    <p>In the correspondence, two emails describe different dates for the same contract change. A reviewer could save both passages and ask counsel to assess their relevance.</p>
-    <p>Both examples would require new review criteria, permissions and approval steps.</p>
-
-    <h2 id="slide-8">Slide 8 · What would a pilot need to establish?</h2>
-    <p>A pilot would need to test the quality of the review as well as the operation of the software.</p>
+    <dl>
+      <dt>Operating cost</dt>
+      <dd>A shutdown timer limits compute hours. Stopping the instance leaves the storage volume in place, so storage costs can continue.</dd>
+    </dl>
+    <p>One host keeps operations simple. A host outage interrupts the app and the model together.</p>
+    <h2 id="slide-5">Slide 5 · How an administrator grants and revokes access</h2>
+    <p>The application checks roles on the server. A reviewer must also own a conversation to read its saved answers.</p>
+    <ol>
+      <li><strong>Bootstrap</strong> A one-time command prompts for an administrator name and password. It stores an Argon2 hash and refuses a second administrator.</li>
+      <li><strong>Create a user</strong> The administrator creates a regular account. The reviewer signs in with a password in a separate browser session.</li>
+      <li><strong>Use the account</strong> The server checks the session, role, record access and thread owner. It also checks a CSRF token on the chat submission.</li>
+      <li><strong>Revoke access</strong> One database transaction disables the account, removes its sessions and records the change. Earlier work keeps its attribution.</li>
+    </ol>
+    <p>An administrator can manage accounts without gaining access to another user’s answers.</p>
+    <h2 id="slide-6">Slide 6 · From a document preview to a saved answer</h2>
+    <p>FastAPI calls vLLM through an OpenAI-compatible API. The diagram omits the reverse proxy for clarity.</p>
+    <ol>
+      <li><strong>Browser to FastAPI.</strong> The reviewer submits a question from a record preview.</li>
+      <li><strong>FastAPI to SQLite.</strong> FastAPI checks the session, the record and the owner of the conversation.</li>
+      <li><strong>FastAPI to SQLite.</strong> The application selects source passages and commits a pending attempt.</li>
+      <li><strong>FastAPI to vLLM.</strong> FastAPI sends the messages to vLLM over an OpenAI-compatible API.</li>
+      <li><strong>vLLM to FastAPI.</strong> The model server returns one complete response.</li>
+      <li><strong>FastAPI to SQLite.</strong> The application rechecks access, stores the result and finalizes the attempt.</li>
+      <li><strong>FastAPI to Browser.</strong> The browser displays the answer with its supporting passages.</li>
+    </ol>
+    <p>The pending write commits before inference, so SQLite holds no write lock for the model call.</p>
+    <h2 id="slide-7">Slide 7 · How much of the document reaches the model?</h2>
+    <p>The server builds a prompt from selected text. For a question about a record, the entire file may be too large.</p>
+    <h3>Selecting the evidence</h3>
+    <dl>
+      <dt>Overview question</dt>
+      <dd>Start with the subject or summary. Keep up to 1,100 characters in the first passage.</dd>
+      <dt>Specific question</dt>
+      <dd>Rank lines by matching terms. For a follow-up, score each line as 4 × current matches plus prior matches.</dd>
+    </dl>
+    <h3>Budgeting 4,096 tokens</h3>
+    <dl>
+      <dt>Reserve space</dt>
+      <dd>Allow up to 256 tokens for the reply and reserve 100 for the chat template.</dd>
+      <dt>Bound the input</dt>
+      <dd>Cap message content at 3,740 UTF-8 bytes as a conservative estimate. Trim older turns or extra passages to fit.</dd>
+    </dl>
+    <p>A source hash and text offsets let the reviewer locate a passage and check what it leaves out.</p>
+    <h2 id="slide-8">Slide 8 · What 6.532 seconds actually measured</h2>
+    <p>In preview, the reviewer asked, “What is the subject of this document? Answer briefly from the source.”</p>
+    <p>The measured interval covers a single model call from the application’s HTTP send to receipt of the complete response. Source selection, model startup, saving and browser display are outside the interval.</p>
+    <dl>
+      <dt>Model and input</dt>
+      <dd>vLLM served Qwen2.5-0.5B-Instruct. The recorded source excerpt was 1,100 Unicode characters long.</dd>
+    </dl>
+    <dl>
+      <dt>Source check</dt>
+      <dd>The answer identified the general subject but described one photograph. The source compared two sets of prints.</dd>
+    </dl>
+    <p>This one observation excludes model startup and cannot establish typical response time.</p>
+    <h2 id="slide-9">Slide 9 · What if access changes during inference?</h2>
+    <p>The app rechecks the original session before saving. The answer belongs to the reviewer across sessions.</p>
+    <ol>
+      <li><strong>Before the call</strong> Commit a pending attempt with the owner, record and a digest of the session. Save a snapshot of the selected source.</li>
+      <li><strong>While waiting</strong> The generation call runs outside the write transaction. An administrator can revoke the account while that request is in flight.</li>
+      <li><strong>When it returns</strong> Check the session, owner, document and source again. If access has changed, the application withholds the answer.</li>
+    </ol>
+    <p>A completed chat turn links the owner, question, source, answer, model revision and elapsed time.</p>
+    <p>Returning users retrieve the saved reply. The app does not ask the model to recreate it.</p>
+    <h2 id="slide-10">Slide 10 · Did the answer survive an application restart?</h2>
+    <p>A separate hosted run replaced the application container while keeping the database volume attached.</p>
+    <p>Before replacement, the reviewer saved a model reply and the test recorded its SHA-256 hash. The application container changed while the model process kept running. After signing in again the same reviewer retrieved an answer with the matching hash.</p>
+    <p>Both containers used the same mounted SQLite directory on encrypted EBS. Consistent snapshots matched across all 17 tables. The schema and every stored row were unchanged.</p>
+    <p>No database restore was needed. Losing the storage volume would be a different failure.</p>
+    <h2 id="slide-11">Slide 11 · Did the server enforce access rules?</h2>
+    <p>Separate browser sessions tested both roles. Direct HTTP requests checked what the server actually allowed.</p>
+    <dl>
+      <dt>Reviewer tries to create an account</dt>
+      <dd>HTTP 403. The account list stayed unchanged.</dd>
+      <dt>Administrator requests a user’s answer</dt>
+      <dd>HTTP 404. The server withheld the answer.</dd>
+      <dt>Read or submit after signing out</dt>
+      <dd>HTTP 401. Both requests required a new session.</dd>
+      <dt>Read after the account was revoked</dt>
+      <dd>HTTP 401. The open session lost access.</dd>
+      <dt>Sign in again after revocation</dt>
+      <dd>HTTP 401. The old credentials failed.</dd>
+    </dl>
+    <p>HTTP 401 means the request lacks a valid session. A 403 means the signed-in user cannot perform the action. A 404 keeps another user’s answer out of view.</p>
+    <p>The local suite passed 1,486 tests and 12 subtests using model test doubles. Two groups reported the same test-client deprecation warning.</p>
+    <h2 id="slide-12">Slide 12 · What happens at 20× simultaneous demand?</h2>
+    <p>Assume the slot starts free and 20 requests reach the admission check before the first generation finishes.</p>
+    <p>Prediction from the code. One application worker uses a nonblocking semaphore with one generation slot. One request enters vLLM. The 19 that overlap it receive an immediate HTTP 429 busy response at the gate. The application does not queue them.</p>
+    <p>The first bottleneck is the one-slot admission check. This is a prediction from the code.</p>
+    <h2 id="slide-13">Slide 13 · What I would change before adding workers</h2>
+    <p>Each application process has its own semaphore. Adding workers would send more calls to the same CPU.</p>
+    <ol>
+      <li><strong>Measure first</strong> Replay a fixed mix of short and long prompts. Track completed requests per second, 429 rates and the 95th percentile of response time.</li>
+      <li><strong>Bound the wait</strong> Use one shared queue with a size limit and deadlines. Measure queue delay separately from the time spent generating the answer.</li>
+      <li><strong>Scale inference</strong> If the model remains saturated, test another replica. Compare cost per completed request and tail latency at the same input load.</li>
+      <li><strong>Share state</strong> Before adding app hosts, move sessions, records and answer ownership into a shared transactional database. Test revocation across hosts.</li>
+    </ol>
+    <p>Queue counts already come from stored assignments, so they consume no generation slot.</p>
+    <h2 id="slide-14">Slide 14 · How would we know the system helps?</h2>
+    <p>A pilot should measure how well people review records as well as how quickly the software responds.</p>
     <dl>
       <dt>Accuracy</dt>
-      <dd>Compare answers with records that reviewers have checked independently. Track missed qualifications and unsupported claims.</dd>
-      <dt>Usefulness</dt>
-      <dd>Measure time spent reviewing and correcting drafts. Compare that with the time needed to review the same task without assistance.</dd>
-      <dt>Readiness</dt>
-      <dd>Use fictional cases to test permissions, handoffs and recovery. Confirm who can make each decision before expanding the pilot.</dd>
+      <dd>Have reviewers check the same fictional files independently. Count unsupported claims and missed qualifications in the drafts.</dd>
+      <dt>Time saved</dt>
+      <dd>Compare similar cases with and without assistance. Include time spent opening sources, correcting drafts and explaining decisions.</dd>
+      <dt>Other workflows</dt>
+      <dd>Procurement teams could compare invoices with delivery reports. Legal teams could compare correspondence during discovery.</dd>
     </dl>
     <p>The reviewer explains what to release and why. Only the authorized decision maker can approve public release.</p>
   </main>
-  <footer class="wrap"><span>Public Release Review · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

@@ -6,7 +6,7 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="description" content="Help agencies review government records for public release sooner, improve transparency and make it easier for people to hold officials accountable.">
-  <title>Public Release Review · Government records</title>
+  <title>declassify · Reviewing government records for public release</title>
   <script src="access.js" defer></script>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
@@ -14,11 +14,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap home-header">
-    <span class="brand"><img src="mark.svg" width="43" height="43" alt="">Public Release Review</span>
-    <nav aria-label="Project">
-      <a href="#materials">Paper and slides</a>
-      <a href="#deployment">Repositories</a>
-    </nav>
+    <span class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</span>
     <a class="button navy login" id="login" href="#session" rel="noreferrer">Demo info</a>
   </header>
   <main id="main">
@@ -26,7 +22,7 @@
       <div class="wrap pair">
         <div>
           <h1>Release government records sooner</h1>
-          <p class="lead">Timely access to government records strengthens transparency and accountability. AI helps reviewers find key passages and explain what still needs protection, so agencies can decide sooner what to release to the public.</p>
+          <p class="lead">Timely access to government records strengthens transparency and accountability. With declassify, reviewers use AI to find relevant passages and flag what needs protection. The agency decides what to release to the public.</p>
           <div class="request-box">
             <a class="button gold request" href="https://docs.google.com/forms/d/e/1FAIpQLScHQqSMyt-FK5Xy5IRy5DfVht3HRORDdmK3zoig3_XQ4tdbZQ/viewform" rel="noreferrer" aria-describedby="form-note">Request access</a>
             <p id="form-note">Ask for a demo account, private repository access or both.</p>
@@ -40,7 +36,7 @@
             <dt>Review question</dt>
             <dd>Can the entire report be released to the public?</dd>
             <dt>Reviewer’s note</dt>
-            <dd>I recommend releasing the passages that match the published findings. The agency should review the appendix separately before deciding whether to release it.</dd>
+            <dd>I’d release the passages that match the published findings. The appendix needs a separate review.</dd>
           </dl>
         </figure>
       </div>
@@ -48,17 +44,17 @@
     <section class="wrap materials" id="materials" aria-labelledby="read">
       <p class="label">Paper and slides</p>
       <h2 id="read">From a browser exercise to a cloud workspace</h2>
-      <p>The first version explored how people evaluate an AI suggestion. For the second, I added sign-in, assigned records and saved work on AWS. A reviewer can return from another browser and see the source behind a draft.</p>
+      <p>I built the first version for my AI 504 ethics class to explore when a reviewer should trust an AI suggestion. For CSC 510, Fundamentals of Cloud Computing, I moved the workspace to AWS so reviewers could sign in from another computer and pick up where they left off.</p>
       <div class="pair resources">
         <article>
           <h3><a href="government-records-overview.pdf">View the cloud computing presentation</a></h3>
-          <p>Follow a question from the browser to the model and see how a reviewer checks the answer.</p>
-          <small>8 slides · PDF &nbsp;·&nbsp; <a href="slides.html">Read the slide outline</a></small>
+          <p>Trace one request through the AWS deployment. See how the app checks access, calls the model and handles competing requests.</p>
+          <small>14 slides · PDF &nbsp;·&nbsp; <a href="slides.html">Read the slide outline</a></small>
         </article>
         <article>
           <h3><a href="government-records-review.pdf">Read the cloud computing paper</a></h3>
-          <p>I wrote this optional paper to help me explain the design. It also considers records management and legal discovery.</p>
-          <small>2 pages · PDF &nbsp;·&nbsp; <a href="paper.html">Read the paper online</a></small>
+          <p>I wrote this optional paper to explain how I built the workspace on AWS. Four diagrams trace a request and show how saved work survives a restart.</p>
+          <small>5 pages · PDF &nbsp;·&nbsp; <a href="paper.html">Read the paper online</a></small>
         </article>
       </div>
     </section>
@@ -68,16 +64,16 @@
         <div class="pair resources">
           <article>
             <h3><a rel="noreferrer" href="https://github.com/kagoeckner/declassify-site">Public site repository</a></h3>
-            <p>Explore the source for this overview, the paper and the slides.</p>
+            <p>Browse the website code and the public editions of the paper and slides.</p>
           </article>
           <article>
             <h3><a rel="noreferrer" href="https://github.com/kagoeckner/declassify">Private application repository</a></h3>
-            <p>Invited reviewers can inspect the web application, backend, deployment configuration and test results. Sign in to GitHub with the invited account.</p>
+            <p>Sign in to GitHub with an invited account to review the application code, deployment settings and test results.</p>
           </article>
         </div>
       </section>
     </div>
   </main>
-  <footer class="wrap"><span>Public Release Review · Kyle GW</span></footer>
+  <footer class="wrap"><span>declassify · Kyle GW</span></footer>
 </body>
 </html>

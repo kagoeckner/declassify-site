@@ -1,4 +1,4 @@
-# Public Release Review
+# declassify
 
 [Visit the project](https://kagoeckner.github.io/declassify-site/) · [Presentation](docs/government-records-overview.pdf) · [Paper](docs/government-records-review.pdf)
 

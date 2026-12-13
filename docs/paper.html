@@ -6,41 +6,34 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="description" content="A cloud workspace for checking sources and documenting recommendations. Read how a reviewer checks an AI draft before recommending what to release to the public.">
-  <title>Reviewing Government Records for Public Release · Public Release Review</title>
+  <title>Reviewing Government Records for Public Release · declassify</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">Public Release Review</a>
-    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Repositories</a></nav>
+    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
   </header>
   <main class="reading" id="main">
     <p class="label">Public edition</p>
     <h1>Reviewing Government Records for Public Release</h1>
-    <p>A cloud workspace for checking sources and documenting recommendations</p>
-    <p>By Kyle GW · <a href="government-records-review.pdf">Read the paper as a PDF (2 pages)</a></p>
-
+    <p>How I built a cloud workspace for checking sources and documenting recommendations</p>
+    <p>By Kyle GW · <a href="government-records-review.pdf">Read the paper as a PDF (5 pages)</a></p>
     <h2>Abstract</h2>
-    <p>If a town says it finished a project on time, residents should be able to check that claim while it still matters. Timely access to government records helps people hold officials accountable. I built a cloud prototype to help reviewers prepare records for public release. A reviewer can compare an AI draft with the original passage, explain a recommendation and return to the work later. A fictional repair file shows what can go wrong when an answer drops an important detail.</p>
+    <p>When a town says it finished a project on time, residents should be able to check that claim while it still matters. I built declassify, a cloud prototype that helps reviewers work through government records and explain what they recommend releasing. This paper follows a question from a browser to a private language model, then shows how a reviewer can recover the answer after the application restarts. A fictional bridge repair illustrates why checking the source still takes human judgment.</p>
     <p><strong>Index terms</strong> — Cloud computing, document review, public release, human judgment.</p>
-
     <h2>I. Why I built it</h2>
     <p>I started with a simple question. If I picked up a review a week after putting it down, could I still tell why I had made a recommendation? A one-line answer might remind me of my conclusion. It would tell me very little about how I got there.</p>
-    <p>That matters when a reviewer has to work through older records on a schedule. A date in a file might describe a plan, a deadline or an event that actually took place. The distinction can disappear when someone copies a single sentence into a separate set of notes.</p>
-    <p>My first version was a browser exercise about how a person should evaluate a proposed decision. I wanted the next version to let a reviewer sign in from another computer and continue the work with the relevant passage still in view.</p>
-    <p>The paper was optional. I wrote it to work through the choices I made while building the prototype and to have something I could refer back to when discussing the project later.</p>
-
+    <p>Timely access to government records helps people hold officials accountable. A reviewer working through a backlog has to keep track of the source, the reason for a decision and any questions left open. Copying text between a document and a set of notes makes it easy to lose a qualification along the way.</p>
+    <p>My first version was a browser exercise about the ethics of relying on an AI suggestion. I wanted the person who made the recommendation to be able to explain it without repeating the model’s words. For the next version, I wanted to be able to sign in on another computer, open a record and see the passage that informed an earlier answer. That meant deciding where to run the model, who could ask it questions and where to keep the results.</p>
+    <p>The paper was optional. I wrote it to work through those choices and to have a reference when discussing the project later.</p>
     <h2>II. One question, two dates</h2>
-    <p>Consider a fictional file about a footbridge. A work order calls for repairs to finish by June 18. A June 20 inspection note says that the repairs are complete and the gate will stay closed pending a final check.</p>
-    <p>Suppose I ask, “When did the bridge reopen?” A draft might offer June 18. That date appears in the file, so a search would find a match. The work order only gives the contractor a target for finishing the repairs.</p>
+    <p>Consider a fictional file about a footbridge. A work order calls for repairs to finish by June 18. A June 20 inspection note says the repairs are complete and the gate will stay closed pending a final check.</p>
+    <p>Suppose I ask, “When did the bridge reopen?” A draft might offer June 18. The date is in the file, so a search would find it. The work order only gives the contractor a target for finishing the repairs.</p>
     <p>June 20 is a tempting second answer. But the inspection note tells me the gate was still closed. I would record that the file does not establish a reopening date and look for a later notice confirming when people could use the bridge.</p>
-    <p>I could recommend releasing the work order and the inspection note if both passed review, even with the reopening date unresolved. The prototype records my recommendation and the reasons for it. An authorized official decides what to release to the public.</p>
-
-    <h2>III. Keeping the source in view</h2>
-    <p>The workspace gives the reviewer a queue of records. In a preview, the reviewer can read a document and ask a question before taking on the assignment. The answer comes with the passages selected for that question. A reviewer can open them and read the surrounding text.</p>
-    <p>I kept the reviewer’s explanation separate from the conversation. In the bridge example, I would want the next reader to see why neither date answered the question, even if the draft sounded convincing. I would also want that reader to know exactly which document to look for next. Figure 1 shows the three steps I had in mind.</p>
+    <p>I could recommend releasing both documents if they passed review, even with the date unresolved. The prototype records my recommendation and the reasons for it. An authorized official decides what to release to the public.</p>
+    <p>Figure 1 shows the three steps I wanted a reviewer to be able to retrace. The bridge file illustrates the problem. The measurements later in this paper come from separate tests.</p>
     <figure>
       <ol>
         <li><strong>Read the record.</strong> Ask a narrow question. Find the relevant passage.</li>
@@ -49,21 +42,80 @@
       </ol>
       <figcaption>Figure 1. <span>The reviewer checks the source before deciding what to recommend.</span></figcaption>
     </figure>
-
-    <h2>IV. Why use the cloud?</h2>
-    <p>A browser can display a document on its own. The harder part is letting a person change computers and pick up the same review without sending copies of the record and notes back and forth.</p>
-    <p>The cloud service keeps a reviewer’s work with the account. When a reviewer asks a factual question, the application selects passages from records the reviewer can read. A language model uses those passages to draft a reply. The application keeps the result with the source so the reviewer can reopen it later.</p>
-    <p>Retrieving that reply is different from asking the model the same question twice. The second answer could change. To understand an earlier recommendation, I need to see the answer that was available at the time.</p>
-    <p>Some questions are simpler. If I ask how many records are in my queue, the application can count them directly. Using a model to estimate the answer would add work and give it a chance to get an exact count wrong.</p>
-
-    <h2>V. What I checked</h2>
-    <p>I tried the workflow with separate administrator and reviewer accounts. The reviewer asked a question and signed out. After restarting the application, I signed back in and compared the saved answer with the original. The text matched.</p>
-    <p>I also checked what happened when access ended. The administrator revoked the test account while a reviewer’s session was open. The reviewer could no longer retrieve the answer or sign in again.</p>
-    <p>The most useful check was reading the source. In one exercise, a model identified the subject of a record but skipped a distinction between what was planned and what the available material confirmed. The answer helped me find my bearings. I still had to read the passage to understand what I could reasonably conclude.</p>
-    <p>Table I separates these observations. A successful sign-in and an accurate reading of a document are two different things to test.</p>
+    <h2>III. What runs in the cloud?</h2>
+    <p>I put the working application on Amazon Web Services (AWS). I chose one Amazon Elastic Compute Cloud (EC2) instance [1]. My Linux virtual server has two virtual processors and 8 GiB of memory. The public project page is a separate static site. It can display this paper while the review workspace is offline.</p>
+    <figure>
+      <dl>
+        <dt>Browser to NGINX</dt>
+        <dd>The browser connects over HTTPS to the reverse proxy on one AWS EC2 host.</dd>
+        <dt>Proxy to application</dt>
+        <dd>An internal Docker network connects NGINX and the FastAPI application.</dd>
+        <dt>Application to model</dt>
+        <dd>A separate internal network connects FastAPI to the private vLLM service running Qwen.</dd>
+        <dt>Application to storage</dt>
+        <dd>FastAPI opens a SQLite file on encrypted EBS storage. The database has no network listener.</dd>
+      </dl>
+      <figcaption>Figure 2. <span>FastAPI connects two internal networks on one EC2 instance. Only NGINX receives web requests from the public.</span></figcaption>
+    </figure>
+    <h3>A. Sharing one server</h3>
+    <p>I could have run a small model on my own computer. The reason I wanted a server was that two reviewers should be able to use the same application without depending on either person’s laptop. Each person should also be able to leave and come back to their own work.</p>
+    <p>Figure 2 shows how Docker Compose runs three containers together. Each packages a service with the software it needs. I can replace the Python application without rebuilding the proxy or downloading the model again.</p>
+    <p>There are two layers to the network design. The AWS virtual private cloud and its security group govern which connections can reach the instance. Inside it, Compose puts the proxy and application on one internal network and the application and model on another [2].</p>
+    <p>Those networks exist on the same machine. A host failure can interrupt every service at once. Separate machines would let me size the model independently, but I would have more connections to manage and another server to pay for. For a small prototype, I accepted the possibility of downtime to keep that cost and complexity down.</p>
+    <h3>B. Where the browser connects</h3>
+    <p>NGINX is the reverse proxy [3]. It accepts the browser’s encrypted HTTPS connection and forwards requests to the application. I gave the proxy the public web entry point. The application and model do not publish their own web ports on the host.</p>
+    <p>Uvicorn runs the Python application. FastAPI routes a request to the code that handles it. Jinja templates turn application data into HTML for the browser. JavaScript can then update the conversation while the reviewer keeps the source open.</p>
+    <p>The distinction matters when someone tries to read a saved reply. The browser can ask for a conversation. The application has to check the signed-in account, ownership and current access to the source before returning it.</p>
+    <p>I pinned the software images and model files so I could tell what I was deploying. Startup checks compare files with expected hashes. The services run as separate nonroot users, with only the storage each one needs. My dependency review still found packages with known issues. I would address those findings and retest before considering broader use.</p>
+    <h2>IV. From a question to a saved answer</h2>
+    <p>A reviewer can ask a question while previewing a record, before taking on the assignment. Figure 3 follows a factual question that needs a model. I use a different path for “How many records are in my queue?” The application can count the records directly, using the reviewer’s current access.</p>
+    <figure>
+      <ol>
+        <li><strong>Browser to FastAPI.</strong> Send the reviewer’s question through the proxy.</li>
+        <li><strong>FastAPI and SQLite.</strong> Check access, select the source and record the attempt.</li>
+        <li><strong>FastAPI to private vLLM.</strong> Send the question and selected passages.</li>
+        <li><strong>Private vLLM to FastAPI.</strong> Return a complete draft.</li>
+        <li><strong>FastAPI and SQLite.</strong> Recheck access and save the reply with its owner.</li>
+        <li><strong>FastAPI to browser.</strong> Return the answer and its sources through the proxy.</li>
+      </ol>
+      <figcaption>Figure 3. <span>The proxy forwards browser traffic. FastAPI checks access before the model call and again when saving the reply.</span></figcaption>
+    </figure>
+    <h3>A. Choosing what the model sees</h3>
+    <p>The browser sends a POST request to ask for a new answer. The server checks the session, role and document permissions, then selects text from the available sources. A reviewer can see the selected passages when the answer comes back.</p>
+    <p>For a focused question, the selection code can rank lines by the words they share with the question. It gives matches with the current question more weight than matches with a recent question. That lets me ask a follow-up without having the earlier topic dominate the search. The application keeps the position of the text and a hash, a digital fingerprint of the source. It can then detect a change to the record.</p>
+    <p>Word matching is easy to inspect, but it can miss important context. In the bridge example, the work order might match “repairs” more often than the inspection note does. I need to read the surrounding record to find out whether the gate opened.</p>
+    <p>I keep a distinction between a saved suggestion, a direct application lookup and a new model reply. Only the last of those uses the model service shown above.</p>
+    <h3>B. Fitting the request to the machine</h3>
+    <p>The private service, vLLM, accepts chat requests from the application [4]. I selected the open-weight model Qwen2.5-0.5B-Instruct [5]. It has about half a billion parameters. The model runs on the server’s processors using files already on disk. Keeping it small let me test actual generation on a machine without a graphics processor.</p>
+    <p>A token is a unit of text the model processes. I configured a 4,096-token context and allowed up to 256 tokens for a chat answer. The application leaves space for the reply and instructions, trims recent conversation as needed and checks the input size before sending it.</p>
+    <p>The server waits for the complete reply. It can reject a reference outside the supplied set. A valid reference can still accompany an incorrect conclusion. That is why the interface keeps the passage available for comparison.</p>
+    <p>Reading a saved reply uses a GET request. Calling the model again could produce different wording. To explain an earlier recommendation, I need the answer I actually saw at the time.</p>
+    <h2>V. What survives a restart?</h2>
+    <p>A browser refresh tells me that a page can load again. Figure 4 shows a different test. I wanted to know whether a reviewer could sign out, wait while I replaced the application container, then sign back in and retrieve the same answer. That required a place to store the work outside the container.</p>
+    <figure>
+      <ol>
+        <li><strong>Before replacement.</strong> The original application writes the reviewer’s question, answer and source to SQLite.</li>
+        <li><strong>During replacement.</strong> Replace the application container while keeping the database directory on encrypted EBS storage.</li>
+        <li><strong>After replacement.</strong> The new application opens the same database. After sign-in and an access check, it reads the owner’s saved reply.</li>
+      </ol>
+      <figcaption>Figure 4. <span>Replacing the application container keeps the same database available for the reviewer’s next sign-in.</span></figcaption>
+    </figure>
+    <h3>A. Keeping state outside the application</h3>
+    <p>I used SQLite, an embedded database. The Python application opens a file in a directory on encrypted Amazon Elastic Block Store (EBS) storage [6]. Docker makes that directory available inside the application container through a bind mount. Only the application needs to open the database. I mounted the directory so SQLite could keep its working files beside the database when the container changed.</p>
+    <p>The server records an attempt before asking the model for an answer. It finishes that short database transaction, waits for the model, then checks access again as it saves and finalizes the reply. The saved work ties the question and answer to the reviewer, the source passage, the model and the elapsed time.</p>
+    <p>SQLite uses a write-ahead log here. Readers can continue while a writer adds changes, but only one writer can work at a time [7]. Holding a write transaction open for the entire model call could delay unrelated work, including a request to revoke access.</p>
+    <p>A second application host would change my choice. I would first evaluate a shared database service and test how it handles concurrent updates, backups and restores.</p>
+    <h3>B. What an account controls</h3>
+    <p>A one-time setup command creates the first administrator. It prompts for a password and stores a hash. The administrator creates regular accounts through the workspace. In a separate browser session, I tried to create a user from a regular account. The server denied the request and the account list stayed the same. Being able to manage accounts gives the administrator no automatic right to open someone else’s private conversation.</p>
+    <p>Imagine that a reviewer signs out or loses access while the model is still working. A check at the start of the request would already be out of date. The application checks the session and source access again before showing the answer. It also checks ownership when the reviewer returns.</p>
+    <p>Revoking an account disables future sign-ins and ends its existing sessions. The database keeps the attribution on earlier work so the history still makes sense to the next person reviewing it.</p>
+    <p>For the restart test, the application container changed and all 17 database tables matched across the replacement. After a fresh sign-in I compared the saved answer’s hash with the original. They matched. I did not restore a backup or ask the model again.</p>
+    <h2>VI. What I checked and what remains open</h2>
+    <p>Table I compares two requests from separate tests on the hosted service. The clock started when the application sent its request to vLLM and stopped when the complete response arrived. It excluded model startup, selecting the source text and drawing the result in the browser. The questions and test conditions differed, so the times do not establish a speed improvement.</p>
+    <p class="table-hint">Scroll across the table to read each result and its limits.</p>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Prototype checks">
       <table>
-        <caption>Table I. What the checks on the cloud prototype established</caption>
+        <caption>Table I. Observations from the hosted prototype</caption>
         <thead>
           <tr>
             <th scope="col">Check</th>
@@ -73,36 +125,47 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Return to a record</th>
-            <td>A reviewer retrieved the same answer after the application restarted.</td>
-            <td>This did not test recovery after the loss of the underlying storage.</td>
+            <th scope="row">Saved answer</th>
+            <td>One model call took 28.497 seconds. The saved answer survived the restart.</td>
+            <td>This tested application replacement with the same storage.</td>
           </tr>
+
           <tr>
-            <th scope="row">End access</th>
-            <td>Revocation blocked both an open session and a new sign-in.</td>
-            <td>The check covered a test account and the actions exercised.</td>
+            <th scope="row">Record preview</th>
+            <td>A separate reply took 6.532 seconds. It identified the subject of the record.</td>
+            <td>The brief reply omitted the comparison of two sets of prints.</td>
           </tr>
+
           <tr>
-            <th scope="row">Check an answer</th>
-            <td>One draft identified the subject but missed a qualification in the record.</td>
-            <td>A useful summary can still leave a material detail unresolved.</td>
+            <th scope="row">Account access</th>
+            <td>Revocation blocked an open session and a fresh sign-in.</td>
+            <td>This covered a test account and the actions exercised.</td>
           </tr>
         </tbody>
       </table>
     </div>
-
-    <h2>VI. Other uses</h2>
-    <p><strong>Procurement records.</strong> A records officer might need a contract closeout date to apply a retention schedule. If a file contains a final invoice but no signed closeout notice, the reviewer could flag the missing notice and explain why the date remains open.</p>
-    <p><strong>Legal discovery.</strong> Two emails might give different delivery dates for the same order. A reviewer could save both passages with a note explaining the discrepancy for counsel to consider.</p>
-    <p>Both are proposals. Each would need its own review rules and permissions.</p>
-
-    <h2>VII. What remains open</h2>
-    <p>I tested the prototype with fictional records. I have yet to measure whether it saves time or improves the quality of recommendations. A useful next step would be to compare reviews of unfamiliar files with and without model assistance.</p>
-    <p>I would track missed qualifications as well as time. A faster review would mean little to me if another reader had to reopen the file to reconstruct the decision. The practical test is whether that reader can find the source and follow the reasoning.</p>
-
+    <h3>A. Where I expect delays</h3>
+    <p>I limited the model container to 6 GiB on an 8 GiB host. One application worker admits a single model request at a time. If 20 requests reached that check together and one stayed in progress, I would expect 19 busy responses. That is a prediction from the code. I have not run that load test.</p>
+    <p>Adding web workers would give each one a separate check while they still shared the same model. I would measure how often users had to retry, how long the slowest requests took and how much memory remained before choosing between a short queue and another model server.</p>
+    <p>Keeping data through a restart leaves a different question open. Could I recover the work after losing the underlying storage? I would rehearse a restore into an isolated environment and compare the records before relying on the recovery process.</p>
+    <h3>B. Where I would take the project</h3>
+    <p>I used fictional records. I have yet to measure whether the workspace saves time or improves recommendations. I would compare reviews of unfamiliar files with and without model assistance and count missed qualifications as well as minutes spent.</p>
+    <p>For procurement records, a reviewer might find a final invoice but no signed closeout notice. The same workflow could flag the missing notice before someone uses the invoice date to start a retention period.</p>
+    <p>In legal discovery, a reviewer could save two emails that give different delivery dates and explain the discrepancy to counsel. Each use would need its own permissions, review rules and approval process.</p>
+    <p>My practical test would stay the same. Can another person open the source, see what I relied on and understand why I made the recommendation?</p>
+    <h2>Technical references</h2>
+    <ol>
+      <li>Amazon Web Services. <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html" rel="noreferrer">What is Amazon EC2?</a></li>
+      <li>Docker. <a href="https://docs.docker.com/compose/how-tos/networking/" rel="noreferrer">Networking in Compose</a></li>
+      <li>NGINX. <a href="https://nginx.org/en/docs/beginners_guide.html" rel="noreferrer">Beginner’s Guide</a></li>
+      <li>vLLM. <a href="https://docs.vllm.ai/en/stable/serving/online_serving/" rel="noreferrer">Online Serving</a></li>
+      <li>Qwen. <a href="https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct" rel="noreferrer">Qwen2.5-0.5B-Instruct model card</a></li>
+      <li>Amazon Web Services. <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html" rel="noreferrer">Amazon EBS volumes</a></li>
+      <li>SQLite. <a href="https://www.sqlite.org/wal.html" rel="noreferrer">Write-Ahead Logging</a></li>
+    </ol>
     <h2>Author’s note</h2>
-    <p>I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the project materials. Reviewers remain responsible for checking sources and explaining their recommendations.</p>
+    <p>I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the project materials. I am responsible for checking the work and explaining the design.</p>
   </main>
-  <footer class="wrap"><span>Public Release Review · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

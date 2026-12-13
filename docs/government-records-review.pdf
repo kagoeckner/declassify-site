@@ -1,4 +1,4 @@
-%PDF-1.4
+%PDF-1.7
 %µ¶
 % Written by MuPDF 1.27.2
 
@@ -31,434 +31,1900 @@ endobj
 endobj
 
 8 0 obj
-<</Type/Page/Contents 12 0 R/MediaBox[0 0 612 792]/Parent 11 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents 22 0 R/MediaBox[0 0 612 792]/Parent 21 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>/StructParents 0/Tabs/S>>
 endobj
 
 9 0 obj
-<</Type/Page/Contents 13 0 R/MediaBox[0 0 612 792]/Parent 11 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents 23 0 R/MediaBox[0 0 612 792]/Parent 21 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>/StructParents 1/Tabs/S>>
 endobj
 
 10 0 obj
-<</Type/Catalog/PageMode/UseNone/Pages 11 0 R/Outlines 15 0 R>>
+<</Type/Page/Contents 24 0 R/MediaBox[0 0 612 792]/Parent 21 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>/StructParents 2/Tabs/S>>
 endobj
 
 11 0 obj
-<</Type/Pages/Count 2/Kids[8 0 R 9 0 R]>>
+<</Type/Page/Contents 25 0 R/MediaBox[0 0 612 792]/Parent 21 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>/StructParents 3/Tabs/S>>
 endobj
 
 12 0 obj
-<</Length 8371>>
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)>>/Border[0 0 0]/Rect[160.767 151.5 255.8245 163]/StructParent 5/Contents(What is Amazon EC2?)>>
+endobj
+
+13 0 obj
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://docs.docker.com/compose/how-tos/networking/)>>/Border[0 0 0]/Rect[95.11785 138.5 195.4202 150]/StructParent 6/Contents(Networking in Compose)>>
+endobj
+
+14 0 obj
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://nginx.org/en/docs/beginners_guide.html)>>/Border[0 0 0]/Rect[95.11785 125.5 167.5994 137]/StructParent 7/Contents<FEFF0042006500670069006E006E0065007220190073002000470075006900640065>>>
+endobj
+
+15 0 obj
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://docs.vllm.ai/en/stable/serving/online_serving/)>>/Border[0 0 0]/Rect[88.29495 112.5 150.268 124]/StructParent 8/Contents(Online Serving)>>
+endobj
+
+16 0 obj
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)>>/Border[0 0 0]/Rect[359.5731 151.5 503.4777 163]/StructParent 9/Contents(Qwen2.5-0.5B-Instruct model card)>>
+endobj
+
+17 0 obj
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html)>>/Border[0 0 0]/Rect[430.467 138.5 524.4756 150]/StructParent 10/Contents(Amazon EBS volumes)>>
+endobj
+
+18 0 obj
+<</Type/Annot/Subtype/Link/A<</Type/Action/S/URI/URI(https://www.sqlite.org/wal.html)>>/Border[0 0 0]/Rect[363.7783 125.5 452.5422 137]/StructParent 11/Contents(Write-Ahead Logging)>>
+endobj
+
+19 0 obj
+<</Type/Page/Annots[12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R]/Contents 26 0 R/MediaBox[0 0 612 792]/Parent 21 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>/StructParents 4/Tabs/S>>
+endobj
+
+20 0 obj
+<</Type/Catalog/PageMode/UseNone/Pages 21 0 R/Outlines 28 0 R/StructTreeRoot 34 0 R/MarkInfo<</Marked true>>/Lang(en-US)/ViewerPreferences<</DisplayDocTitle true>>>>
+endobj
+
+21 0 obj
+<</Type/Pages/Count 5/Kids[8 0 R 9 0 R 10 0 R 11 0 R 19 0 R]>>
+endobj
+
+22 0 obj
+<</Length 8753>>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-.68 w
-.666667 .74902 .8 RG
+/Artifact BMC
+.7 w
+.607843 .705882 .788235 RG
 n 46.8 48 m 565.2 48 l S
 BT /F1 8.5 Tf 10.2 TL ET
-.301961 .396078 .470588 rg
-BT 1 0 0 1 46.8 31 Tm (Public Release Review   /   Public edition) Tj T* ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
 BT /F1 8.5 Tf 10.2 TL ET
-.301961 .396078 .470588 rg
+.270588 .364706 .439216 rg
 BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
 BT /F2 8.5 Tf 10.2 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 560.474 31 Tm (1) Tj T* ET
+EMC
+/H1 <</MCID 0>> BDC
 BT /F2 21 Tf 25.2 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 50.4195 736 Tm (Reviewing Government Records for Public Release) Tj T* ET
-BT /F1 13 Tf 15.6 TL ET
+EMC
+/P <</MCID 1>> BDC
+BT /F1 12.55 Tf 15.06 TL ET
 .094118 .172549 .243137 rg
-BT 1 0 0 1 84.909 714 Tm (A cloud workspace for checking sources and documenting recommendations) Tj T* ET
+BT 1 0 0 1 62.22252 714 Tm (How I built a cloud workspace for checking sources and documenting recommendations) Tj T* ET
+EMC
+/P <</MCID 2>> BDC
 BT /F2 10.7 Tf 12.84 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 284.0008 692 Tm (Kyle GW) Tj T* ET
+EMC
+/Artifact BMC
 1.2 w
 .698039 .121569 .172549 RG
 n 46.8 679 m 565.2 679 l S
+EMC
+/P <</MCID 3>> BDC
 q
 1 0 0 1 46.8 599.5 cm
 q
-BT 1 0 0 1 0 55.9 Tm .613114 Tw 13.3 TL /F3 10.6 Tf .094118 .172549 .243137 rg (Abstract) Tj /F4 10.6 Tf (\227) Tj /F5 10.6 Tf (If a town says it finished a project on time, residents should be able to check that claim while it still matters.) Tj T* 0 Tw .501106 Tw (Timely access to government records helps people hold officials accountable. I built a cloud prototype to help reviewers) Tj T* 0 Tw 3.881882 Tw (prepare records for public release. A reviewer can compare an AI draft with the original passage, explain a) Tj T* 0 Tw .5595 Tw (recommendation and return to the work later. A fictional repair file shows what can go wrong when an answer drops an) Tj T* 0 Tw (important detail.) Tj T* ET
+BT 1 0 0 1 0 55.9 Tm 1.55643 Tw 13.3 TL /F3 10.6 Tf .094118 .172549 .243137 rg (Abstract) Tj /F4 10.6 Tf (\227) Tj /F5 10.6 Tf (When a town says it finished a project on time, residents should be able to check that claim while it still) Tj ( ) Tj T* 0 Tw .067753 Tw (matters. I built declassify, a cloud prototype that helps reviewers work through government records and explain what they) Tj ( ) Tj T* 0 Tw 1.5527 Tw (recommend releasing. This paper follows a question from a browser to a private language model, then shows how a) Tj ( ) Tj T* 0 Tw .054035 Tw (reviewer can recover the answer after the application restarts. A fictional bridge repair illustrates why checking the source) Tj ( ) Tj T* 0 Tw (still takes human judgment.) Tj ( ) Tj T* ET
 Q
 Q
+EMC
+/P <</MCID 4>> BDC
 q
-1 0 0 1 46.8 581.3 cm
+1 0 0 1 46.8 580.5 cm
 q
-BT 1 0 0 1 0 2.5 Tm 12.7 TL /F3 10.2 Tf .094118 .172549 .243137 rg (Index Terms) Tj /F4 10.2 Tf (\227) Tj /F5 10.2 Tf (Cloud computing, document review, public release, human judgment.) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm 12.7 TL /F3 10.2 Tf .094118 .172549 .243137 rg (Index Terms) Tj /F4 10.2 Tf (\227) Tj /F5 10.2 Tf (Cloud computing, document review, public release, human judgment.) Tj ( ) Tj T* ET
 Q
 Q
-BT /F2 10 Tf 12 TL ET
+EMC
+/H2 <</MCID 5>> BDC
+BT /F2 11 Tf 13.2 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 129.45 556.8 Tm (I.  WHY I BUILT IT) Tj T* ET
+BT 1 0 0 1 133.8655 552.7 Tm (I. Why I built it) Tj T* ET
+EMC
+/P <</MCID 6>> BDC
 q
-1 0 0 1 46.8 483.8 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .351436 Tw (I started with a simple question. If I picked up a review) Tj T* 0 Tw -11 0 Td 1.261783 Tw (a week after putting it down, could I still tell why I had) Tj T* 0 Tw -0.020543 Tw (made a recommendation? A one-line answer might remind) Tj T* 0 Tw 1.7484 Tw (me of my conclusion. It would tell me very little about) Tj T* 0 Tw (how I got there.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46.8 415.3 cm
+1 0 0 1 46.8 471.7 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .005533 Tw (That matters when a reviewer has to work through older) Tj T* 0 Tw -11 0 Td 1.513327 Tw (records on a schedule. A date in a file might describe a) Tj T* 0 Tw .95764 Tw (plan, a deadline or an event that actually took place. The) Tj T* 0 Tw 1.8284 Tw (distinction can disappear when someone copies a single) Tj T* 0 Tw (sentence into a separate set of notes.) Tj T* ET
+BT 1 0 0 1 0 60.9 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 2.52904 Tw (I started with a simple question. If I picked up a) Tj ( ) Tj T* 0 Tw -11 0 Td 1.77867 Tw (review a week after putting it down, could I still tell) Tj ( ) Tj T* 0 Tw .416812 Tw (why I had made a recommendation? A one-line answer) Tj ( ) Tj T* 0 Tw 1.8024 Tw (might remind me of my conclusion. It would tell me) Tj ( ) Tj T* 0 Tw (very little about how I got there.) Tj ( ) Tj T* ET
 Q
 Q
+EMC
+/P <</MCID 7>> BDC
 q
-1 0 0 1 46.8 346.8 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.641467 Tw (My first version was a browser exercise about how a) Tj T* 0 Tw -11 0 Td .938675 Tw (person should evaluate a proposed decision. I wanted the) Tj T* 0 Tw 4.105067 Tw (next version to let a reviewer sign in from another) Tj T* 0 Tw .313275 Tw (computer and continue the work with the relevant passage) Tj T* 0 Tw (still in view.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46.8 291.3 cm
+1 0 0 1 46.8 380.8 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .82754 Tw (The paper was optional. I wrote it to work through the) Tj T* 0 Tw -11 0 Td 1.2254 Tw (choices I made while building the prototype and to have) Tj T* 0 Tw 3.55025 Tw (something I could refer back to when discussing the) Tj T* 0 Tw (project later.) Tj T* ET
+BT 1 0 0 1 0 75.3 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 2.213367 Tw (Timely access to government records helps people) Tj ( ) Tj T* 0 Tw -11 0 Td .29675 Tw (hold officials accountable. A reviewer working through) Tj ( ) Tj T* 0 Tw .135627 Tw (a backlog has to keep track of the source, the reason for) Tj ( ) Tj T* 0 Tw 2.067937 Tw (a decision and any questions left open. Copying text) Tj ( ) Tj T* 0 Tw .329373 Tw (between a document and a set of notes makes it easy to) Tj ( ) Tj T* 0 Tw (lose a qualification along the way.) Tj ( ) Tj T* ET
 Q
 Q
-BT /F2 10 Tf 12 TL ET
+EMC
+/P <</MCID 8>> BDC
+q
+1 0 0 1 46.8 246.7 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 118.5 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 2.12345 Tw (My first version was a browser exercise about the) Tj ( ) Tj T* 0 Tw -11 0 Td 2.696567 Tw (ethics of relying on an AI suggestion. I wanted the) Tj ( ) Tj T* 0 Tw 2.417587 Tw (person who made the recommendation to be able to) Tj ( ) Tj T* 0 Tw .526425 Tw (explain it without repeating the model\222s words. For the) Tj ( ) Tj T* 0 Tw .916664 Tw (next version, I wanted to be able to sign in on another) Tj ( ) Tj T* 0 Tw 4.000725 Tw (computer, open a record and see the passage that) Tj ( ) Tj T* 0 Tw .389143 Tw (informed an earlier answer. That meant deciding where) Tj ( ) Tj T* 0 Tw .36009 Tw (to run the model, who could ask it questions and where) Tj ( ) Tj T* 0 Tw (to keep the results.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 9>> BDC
+q
+1 0 0 1 46.8 199 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 32.1 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 1.474344 Tw (The paper was optional. I wrote it to work through) Tj ( ) Tj T* 0 Tw -11 0 Td .95655 Tw (those choices and to have a reference when discussing) Tj ( ) Tj T* 0 Tw (the project later.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H2 <</MCID 10>> BDC
+BT /F2 11 Tf 13.2 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 93.33 269.8 Tm (II.  ONE QUESTION, TWO DATES) Tj T* ET
+BT 1 0 0 1 371.165 552.7 Tm (II. One question, two dates) Tj T* ET
+EMC
+/P <</MCID 11>> BDC
 q
-1 0 0 1 46.8 209.8 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.5065 Tw (Consider a fictional file about a footbridge. A work) Tj T* 0 Tw -11 0 Td 2.154145 Tw (order calls for repairs to finish by June 18. A June 20) Tj T* 0 Tw .834378 Tw (inspection note says that the repairs are complete and the) Tj T* 0 Tw (gate will stay closed pending a final check.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 316 514.8 cm
+1 0 0 1 316.5 486.1 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 2.177044 Tw (Suppose I ask, \223When did the bridge reopen?\224 A draft) Tj T* 0 Tw 1.860236 Tw (might offer June 18. That date appears in the file, so a) Tj T* 0 Tw .39796 Tw (search would find a match. The work order only gives the) Tj T* 0 Tw (contractor a target for finishing the repairs.) Tj T* ET
+BT 1 0 0 1 0 46.5 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 1.15775 Tw (Consider a fictional file about a footbridge. A work) Tj ( ) Tj T* 0 Tw -11 0 Td 1.141691 Tw (order calls for repairs to finish by June 18. A June 20) Tj ( ) Tj T* 0 Tw 1.879237 Tw (inspection note says the repairs are complete and the) Tj ( ) Tj T* 0 Tw (gate will stay closed pending a final check.) Tj ( ) Tj T* ET
 Q
 Q
+EMC
+/P <</MCID 12>> BDC
 q
-1 0 0 1 316 459.3 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .099756 Tw (June 20 is a tempting second answer. But the inspection) Tj T* 0 Tw -11 0 Td .4938 Tw (note tells me the gate was still closed. I would record that) Tj T* 0 Tw .628709 Tw (the file does not establish a reopening date and look for a) Tj T* 0 Tw (later notice confirming when people could use the bridge.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 316 390.8 cm
+1 0 0 1 316.5 424 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.030825 Tw (I could recommend releasing the work order and the) Tj T* 0 Tw -11 0 Td 3.660225 Tw (inspection note if both passed review, even with the) Tj T* 0 Tw 3.705467 Tw (reopening date unresolved. The prototype records my) Tj T* 0 Tw 2.965629 Tw (recommendation and the reasons for it. An authorized) Tj T* 0 Tw (official decides what to release to the public.) Tj T* ET
+BT 1 0 0 1 0 46.5 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 2.624337 Tw (Suppose I ask, \223When did the bridge reopen?\224 A) Tj ( ) Tj T* 0 Tw -11 0 Td 1.2519 Tw (draft might offer June 18. The date is in the file, so a) Tj ( ) Tj T* 0 Tw 2.285867 Tw (search would find it. The work order only gives the) Tj ( ) Tj T* 0 Tw (contractor a target for finishing the repairs.) Tj ( ) Tj T* ET
 Q
 Q
-BT /F2 10 Tf 12 TL ET
-.039216 .196078 .333333 rg
-BT 1 0 0 1 355.025 369.3 Tm (III.  KEEPING THE SOURCE IN VIEW) Tj T* ET
+EMC
+/P <</MCID 13>> BDC
 q
-1 0 0 1 316 296.3 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.261 Tw (The workspace gives the reviewer a queue of records.) Tj T* 0 Tw -11 0 Td .552582 Tw (In a preview, the reviewer can read a document and ask a) Tj T* 0 Tw 2.964114 Tw (question before taking on the assignment. The answer) Tj T* 0 Tw 2.92485 Tw (comes with the passages selected for that question. A) Tj T* 0 Tw (reviewer can open them and read the surrounding text.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 316 214.8 cm
+1 0 0 1 316.5 347.5 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 3.205286 Tw (I kept the reviewer\222s explanation separate from the) Tj T* 0 Tw -11 0 Td -0.081933 Tw (conversation. In the bridge example, I would want the next) Tj T* 0 Tw .019356 Tw (reader to see why neither date answered the question, even) Tj T* 0 Tw 1.912044 Tw (if the draft sounded convincing. I would also want that) Tj T* 0 Tw .932133 Tw (reader to know exactly which document to look for next.) Tj T* 0 Tw (Figure 1 shows the three steps I had in mind.) Tj T* ET
+BT 1 0 0 1 0 60.9 Tm /F5 11.1 Tf 14.4 TL 11 0 Td 4.701425 Tw (June 20 is a tempting second answer. But the) Tj ( ) Tj T* 0 Tw -11 0 Td 2.900067 Tw (inspection note tells me the gate was still closed. I) Tj ( ) Tj T* 0 Tw -0.009367 Tw (would record that the file does not establish a reopening) Tj ( ) Tj T* 0 Tw .197833 Tw (date and look for a later notice confirming when people) Tj ( ) Tj T* 0 Tw (could use the bridge.) Tj ( ) Tj T* ET
 Q
 Q
+EMC
+/P <</MCID 14>> BDC
+q
+1 0 0 1 316.5 271 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 60.9 Tm /F5 11.1 Tf 14.4 TL 11 0 Td .530286 Tw (I could recommend releasing both documents if they) Tj ( ) Tj T* 0 Tw -11 0 Td 3.6018 Tw (passed review, even with the date unresolved. The) Tj ( ) Tj T* 0 Tw .861 Tw (prototype records my recommendation and the reasons) Tj ( ) Tj T* 0 Tw .712133 Tw (for it. An authorized official decides what to release to) Tj ( ) Tj T* 0 Tw (the public.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 15>> BDC
+q
+1 0 0 1 316.5 208.9 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 46.5 Tm /F5 11.1 Tf 14.4 TL 11 0 Td .15697 Tw (Figure 1 shows the three steps I wanted a reviewer to) Tj ( ) Tj T* 0 Tw -11 0 Td 4.8471 Tw (be able to retrace. The bridge file illustrates the) Tj ( ) Tj T* 0 Tw 2.234914 Tw (problem. The measurements later in this paper come) Tj ( ) Tj T* 0 Tw (from separate tests.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Figure <</MCID 16>> BDC
 .917647 .94902 .968627 rg
-n 46.8 95 158.8 65 re f*
+n 46.8 94 158.8 65 re f*
 BT /F2 11 Tf 13.2 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 84.3285 142 Tm (Read the record) Tj T* ET
-BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 84.3285 141 Tm (Read the record) Tj T* ET
+BT /F1 9.8 Tf 11.76 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 76.87065 124 Tm (Ask a narrow question.) Tj T* ET
-BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 76.3621 123 Tm (Ask a narrow question.) Tj T* ET
+BT /F1 9.8 Tf 11.76 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 69.0476 111 Tm (Find the relevant passage.) Tj T* ET
-1.25 w
+BT 1 0 0 1 68.4584 110 Tm (Find the relevant passage.) Tj T* ET
+1.05 w
 .039216 .196078 .333333 RG
-n 209.6 128 m 222.6 128 l S
-1.25 w
+n 209.6 127 m 222.6 127 l S
+1.05 w
 .039216 .196078 .333333 RG
-n 218.6 131.2 m 222.6 128 l S
-1.25 w
+n 222.6 127 m 218.4 129.5 l S
+1.05 w
 .039216 .196078 .333333 RG
-n 218.6 124.8 m 222.6 128 l S
+n 222.6 127 m 218.4 124.5 l S
 .917647 .94902 .968627 rg
-n 226.6 95 158.8 65 re f*
+n 226.6 94 158.8 65 re f*
 BT /F2 11 Tf 13.2 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 265.9655 142 Tm (Check the draft) Tj T* ET
-BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 265.9655 141 Tm (Check the draft) Tj T* ET
+BT /F1 9.8 Tf 11.76 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 251.0155 124 Tm (Compare the answer with) Tj T* ET
-BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 250.4487 123 Tm (Compare the answer with) Tj T* ET
+BT /F1 9.8 Tf 11.76 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 262.6022 111 Tm (the original wording.) Tj T* ET
-1.25 w
+BT 1 0 0 1 262.1548 110 Tm (the original wording.) Tj T* ET
+1.05 w
 .039216 .196078 .333333 RG
-n 389.4 128 m 402.4 128 l S
-1.25 w
+n 389.4 127 m 402.4 127 l S
+1.05 w
 .039216 .196078 .333333 RG
-n 398.4 131.2 m 402.4 128 l S
-1.25 w
+n 402.4 127 m 398.2 129.5 l S
+1.05 w
 .039216 .196078 .333333 RG
-n 398.4 124.8 m 402.4 128 l S
+n 402.4 127 m 398.2 124.5 l S
 .039216 .196078 .333333 rg
-n 406.4 95 158.8 65 re f*
+n 406.4 94 158.8 65 re f*
 BT /F2 11 Tf 13.2 TL ET
 1 1 1 rg
-BT 1 0 0 1 436.597 142 Tm (Explain the finding) Tj T* ET
-BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 436.597 141 Tm (Explain the finding) Tj T* ET
+BT /F1 9.8 Tf 11.76 TL ET
 1 1 1 rg
-BT 1 0 0 1 436.4658 124 Tm (Record the reason and) Tj T* ET
-BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 435.9572 123 Tm (Record the reason and) Tj T* ET
+BT /F1 9.8 Tf 11.76 TL ET
 1 1 1 rg
-BT 1 0 0 1 430.8107 111 Tm (what still needs checking.) Tj T* ET
-BT /F6 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 430.2438 110 Tm (what still needs checking.) Tj T* ET
+EMC
+/Caption <</MCID 17>> BDC
+q
+1 0 0 1 46.8 75.6 cm
+q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 46.8 78 Tm (Fig. 1.  The reviewer checks the source before deciding what to recommend.) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F6 9.9 Tf 12.4 TL (Fig. 1. The reviewer checks the source before deciding what to recommend.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
  
 
 endstream
 endobj
 
-13 0 obj
-<</Length 9234>>
+23 0 obj
+<</Length 9820>>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+/Artifact BMC
 BT /F1 9.2 Tf 11.04 TL ET
-.301961 .396078 .470588 rg
-BT 1 0 0 1 46.8 758 Tm (Public Release Review   /   Government records) Tj T* ET
-BT /F2 8.3 Tf 9.96 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 758 Tm (declassify   /   Cloud architecture) Tj T* ET
+BT /F2 8.35 Tf 10.02 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 498.3352 758 Tm (PUBLIC EDITION) Tj T* ET
+BT 1 0 0 1 497.9324 758 Tm (PUBLIC EDITION) Tj T* ET
 1.1 w
 .698039 .121569 .172549 RG
 n 46.8 748 m 565.2 748 l S
-.68 w
-.666667 .74902 .8 RG
+.7 w
+.607843 .705882 .788235 RG
 n 46.8 48 m 565.2 48 l S
 BT /F1 8.5 Tf 10.2 TL ET
-.301961 .396078 .470588 rg
-BT 1 0 0 1 46.8 31 Tm (Public Release Review   /   Public edition) Tj T* ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
 BT /F1 8.5 Tf 10.2 TL ET
-.301961 .396078 .470588 rg
+.270588 .364706 .439216 rg
 BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
 BT /F2 8.5 Tf 10.2 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 560.474 31 Tm (2) Tj T* ET
-BT /F2 10 Tf 12 TL ET
+EMC
+/H2 <</MCID 0>> BDC
+BT /F2 13.5 Tf 16.2 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 105.56 723 Tm (IV.  WHY USE THE CLOUD?) Tj T* ET
+BT 1 0 0 1 219.735 724 Tm (III. What runs in the cloud?) Tj T* ET
+EMC
+/P <</MCID 1>> BDC
 q
-1 0 0 1 46.8 663 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.522444 Tw (A browser can display a document on its own. The) Tj T* 0 Tw -11 0 Td .7696 Tw (harder part is letting a person change computers and pick) Tj T* 0 Tw 1.095844 Tw (up the same review without sending copies of the record) Tj T* 0 Tw (and notes back and forth.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46.8 581.5 cm
+1 0 0 1 46.8 673.1 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.473375 Tw (The cloud service keeps a reviewer\222s work with the) Tj T* 0 Tw -11 0 Td 2.74465 Tw (account. When a reviewer asks a factual question, the) Tj T* 0 Tw .235371 Tw (application selects passages from records the reviewer can) Tj T* 0 Tw 2.372556 Tw (read. A language model uses those passages to draft a) Tj T* 0 Tw .866178 Tw (reply. The application keeps the result with the source so) Tj T* 0 Tw (the reviewer can reopen it later.) Tj T* ET
+BT 1 0 0 1 0 30.5 Tm /F5 10.9 Tf 13.8 TL .755071 Tw (I put the working application on Amazon Web Services \(AWS\). I chose one Amazon Elastic Compute Cloud \(EC2\)) Tj ( ) Tj T* 0 Tw .82384 Tw (instance [1]. My Linux virtual server has two virtual processors and 8 GiB of memory. The public project page is a) Tj ( ) Tj T* 0 Tw (separate static site. It can display this paper while the review workspace is offline.) Tj ( ) Tj T* ET
 Q
 Q
-q
-1 0 0 1 46.8 526 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .4077 Tw (Retrieving that reply is different from asking the model) Tj T* 0 Tw -11 0 Td -0.05375 Tw (the same question twice. The second answer could change.) Tj T* 0 Tw 1.6767 Tw (To understand an earlier recommendation, I need to see) Tj T* 0 Tw (the answer that was available at the time.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46.8 470.5 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .560267 Tw (Some questions are simpler. If I ask how many records) Tj T* 0 Tw -11 0 Td .899156 Tw (are in my queue, the application can count them directly.) Tj T* 0 Tw .07254 Tw (Using a model to estimate the answer would add work and) Tj T* 0 Tw (give it a chance to get an exact count wrong.) Tj T* ET
-Q
-Q
-BT /F2 10 Tf 12 TL ET
-.039216 .196078 .333333 rg
-BT 1 0 0 1 389.21 723 Tm (V.  WHAT I CHECKED) Tj T* ET
-q
-1 0 0 1 316 650 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.445114 Tw (I tried the workflow with separate administrator and) Tj T* 0 Tw -11 0 Td 2.885371 Tw (reviewer accounts. The reviewer asked a question and) Tj T* 0 Tw .97445 Tw (signed out. After restarting the application, I signed back) Tj T* 0 Tw .998089 Tw (in and compared the saved answer with the original. The) Tj T* 0 Tw (text matched.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 316 594.5 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .745575 Tw (I also checked what happened when access ended. The) Tj T* 0 Tw -11 0 Td .9062 Tw (administrator revoked the test account while a reviewer\222s) Tj T* 0 Tw 1.30835 Tw (session was open. The reviewer could no longer retrieve) Tj T* 0 Tw (the answer or sign in again.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 316 513 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.216289 Tw (The most useful check was reading the source. In one) Tj T* 0 Tw -11 0 Td 2.111089 Tw (exercise, a model identified the subject of a record but) Tj T* 0 Tw .459025 Tw (skipped a distinction between what was planned and what) Tj T* 0 Tw 1.537657 Tw (the available material confirmed. The answer helped me) Tj T* 0 Tw 3.81116 Tw (find my bearings. I still had to read the passage to) Tj T* 0 Tw (understand what I could reasonably conclude.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 316 470.5 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 28.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 4.424967 Tw (Table I separates these observations. A successful) Tj T* 0 Tw -11 0 Td 2.145244 Tw (sign-in and an accurate reading of a document are two) Tj T* 0 Tw (different things to test.) Tj T* ET
-Q
-Q
-BT /F2 9.6 Tf 11.52 TL ET
-.039216 .196078 .333333 rg
-BT 1 0 0 1 287.3328 446 Tm (TABLE I) Tj T* ET
-BT /F6 10.3 Tf 12.36 TL ET
-.094118 .172549 .243137 rg
-BT 1 0 0 1 200.2962 432 Tm (What the checks on the cloud prototype established) Tj T* ET
-.039216 .196078 .333333 rg
-n 46.8 401 518.4 22 re f*
-BT /F2 9.5 Tf 11.4 TL ET
-1 1 1 rg
-BT 1 0 0 1 54.8 408.5 Tm (Check) Tj T* ET
-BT /F2 9.5 Tf 11.4 TL ET
-1 1 1 rg
-BT 1 0 0 1 166.8 408.5 Tm (Observed result) Tj T* ET
-BT /F2 9.5 Tf 11.4 TL ET
-1 1 1 rg
-BT 1 0 0 1 368.8 408.5 Tm (Limit of the result) Tj T* ET
-.917647 .94902 .968627 rg
-n 46.8 364 518.4 37 re f*
-BT /F2 9.4 Tf 11.28 TL ET
-.039216 .196078 .333333 rg
-BT 1 0 0 1 54.8 379.5 Tm (Return to a record) Tj T* ET
-q
-1 0 0 1 166.8 370.6 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL -0.124286 Tw (A reviewer retrieved the same answer after the) Tj T* 0 Tw (application restarted.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.8 370.6 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (This did not test recovery after the loss of the) Tj T* (underlying storage.) Tj T* ET
-Q
-Q
+EMC
+/Figure <</MCID 2>> BDC
 .964706 .976471 .984314 rg
-n 46.8 327 518.4 37 re f*
-BT /F2 9.4 Tf 11.28 TL ET
+.607843 .705882 .788235 RG
+.9 w
+n 154.8 492.6 410.4 169 re B*
+BT /F2 10.25 Tf 12.3 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 54.8 342.5 Tm (End access) Tj T* ET
-q
-1 0 0 1 166.8 333.6 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (Revocation blocked both an open session and) Tj T* (a new sign-in.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.8 333.6 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (The check covered a test account and the) Tj T* (actions exercised.) Tj T* ET
-Q
-Q
-.917647 .94902 .968627 rg
-n 46.8 290 518.4 37 re f*
-BT /F2 9.4 Tf 11.28 TL ET
-.039216 .196078 .333333 rg
-BT 1 0 0 1 54.8 305.5 Tm (Check an answer) Tj T* ET
-q
-1 0 0 1 166.8 296.6 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (One draft identified the subject but missed a) Tj T* (qualification in the record.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 368.8 296.6 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (A useful summary can still leave a material) Tj T* (detail unresolved.) Tj T* ET
-Q
-Q
-.8 w
+BT 1 0 0 1 166.8 645.6 Tm (AWS   /   One EC2 virtual server) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 482.1392 645.6 Tm (Docker Compose) Tj T* ET
+1 1 1 rg
 .039216 .196078 .333333 RG
-n 46.8 290 m 565.2 290 l S
-BT /F2 10 Tf 12 TL ET
+.8 w
+n 46.8 561.6 80 46 re B*
+BT /F2 11.2 Tf 13.44 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 130 263 Tm (VI.  OTHER USES) Tj T* ET
-q
-1 0 0 1 46.8 190 cm
-q
-BT 1 0 0 1 0 54.4 Tm 11 0 Td 1.816686 Tw 13 TL /F6 10.6 Tf .094118 .172549 .243137 rg (Procurement records.) Tj /F5 10.6 Tf ( A records officer might need a) Tj T* 0 Tw -11 0 Td 1.391467 Tw (contract closeout date to apply a retention schedule. If a) Tj T* 0 Tw .537578 Tw (file contains a final invoice but no signed closeout notice,) Tj T* 0 Tw 2.446525 Tw (the reviewer could flag the missing notice and explain) Tj T* 0 Tw (why the date remains open.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46.8 134.5 cm
-q
-BT 1 0 0 1 0 41.4 Tm 11 0 Td 4.7147 Tw 13 TL /F6 10.6 Tf .094118 .172549 .243137 rg (Legal discovery.) Tj /F5 10.6 Tf ( Two emails might give different) Tj T* 0 Tw -11 0 Td 1.0664 Tw (delivery dates for the same order. A reviewer could save) Tj T* 0 Tw 1.195725 Tw (both passages with a note explaining the discrepancy for) Tj T* 0 Tw (counsel to consider.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46.8 105 cm
-q
-.094118 .172549 .243137 rg
-BT 1 0 0 1 0 15.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.9182 Tw (Both are proposals. Each would need its own review) Tj T* 0 Tw -11 0 Td (rules and permissions.) Tj T* ET
-Q
-Q
-BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 64.3944 589.6 Tm (Browser) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 375.315 263 Tm (VII.  WHAT REMAINS OPEN) Tj T* ET
+BT 1 0 0 1 67.00675 574.6 Tm (Reviewer) Tj T* ET
+1.05 w
+.039216 .196078 .333333 RG
+n 128.8 585.6 m 164.8 585.6 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 164.8 585.6 m 160.6 588.1 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 164.8 585.6 m 160.6 583.1 l S
+BT /F2 8.9 Tf 10.68 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 120.2129 614.6 Tm (HTTPS) Tj T* ET
+.039216 .196078 .333333 rg
+n 167.8 561.6 94 46 re f*
+BT /F2 11.2 Tf 13.44 TL ET
+1 1 1 rg
+BT 1 0 0 1 197.0648 589.6 Tm (NGINX) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 184.1815 574.6 Tm (Reverse proxy) Tj T* ET
+1.05 w
+.039216 .196078 .333333 RG
+n 263.8 585.6 m 305.8 585.6 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 305.8 585.6 m 301.6 588.1 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 305.8 585.6 m 301.6 583.1 l S
+BT /F2 8.9 Tf 10.68 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 241.0359 614.6 Tm (Internal web network) Tj T* ET
+.7 w
+.607843 .705882 .788235 RG
+n 285.3 610.6 m 285.3 590.6 l S
+.039216 .196078 .333333 rg
+n 308.8 561.6 102 46 re f*
+BT /F2 11.2 Tf 13.44 TL ET
+1 1 1 rg
+BT 1 0 0 1 338.9512 589.6 Tm (FastAPI) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 336.5677 574.6 Tm (Application) Tj T* ET
+1.05 w
+.062745 .403922 .364706 RG
+n 412.8 585.6 m 456.8 585.6 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 456.8 585.6 m 452.6 588.1 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 456.8 585.6 m 452.6 583.1 l S
+BT /F2 8.9 Tf 10.68 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 386.5858 614.6 Tm (Internal model network) Tj T* ET
+.7 w
+.062745 .403922 .364706 RG
+n 435.3 610.6 m 435.3 590.6 l S
+.062745 .403922 .364706 rg
+n 459.8 561.6 92 46 re f*
+BT /F2 11.2 Tf 13.44 TL ET
+1 1 1 rg
+BT 1 0 0 1 491.1784 589.6 Tm (vLLM) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 479.1383 574.6 Tm (Qwen model) Tj T* ET
+.7 w
+.607843 .705882 .788235 RG
+n 46.8 548.6 m 126.8 548.6 l S
+BT /F2 9.2 Tf 11.04 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 62.7696 533.6 Tm (Public web) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 64.5544 520.6 Tm (connection) Tj T* ET
+.898039 .956863 .937255 rg
+.062745 .403922 .364706 RG
+.7 w
+n 167.8 503.6 384.4 33 re B*
+1.05 w
+.062745 .403922 .364706 RG
+n 359.8 559.6 m 359.8 538.6 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 359.8 538.6 m 362.3 542.8 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 359.8 538.6 m 357.3 542.8 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 359.8 538.6 m 359.8 559.6 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 359.8 559.6 m 357.3 555.4 l S
+1.05 w
+.062745 .403922 .364706 RG
+n 359.8 559.6 m 362.3 555.4 l S
+BT /F1 9.1 Tf 10.92 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 292.6025 546.6 Tm (Read and write) Tj T* ET
+BT /F2 10.3 Tf 12.36 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 244.749 516.6 Tm (SQLite database file on encrypted EBS storage) Tj T* ET
+EMC
+/Caption <</MCID 3>> BDC
 q
-1 0 0 1 316 190 cm
+1 0 0 1 46.8 474.2 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .887689 Tw (I tested the prototype with fictional records. I have yet) Tj T* 0 Tw -11 0 Td 1.028711 Tw (to measure whether it saves time or improves the quality) Tj T* 0 Tw 3.43895 Tw (of recommendations. A useful next step would be to) Tj T* 0 Tw 3.342686 Tw (compare reviews of unfamiliar files with and without) Tj T* 0 Tw (model assistance.) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F6 9.9 Tf 12.4 TL (Fig. 2. FastAPI connects two internal networks on one EC2 instance. Only NGINX receives web requests from the public.) Tj ( ) Tj T* ET
 Q
 Q
+EMC
+/H3 <</MCID 4>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 46.8 445.2 Tm (A. Sharing one server) Tj T* ET
+EMC
+/P <</MCID 5>> BDC
 q
-1 0 0 1 316 121.5 cm
+1 0 0 1 46.8 347 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.212756 Tw (I would track missed qualifications as well as time. A) Tj T* 0 Tw -11 0 Td .01636 Tw (faster review would mean little to me if another reader had) Tj T* 0 Tw .213689 Tw (to reopen the file to reconstruct the decision. The practical) Tj T* 0 Tw .89934 Tw (test is whether that reader can find the source and follow) Tj T* 0 Tw (the reasoning.) Tj T* ET
+BT 1 0 0 1 0 78.6 Tm /F5 11.1 Tf 14.95 TL 11 0 Td .00046 Tw (I could have run a small model on my own computer.) Tj ( ) Tj T* 0 Tw -11 0 Td 1.7765 Tw (The reason I wanted a server was that two reviewers) Tj ( ) Tj T* 0 Tw 3.108562 Tw (should be able to use the same application without) Tj ( ) Tj T* 0 Tw 4.9199 Tw (depending on either person\222s laptop. Each person) Tj ( ) Tj T* 0 Tw .048845 Tw (should also be able to leave and come back to their own) Tj ( ) Tj T* 0 Tw (work.) Tj ( ) Tj T* ET
 Q
 Q
-.68 w
-.666667 .74902 .8 RG
-n 46.8 93 m 565.2 93 l S
+EMC
+/P <</MCID 6>> BDC
 q
-1 0 0 1 46.8 61 cm
+1 0 0 1 46.8 267.75 cm
 q
-BT 1 0 0 1 0 14.8 Tm 12 TL /F2 9.2 Tf .301961 .396078 .470588 rg (Author\222s note.) Tj /F1 9.2 Tf ( I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the) Tj T* (project materials. Reviewers remain responsible for checking sources and explaining their recommendations.) Tj T* ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.65 Tm /F5 11.1 Tf 14.95 TL 11 0 Td 2.996071 Tw (Figure 2 shows how Docker Compose runs three) Tj ( ) Tj T* 0 Tw -11 0 Td 1.710043 Tw (containers together. Each packages a service with the) Tj ( ) Tj T* 0 Tw 1.070325 Tw (software it needs. I can replace the Python application) Tj ( ) Tj T* 0 Tw .248014 Tw (without rebuilding the proxy or downloading the model) Tj ( ) Tj T* 0 Tw (again.) Tj ( ) Tj T* ET
 Q
 Q
+EMC
+/P <</MCID 7>> BDC
+q
+1 0 0 1 46.8 188.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.65 Tm /F5 11.1 Tf 14.95 TL 11 0 Td 3.164075 Tw (There are two layers to the network design. The) Tj ( ) Tj T* 0 Tw -11 0 Td -0.127088 Tw (AWS virtual private cloud and its security group govern) Tj ( ) Tj T* 0 Tw 2.984957 Tw (which connections can reach the instance. Inside it,) Tj ( ) Tj T* 0 Tw .025537 Tw (Compose puts the proxy and application on one internal) Tj ( ) Tj T* 0 Tw (network and the application and model on another [2].) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 8>> BDC
+q
+1 0 0 1 46.8 79.35 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 93.55 Tm /F5 11.1 Tf 14.95 TL 11 0 Td 1.542087 Tw (Those networks exist on the same machine. A host) Tj ( ) Tj T* 0 Tw -11 0 Td 2.945314 Tw (failure can interrupt every service at once. Separate) Tj ( ) Tj T* 0 Tw 1.527686 Tw (machines would let me size the model independently,) Tj ( ) Tj T* 0 Tw 3.111337 Tw (but I would have more connections to manage and) Tj ( ) Tj T* 0 Tw 3.279933 Tw (another server to pay for. For a small prototype, I) Tj ( ) Tj T* 0 Tw 1.259025 Tw (accepted the possibility of downtime to keep that cost) Tj ( ) Tj T* 0 Tw (and complexity down.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H3 <</MCID 9>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 316.5 445.2 Tm (B. Where the browser connects) Tj T* ET
+EMC
+/P <</MCID 10>> BDC
+q
+1 0 0 1 316.5 361.95 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.65 Tm /F5 11.1 Tf 14.95 TL 11 0 Td 4.013225 Tw (NGINX is the reverse proxy [3]. It accepts the) Tj ( ) Tj T* 0 Tw -11 0 Td 1.83684 Tw (browser\222s encrypted HTTPS connection and forwards) Tj ( ) Tj T* 0 Tw .846567 Tw (requests to the application. I gave the proxy the public) Tj ( ) Tj T* 0 Tw 2.9934 Tw (web entry point. The application and model do not) Tj ( ) Tj T* 0 Tw (publish their own web ports on the host.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 11>> BDC
+q
+1 0 0 1 316.5 282.7 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.65 Tm /F5 11.1 Tf 14.95 TL 11 0 Td .820317 Tw (Uvicorn runs the Python application. FastAPI routes) Tj ( ) Tj T* 0 Tw -11 0 Td -0.00954 Tw (a request to the code that handles it. Jinja templates turn) Tj ( ) Tj T* 0 Tw .208371 Tw (application data into HTML for the browser. JavaScript) Tj ( ) Tj T* 0 Tw 2.545714 Tw (can then update the conversation while the reviewer) Tj ( ) Tj T* 0 Tw (keeps the source open.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 12>> BDC
+q
+1 0 0 1 316.5 203.45 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.65 Tm /F5 11.1 Tf 14.95 TL 11 0 Td .42515 Tw (The distinction matters when someone tries to read a) Tj ( ) Tj T* 0 Tw -11 0 Td 1.882012 Tw (saved reply. The browser can ask for a conversation.) Tj ( ) Tj T* 0 Tw 3.027771 Tw (The application has to check the signed-in account,) Tj ( ) Tj T* 0 Tw 3.957 Tw (ownership and current access to the source before) Tj ( ) Tj T* 0 Tw (returning it.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 13>> BDC
+q
+1 0 0 1 316.5 94.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 93.55 Tm /F5 11.1 Tf 14.95 TL 11 0 Td 2.125544 Tw (I pinned the software images and model files so I) Tj ( ) Tj T* 0 Tw -11 0 Td 5.491971 Tw (could tell what I was deploying. Startup checks) Tj ( ) Tj T* 0 Tw .069937 Tw (compare files with expected hashes. The services run as) Tj ( ) Tj T* 0 Tw 1.070325 Tw (separate nonroot users, with only the storage each one) Tj ( ) Tj T* 0 Tw -0.054857 Tw (needs. My dependency review still found packages with) Tj ( ) Tj T* 0 Tw .2961 Tw (known issues. I would address those findings and retest) Tj ( ) Tj T* 0 Tw (before considering broader use.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
  
 
 endstream
 endobj
 
-14 0 obj
-<</Title(Reviewing Government Records for Public Release)/Author(Kyle GW)/Subject(A cloud workspace for checking sources and documenting recommendations)/Keywords(government records, public release, cloud computing, document review)>>
+24 0 obj
+<</Length 10676>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+/Artifact BMC
+BT /F1 9.2 Tf 11.04 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 758 Tm (declassify   /   A model request) Tj T* ET
+BT /F2 8.35 Tf 10.02 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 497.9324 758 Tm (PUBLIC EDITION) Tj T* ET
+1.1 w
+.698039 .121569 .172549 RG
+n 46.8 748 m 565.2 748 l S
+.7 w
+.607843 .705882 .788235 RG
+n 46.8 48 m 565.2 48 l S
+BT /F1 8.5 Tf 10.2 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
+BT /F2 8.5 Tf 10.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 560.474 31 Tm (3) Tj T* ET
+EMC
+/H2 <</MCID 0>> BDC
+BT /F2 13.5 Tf 16.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 183.3322 724 Tm (IV. From a question to a saved answer) Tj T* ET
+EMC
+/P <</MCID 1>> BDC
+q
+1 0 0 1 46.8 673.1 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 30.5 Tm /F5 10.9 Tf 13.8 TL .438658 Tw (A reviewer can ask a question while previewing a record, before taking on the assignment. Figure 3 follows a factual) Tj ( ) Tj T* 0 Tw -0.107114 Tw (question that needs a model. I use a different path for \223How many records are in my queue?\224 The application can count) Tj ( ) Tj T* 0 Tw (the records directly, using the reviewer\222s current access.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Figure <</MCID 2>> BDC
+.039216 .196078 .333333 rg
+n 46.8 638.6 98 23 re f*
+BT /F2 10.2 Tf 12.24 TL ET
+1 1 1 rg
+BT 1 0 0 1 75.3949 646.6 Tm (Browser) Tj T* ET
+[2.8 3.4] 0 d
+.8 w
+.607843 .705882 .788235 RG
+n 95.8 638.6 m 95.8 467.6 l S
+[] 0 d
+.039216 .196078 .333333 rg
+n 188.8 638.6 98 23 re f*
+BT /F2 10.2 Tf 12.24 TL ET
+1 1 1 rg
+BT 1 0 0 1 218.8127 646.6 Tm (FastAPI) Tj T* ET
+[2.8 3.4] 0 d
+.8 w
+.607843 .705882 .788235 RG
+n 237.8 638.6 m 237.8 467.6 l S
+[] 0 d
+.039216 .196078 .333333 rg
+n 331.8 638.6 98 23 re f*
+BT /F2 10.2 Tf 12.24 TL ET
+1 1 1 rg
+BT 1 0 0 1 364.3627 646.6 Tm (SQLite) Tj T* ET
+[2.8 3.4] 0 d
+.8 w
+.607843 .705882 .788235 RG
+n 380.8 638.6 m 380.8 467.6 l S
+[] 0 d
+.062745 .403922 .364706 rg
+n 467.2 638.6 98 23 re f*
+BT /F2 10.2 Tf 12.24 TL ET
+1 1 1 rg
+BT 1 0 0 1 484.4576 646.6 Tm (Private vLLM) Tj T* ET
+[2.8 3.4] 0 d
+.8 w
+.607843 .705882 .788235 RG
+n 516.2 638.6 m 516.2 467.6 l S
+[] 0 d
+1 1 1 rg
+n 124.2474 616.6 85.1053 12 re f*
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 128.2474 619.1 Tm (1   Ask a question) Tj T* ET
+1.15 w
+.039216 .196078 .333333 RG
+n 95.8 613.6 m 237.8 613.6 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 237.8 613.6 m 233.6 616.1 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 237.8 613.6 m 233.6 611.1 l S
+.039216 .196078 .333333 rg
+n
+97.6 613.6 m
+97.6 614.5941 96.79411 615.4 95.8 615.4 c
+94.80589 615.4 94 614.5941 94 613.6 c
+94 612.6059 94.80589 611.8 95.8 611.8 c
+96.79411 611.8 97.6 612.6059 97.6 613.6 c
+f*
+1 1 1 rg
+n 251.1158 588.6 116.3684 12 re f*
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 255.1158 591.1 Tm (2   Check access and log) Tj T* ET
+1.15 w
+.039216 .196078 .333333 RG
+n 237.8 585.6 m 380.8 585.6 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 380.8 585.6 m 376.6 588.1 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 380.8 585.6 m 376.6 583.1 l S
+.039216 .196078 .333333 rg
+n
+239.6 585.6 m
+239.6 586.5941 238.7941 587.4 237.8 587.4 c
+236.8059 587.4 236 586.5941 236 585.6 c
+236 584.6059 236.8059 583.8 237.8 583.8 c
+238.7941 583.8 239.6 584.6059 239.6 585.6 c
+f*
+1 1 1 rg
+n 297.2382 560.6 159.5237 12 re f*
+BT /F1 9.7 Tf 11.64 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 301.2382 563.1 Tm (3   Send question and selected text) Tj T* ET
+1.15 w
+.062745 .403922 .364706 RG
+n 237.8 557.6 m 516.2 557.6 l S
+1.15 w
+.062745 .403922 .364706 RG
+n 516.2 557.6 m 512 560.1 l S
+1.15 w
+.062745 .403922 .364706 RG
+n 516.2 557.6 m 512 555.1 l S
+.062745 .403922 .364706 rg
+n
+239.6 557.6 m
+239.6 558.5941 238.7941 559.4 237.8 559.4 c
+236.8059 559.4 236 558.5941 236 557.6 c
+236 556.6059 236.8059 555.8 237.8 555.8 c
+238.7941 555.8 239.6 556.6059 239.6 557.6 c
+f*
+1 1 1 rg
+n 311.536 532.6 130.9281 12 re f*
+BT /F1 9.7 Tf 11.64 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 315.536 535.1 Tm (4   Return the complete draft) Tj T* ET
+1.15 w
+.062745 .403922 .364706 RG
+n 516.2 529.6 m 237.8 529.6 l S
+1.15 w
+.062745 .403922 .364706 RG
+n 237.8 529.6 m 242 527.1 l S
+1.15 w
+.062745 .403922 .364706 RG
+n 237.8 529.6 m 242 532.1 l S
+.062745 .403922 .364706 rg
+n
+518 529.6 m
+518 530.5941 517.1941 531.4 516.2 531.4 c
+515.2059 531.4 514.4 530.5941 514.4 529.6 c
+514.4 528.6059 515.2059 527.8 516.2 527.8 c
+517.1941 527.8 518 528.6059 518 529.6 c
+f*
+1 1 1 rg
+n 258.6624 504.6 101.2752 12 re f*
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 262.6624 507.1 Tm (5   Recheck and save) Tj T* ET
+1.15 w
+.039216 .196078 .333333 RG
+n 237.8 501.6 m 380.8 501.6 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 380.8 501.6 m 376.6 504.1 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 380.8 501.6 m 376.6 499.1 l S
+.039216 .196078 .333333 rg
+n
+239.6 501.6 m
+239.6 502.5941 238.7941 503.4 237.8 503.4 c
+236.8059 503.4 236 502.5941 236 501.6 c
+236 500.6059 236.8059 499.8 237.8 499.8 c
+238.7941 499.8 239.6 500.6059 239.6 501.6 c
+f*
+1 1 1 rg
+n 104.3042 476.6 124.9917 12 re f*
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 108.3042 479.1 Tm (6   Show reply and sources) Tj T* ET
+1.15 w
+.039216 .196078 .333333 RG
+n 237.8 473.6 m 95.8 473.6 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 95.8 473.6 m 100 471.1 l S
+1.15 w
+.039216 .196078 .333333 RG
+n 95.8 473.6 m 100 476.1 l S
+.039216 .196078 .333333 rg
+n
+239.6 473.6 m
+239.6 474.5941 238.7941 475.4 237.8 475.4 c
+236.8059 475.4 236 474.5941 236 473.6 c
+236 472.6059 236.8059 471.8 237.8 471.8 c
+238.7941 471.8 239.6 472.6059 239.6 473.6 c
+f*
+EMC
+/Caption <</MCID 3>> BDC
+q
+1 0 0 1 46.8 449.2 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 2.5 Tm /F6 9.9 Tf 12.4 TL (Fig. 3. The proxy forwards browser traffic. FastAPI checks access before the model call and again when saving the reply.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H3 <</MCID 4>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 46.8 420.2 Tm (A. Choosing what the model sees) Tj T* ET
+EMC
+/P <</MCID 5>> BDC
+q
+1 0 0 1 46.8 337.7 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 62.9 Tm /F5 11.1 Tf 14.8 TL 11 0 Td .83518 Tw (The browser sends a POST request to ask for a new) Tj ( ) Tj T* 0 Tw -11 0 Td 5.541129 Tw (answer. The server checks the session, role and) Tj ( ) Tj T* 0 Tw 5.3269 Tw (document permissions, then selects text from the) Tj ( ) Tj T* 0 Tw 3.914186 Tw (available sources. A reviewer can see the selected) Tj ( ) Tj T* 0 Tw (passages when the answer comes back.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 6>> BDC
+q
+1 0 0 1 46.8 214.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 107.3 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 1.39085 Tw (For a focused question, the selection code can rank) Tj ( ) Tj T* 0 Tw -11 0 Td .17472 Tw (lines by the words they share with the question. It gives) Tj ( ) Tj T* 0 Tw 2.629757 Tw (matches with the current question more weight than) Tj ( ) Tj T* 0 Tw 2.902533 Tw (matches with a recent question. That lets me ask a) Tj ( ) Tj T* 0 Tw .3384 Tw (follow-up without having the earlier topic dominate the) Tj ( ) Tj T* 0 Tw 1.839 Tw (search. The application keeps the position of the text) Tj ( ) Tj T* 0 Tw 1.93518 Tw (and a hash, a digital fingerprint of the source. It can) Tj ( ) Tj T* 0 Tw (then detect a change to the record.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 7>> BDC
+q
+1 0 0 1 46.8 136.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 62.9 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 2.225444 Tw (Word matching is easy to inspect, but it can miss) Tj ( ) Tj T* 0 Tw -11 0 Td 3.2466 Tw (important context. In the bridge example, the work) Tj ( ) Tj T* 0 Tw 4.9227 Tw (order might match \223repairs\224 more often than the) Tj ( ) Tj T* 0 Tw 2.378737 Tw (inspection note does. I need to read the surrounding) Tj ( ) Tj T* 0 Tw (record to find out whether the gate opened.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 8>> BDC
+q
+1 0 0 1 46.8 87.4 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 33.3 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 2.083212 Tw (I keep a distinction between a saved suggestion, a) Tj ( ) Tj T* 0 Tw -11 0 Td .759525 Tw (direct application lookup and a new model reply. Only) Tj ( ) Tj T* 0 Tw (the last of those uses the model service shown above.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H3 <</MCID 9>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 316.5 420.2 Tm (B. Fitting the request to the machine) Tj T* ET
+EMC
+/P <</MCID 10>> BDC
+q
+1 0 0 1 316.5 308.1 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 92.5 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 3.243817 Tw (The private service, vLLM, accepts chat requests) Tj ( ) Tj T* 0 Tw -11 0 Td 2.940557 Tw (from the application [4]. I selected the open-weight) Tj ( ) Tj T* 0 Tw 2.0589 Tw (model Qwen2.5-0.5B-Instruct [5]. It has about half a) Tj ( ) Tj T* 0 Tw 3.555814 Tw (billion parameters. The model runs on the server\222s) Tj ( ) Tj T* 0 Tw .450112 Tw (processors using files already on disk. Keeping it small) Tj ( ) Tj T* 0 Tw 1.977533 Tw (let me test actual generation on a machine without a) Tj ( ) Tj T* 0 Tw (graphics processor.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 11>> BDC
+q
+1 0 0 1 316.5 229.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 62.9 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 3.14509 Tw (A token is a unit of text the model processes. I) Tj ( ) Tj T* 0 Tw -11 0 Td -0.010537 Tw (configured a 4,096-token context and allowed up to 256) Tj ( ) Tj T* 0 Tw .9954 Tw (tokens for a chat answer. The application leaves space) Tj ( ) Tj T* 0 Tw .384386 Tw (for the reply and instructions, trims recent conversation) Tj ( ) Tj T* 0 Tw (as needed and checks the input size before sending it.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 12>> BDC
+q
+1 0 0 1 316.5 151.1 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 62.9 Tm /F5 11.1 Tf 14.8 TL 11 0 Td .587578 Tw (The server waits for the complete reply. It can reject) Tj ( ) Tj T* 0 Tw -11 0 Td 1.304812 Tw (a reference outside the supplied set. A valid reference) Tj ( ) Tj T* 0 Tw 2.586943 Tw (can still accompany an incorrect conclusion. That is) Tj ( ) Tj T* 0 Tw 4.485043 Tw (why the interface keeps the passage available for) Tj ( ) Tj T* 0 Tw (comparison.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 13>> BDC
+q
+1 0 0 1 316.5 87.4 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 48.1 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 1.543475 Tw (Reading a saved reply uses a GET request. Calling) Tj ( ) Tj T* 0 Tw -11 0 Td 1.882886 Tw (the model again could produce different wording. To) Tj ( ) Tj T* 0 Tw .533362 Tw (explain an earlier recommendation, I need the answer I) Tj ( ) Tj T* 0 Tw (actually saw at the time.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+ 
+
+endstream
 endobj
 
-15 0 obj
-<</Type/Outlines/Count 2/First 16 0 R/Last 17 0 R>>
+25 0 obj
+<</Length 9175>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+/Artifact BMC
+BT /F1 9.2 Tf 11.04 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 758 Tm (declassify   /   Storage and access) Tj T* ET
+BT /F2 8.35 Tf 10.02 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 497.9324 758 Tm (PUBLIC EDITION) Tj T* ET
+1.1 w
+.698039 .121569 .172549 RG
+n 46.8 748 m 565.2 748 l S
+.7 w
+.607843 .705882 .788235 RG
+n 46.8 48 m 565.2 48 l S
+BT /F1 8.5 Tf 10.2 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
+BT /F2 8.5 Tf 10.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 560.474 31 Tm (4) Tj T* ET
+EMC
+/H2 <</MCID 0>> BDC
+BT /F2 13.5 Tf 16.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 219.3435 724 Tm (V. What survives a restart?) Tj T* ET
+EMC
+/P <</MCID 1>> BDC
+q
+1 0 0 1 46.8 673.1 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 30.5 Tm /F5 10.9 Tf 13.8 TL 1.025905 Tw (A browser refresh tells me that a page can load again. Figure 4 shows a different test. I wanted to know whether a) Tj ( ) Tj T* 0 Tw 1.824922 Tw (reviewer could sign out, wait while I replaced the application container, then sign back in and retrieve the same) Tj ( ) Tj T* 0 Tw (answer. That required a place to store the work outside the container.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Figure <</MCID 2>> BDC
+.039216 .196078 .333333 rg
+n 46.8 601.6 158.1333 60 re f*
+BT /F2 10.5 Tf 12.6 TL ET
+1 1 1 rg
+BT 1 0 0 1 106.3104 645.6 Tm (1   Save) Tj T* ET
+BT /F1 9.55 Tf 11.46 TL ET
+1 1 1 rg
+BT 1 0 0 1 85.26484 628.6 Tm (Original application) Tj T* ET
+BT /F1 9.55 Tf 11.46 TL ET
+1 1 1 rg
+BT 1 0 0 1 92.43212 616.6 Tm (writes the reply.) Tj T* ET
+1.05 w
+.039216 .196078 .333333 RG
+n 207.9333 631.6 m 223.9333 631.6 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 223.9333 631.6 m 219.7333 634.1 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 223.9333 631.6 m 219.7333 629.1 l S
+1.3 w
+.062745 .403922 .364706 RG
+n 125.8667 599.6 m 125.8667 565.6 l S
+1.3 w
+.062745 .403922 .364706 RG
+n 125.8667 565.6 m 128.3667 569.8 l S
+1.3 w
+.062745 .403922 .364706 RG
+n 125.8667 565.6 m 123.3667 569.8 l S
+.917647 .94902 .968627 rg
+n 226.9333 601.6 158.1333 60 re f*
+BT /F2 10.5 Tf 12.6 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 278.5688 645.6 Tm (2   Replace) Tj T* ET
+BT /F1 9.55 Tf 11.46 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 273.6207 628.6 Tm (The application) Tj T* ET
+BT /F1 9.55 Tf 11.46 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 265.656 616.6 Tm (container changes.) Tj T* ET
+1.05 w
+.039216 .196078 .333333 RG
+n 388.0667 631.6 m 404.0667 631.6 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 404.0667 631.6 m 399.8667 634.1 l S
+1.05 w
+.039216 .196078 .333333 RG
+n 404.0667 631.6 m 399.8667 629.1 l S
+.039216 .196078 .333333 rg
+n 407.0667 601.6 158.1333 60 re f*
+BT /F2 10.5 Tf 12.6 TL ET
+1 1 1 rg
+BT 1 0 0 1 458.1193 645.6 Tm (3   Retrieve) Tj T* ET
+BT /F1 9.55 Tf 11.46 TL ET
+1 1 1 rg
+BT 1 0 0 1 436.2441 628.6 Tm (New application checks) Tj T* ET
+BT /F1 9.55 Tf 11.46 TL ET
+1 1 1 rg
+BT 1 0 0 1 427.7446 616.6 Tm (access and reads the reply.) Tj T* ET
+1.3 w
+.062745 .403922 .364706 RG
+n 486.1333 565.6 m 486.1333 599.6 l S
+1.3 w
+.062745 .403922 .364706 RG
+n 486.1333 599.6 m 483.6333 595.4 l S
+1.3 w
+.062745 .403922 .364706 RG
+n 486.1333 599.6 m 488.6333 595.4 l S
+BT /F2 10 Tf 12 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 218.76 578.6 Tm (Same database directory throughout) Tj T* ET
+.898039 .956863 .937255 rg
+.062745 .403922 .364706 RG
+.8 w
+n 46.8 511.6 518.4 52 re B*
+BT /F2 10.9 Tf 13.08 TL ET
+.062745 .403922 .364706 rg
+BT 1 0 0 1 165.1666 543.6 Tm (Persistent storage   /   Encrypted Amazon EBS volume) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 131.475 526.6 Tm (SQLite retains the owner, question, source passage, answer and model timing.) Tj T* ET
+EMC
+/Caption <</MCID 3>> BDC
+q
+1 0 0 1 46.8 493.2 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 2.5 Tm /F6 9.9 Tf 12.4 TL (Fig. 4. Replacing the application container keeps the same database available for the reviewer\222s next sign-in.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H3 <</MCID 4>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 46.8 464.2 Tm (A. Keeping state outside the application) Tj T* ET
+EMC
+/P <</MCID 5>> BDC
+q
+1 0 0 1 46.8 337.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 107.3 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 1.939986 Tw (I used SQLite, an embedded database. The Python) Tj ( ) Tj T* 0 Tw -11 0 Td 2.881012 Tw (application opens a file in a directory on encrypted) Tj ( ) Tj T* 0 Tw .473186 Tw (Amazon Elastic Block Store \(EBS\) storage [6]. Docker) Tj ( ) Tj T* 0 Tw 2.9145 Tw (makes that directory available inside the application) Tj ( ) Tj T* 0 Tw 1.790914 Tw (container through a bind mount. Only the application) Tj ( ) Tj T* 0 Tw .8478 Tw (needs to open the database. I mounted the directory so) Tj ( ) Tj T* 0 Tw .258637 Tw (SQLite could keep its working files beside the database) Tj ( ) Tj T* 0 Tw (when the container changed.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 6>> BDC
+q
+1 0 0 1 46.8 244 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 77.7 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 3.793686 Tw (The server records an attempt before asking the) Tj ( ) Tj T* 0 Tw -11 0 Td 2.842162 Tw (model for an answer. It finishes that short database) Tj ( ) Tj T* 0 Tw 2.808943 Tw (transaction, waits for the model, then checks access) Tj ( ) Tj T* 0 Tw -0.06837 Tw (again as it saves and finalizes the reply. The saved work) Tj ( ) Tj T* 0 Tw .369267 Tw (ties the question and answer to the reviewer, the source) Tj ( ) Tj T* 0 Tw (passage, the model and the elapsed time.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 7>> BDC
+q
+1 0 0 1 46.8 165.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 62.9 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 3.221243 Tw (SQLite uses a write-ahead log here. Readers can) Tj ( ) Tj T* 0 Tw -11 0 Td 2.918475 Tw (continue while a writer adds changes, but only one) Tj ( ) Tj T* 0 Tw 5.164467 Tw (writer can work at a time [7]. Holding a write) Tj ( ) Tj T* 0 Tw 1.493512 Tw (transaction open for the entire model call could delay) Tj ( ) Tj T* 0 Tw (unrelated work, including a request to revoke access.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 8>> BDC
+q
+1 0 0 1 46.8 101.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 48.1 Tm /F5 11.1 Tf 14.8 TL 11 0 Td .001962 Tw (A second application host would change my choice. I) Tj ( ) Tj T* 0 Tw -11 0 Td 1.110562 Tw (would first evaluate a shared database service and test) Tj ( ) Tj T* 0 Tw 6.05025 Tw (how it handles concurrent updates, backups and) Tj ( ) Tj T* 0 Tw (restores.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H3 <</MCID 9>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 316.5 464.2 Tm (B. What an account controls) Tj T* ET
+EMC
+/P <</MCID 10>> BDC
+q
+1 0 0 1 316.5 322.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 122.1 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 7.350817 Tw (A one-time setup command creates the first) Tj ( ) Tj T* 0 Tw -11 0 Td 1.839 Tw (administrator. It prompts for a password and stores a) Tj ( ) Tj T* 0 Tw 6.83184 Tw (hash. The administrator creates regular accounts) Tj ( ) Tj T* 0 Tw .416812 Tw (through the workspace. In a separate browser session, I) Tj ( ) Tj T* 0 Tw .24354 Tw (tried to create a user from a regular account. The server) Tj ( ) Tj T* 0 Tw .368033 Tw (denied the request and the account list stayed the same.) Tj ( ) Tj T* 0 Tw .868029 Tw (Being able to manage accounts gives the administrator) Tj ( ) Tj T* 0 Tw 3.950657 Tw (no automatic right to open someone else\222s private) Tj ( ) Tj T* 0 Tw (conversation.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 11>> BDC
+q
+1 0 0 1 316.5 229.2 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 77.7 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 2.7395 Tw (Imagine that a reviewer signs out or loses access) Tj ( ) Tj T* 0 Tw -11 0 Td .411109 Tw (while the model is still working. A check at the start of) Tj ( ) Tj T* 0 Tw 6.002887 Tw (the request would already be out of date. The) Tj ( ) Tj T* 0 Tw .96 Tw (application checks the session and source access again) Tj ( ) Tj T* 0 Tw 2.060486 Tw (before showing the answer. It also checks ownership) Tj ( ) Tj T* 0 Tw (when the reviewer returns.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 12>> BDC
+q
+1 0 0 1 316.5 165.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 48.1 Tm /F5 11.1 Tf 14.8 TL 11 0 Td 3.238267 Tw (Revoking an account disables future sign-ins and) Tj ( ) Tj T* 0 Tw -11 0 Td 4.258286 Tw (ends its existing sessions. The database keeps the) Tj ( ) Tj T* 0 Tw 2.337112 Tw (attribution on earlier work so the history still makes) Tj ( ) Tj T* 0 Tw (sense to the next person reviewing it.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 13>> BDC
+q
+1 0 0 1 316.5 87 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 62.9 Tm /F5 11.1 Tf 14.8 TL 11 0 Td .311457 Tw (For the restart test, the application container changed) Tj ( ) Tj T* 0 Tw -11 0 Td 6.860443 Tw (and all 17 database tables matched across the) Tj ( ) Tj T* 0 Tw .225337 Tw (replacement. After a fresh sign-in I compared the saved) Tj ( ) Tj T* 0 Tw 1.87785 Tw (answer\222s hash with the original. They matched. I did) Tj ( ) Tj T* 0 Tw (not restore a backup or ask the model again.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+ 
+
+endstream
 endobj
 
-16 0 obj
-<</A<</S/GoTo/D[8 0 R/XYZ 72 756 0]>>/Next 17 0 R/Parent 15 0 R/Title(Reviewing the source)>>
+26 0 obj
+<</Length 10908>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+/Artifact BMC
+BT /F1 9.2 Tf 11.04 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 758 Tm (declassify   /   Results and limitations) Tj T* ET
+BT /F2 8.35 Tf 10.02 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 497.9324 758 Tm (PUBLIC EDITION) Tj T* ET
+1.1 w
+.698039 .121569 .172549 RG
+n 46.8 748 m 565.2 748 l S
+.7 w
+.607843 .705882 .788235 RG
+n 46.8 48 m 565.2 48 l S
+BT /F1 8.5 Tf 10.2 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+.270588 .364706 .439216 rg
+BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
+BT /F2 8.5 Tf 10.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 560.474 31 Tm (5) Tj T* ET
+EMC
+/H2 <</MCID 0>> BDC
+BT /F2 13.5 Tf 16.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 169.8322 724 Tm (VI. What I checked and what remains open) Tj T* ET
+EMC
+/P <</MCID 1>> BDC
+q
+1 0 0 1 46.8 659.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 44.3 Tm /F5 10.9 Tf 13.8 TL -0.055858 Tw (Table I compares two requests from separate tests on the hosted service. The clock started when the application sent its) Tj ( ) Tj T* 0 Tw .168394 Tw (request to vLLM and stopped when the complete response arrived. It excluded model startup, selecting the source text) Tj ( ) Tj T* 0 Tw .217255 Tw (and drawing the result in the browser. The questions and test conditions differed, so the times do not establish a speed) Tj ( ) Tj T* 0 Tw (improvement.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Caption <</MCID 2>> BDC
+BT /F2 10.45 Tf 12.54 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 186.6714 637.8 Tm (Table I. Observations from the hosted prototype) Tj T* ET
+EMC
+/Artifact BMC
+.039216 .196078 .333333 rg
+n 46.8 608.8 518.4 21 re f*
+EMC
+/TH <</MCID 3>> BDC
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 53.8 616.3 Tm (Check) Tj T* ET
+EMC
+/TH <</MCID 4>> BDC
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 158.8 616.3 Tm (Observed result) Tj T* ET
+EMC
+/TH <</MCID 5>> BDC
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 368.8 616.3 Tm (Limit of the result) Tj T* ET
+EMC
+/Artifact BMC
+.917647 .94902 .968627 rg
+n 46.8 572.8 518.4 36 re f*
+EMC
+/TH <</MCID 6>> BDC
+BT /F2 9.5 Tf 11.4 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 53.8 587.8 Tm (Saved answer) Tj T* ET
+EMC
+/TD <</MCID 7>> BDC
+q
+1 0 0 1 158.8 579.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F1 9.8 Tf 12 TL (One model call took 28.497 seconds. The) Tj ( ) Tj T* (saved answer survived the restart.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/TD <</MCID 8>> BDC
+q
+1 0 0 1 368.8 579.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F1 9.8 Tf 12 TL (This tested application replacement with) Tj ( ) Tj T* (the same storage.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Artifact BMC
+.964706 .976471 .984314 rg
+n 46.8 536.8 518.4 36 re f*
+EMC
+/TH <</MCID 9>> BDC
+BT /F2 9.5 Tf 11.4 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 53.8 551.8 Tm (Record preview) Tj T* ET
+EMC
+/TD <</MCID 10>> BDC
+q
+1 0 0 1 158.8 543.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F1 9.8 Tf 12 TL (A separate reply took 6.532 seconds. It) Tj ( ) Tj T* (identified the subject of the record.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/TD <</MCID 11>> BDC
+q
+1 0 0 1 368.8 543.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F1 9.8 Tf 12 TL (The brief reply omitted the comparison of) Tj ( ) Tj T* (two sets of prints.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Artifact BMC
+.917647 .94902 .968627 rg
+n 46.8 500.8 518.4 36 re f*
+EMC
+/TH <</MCID 12>> BDC
+BT /F2 9.5 Tf 11.4 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 53.8 515.8 Tm (Account access) Tj T* ET
+EMC
+/TD <</MCID 13>> BDC
+q
+1 0 0 1 158.8 507.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F1 9.8 Tf 12 TL (Revocation blocked an open session and a) Tj ( ) Tj T* (fresh sign-in.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/TD <</MCID 14>> BDC
+q
+1 0 0 1 368.8 507.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F1 9.8 Tf 12 TL (This covered a test account and the actions) Tj ( ) Tj T* (exercised.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Artifact BMC
+.7 w
+.039216 .196078 .333333 RG
+n 46.8 500.8 m 565.2 500.8 l S
+EMC
+/H3 <</MCID 15>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 46.8 470.8 Tm (A. Where I expect delays) Tj T* ET
+EMC
+/P <</MCID 16>> BDC
+q
+1 0 0 1 46.8 372.9 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 78.3 Tm /F5 11.1 Tf 14.9 TL 11 0 Td 1.007491 Tw (I limited the model container to 6 GiB on an 8 GiB) Tj ( ) Tj T* 0 Tw -11 0 Td 2.848586 Tw (host. One application worker admits a single model) Tj ( ) Tj T* 0 Tw 2.700267 Tw (request at a time. If 20 requests reached that check) Tj ( ) Tj T* 0 Tw .7109 Tw (together and one stayed in progress, I would expect 19) Tj ( ) Tj T* 0 Tw 1.840633 Tw (busy responses. That is a prediction from the code. I) Tj ( ) Tj T* 0 Tw (have not run that load test.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 17>> BDC
+q
+1 0 0 1 46.8 279 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 78.3 Tm /F5 11.1 Tf 14.9 TL 11 0 Td .429312 Tw (Adding web workers would give each one a separate) Tj ( ) Tj T* 0 Tw -11 0 Td 1.120367 Tw (check while they still shared the same model. I would) Tj ( ) Tj T* 0 Tw 2.354933 Tw (measure how often users had to retry, how long the) Tj ( ) Tj T* 0 Tw .251186 Tw (slowest requests took and how much memory remained) Tj ( ) Tj T* 0 Tw 2.986543 Tw (before choosing between a short queue and another) Tj ( ) Tj T* 0 Tw (model server.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 18>> BDC
+q
+1 0 0 1 46.8 200 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.4 Tm /F5 11.1 Tf 14.9 TL 11 0 Td 3.441657 Tw (Keeping data through a restart leaves a different) Tj ( ) Tj T* 0 Tw -11 0 Td .025167 Tw (question open. Could I recover the work after losing the) Tj ( ) Tj T* 0 Tw 1.264575 Tw (underlying storage? I would rehearse a restore into an) Tj ( ) Tj T* 0 Tw 2.0968 Tw (isolated environment and compare the records before) Tj ( ) Tj T* 0 Tw (relying on the recovery process.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/H3 <</MCID 19>> BDC
+BT /F2 10.3 Tf 12.36 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 316.5 470.8 Tm (B. Where I would take the project) Tj T* ET
+EMC
+/P <</MCID 20>> BDC
+q
+1 0 0 1 316.5 387.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 63.4 Tm /F5 11.1 Tf 14.9 TL 11 0 Td 4.397562 Tw (I used fictional records. I have yet to measure) Tj ( ) Tj T* 0 Tw -11 0 Td 6.8217 Tw (whether the workspace saves time or improves) Tj ( ) Tj T* 0 Tw 7.93962 Tw (recommendations. I would compare reviews of) Tj ( ) Tj T* 0 Tw .866443 Tw (unfamiliar files with and without model assistance and) Tj ( ) Tj T* 0 Tw (count missed qualifications as well as minutes spent.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 21>> BDC
+q
+1 0 0 1 316.5 323.7 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 48.5 Tm /F5 11.1 Tf 14.9 TL 11 0 Td 2.691614 Tw (For procurement records, a reviewer might find a) Tj ( ) Tj T* 0 Tw -11 0 Td 1.529587 Tw (final invoice but no signed closeout notice. The same) Tj ( ) Tj T* 0 Tw .163971 Tw (workflow could flag the missing notice before someone) Tj ( ) Tj T* 0 Tw (uses the invoice date to start a retention period.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 22>> BDC
+q
+1 0 0 1 316.5 259.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 48.5 Tm /F5 11.1 Tf 14.9 TL 11 0 Td .620787 Tw (In legal discovery, a reviewer could save two emails) Tj ( ) Tj T* 0 Tw -11 0 Td 4.8339 Tw (that give different delivery dates and explain the) Tj ( ) Tj T* 0 Tw 1.608675 Tw (discrepancy to counsel. Each use would need its own) Tj ( ) Tj T* 0 Tw (permissions, review rules and approval process.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/P <</MCID 23>> BDC
+q
+1 0 0 1 316.5 210.4 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 33.6 Tm /F5 11.1 Tf 14.9 TL 11 0 Td 1.311762 Tw (My practical test would stay the same. Can another) Tj ( ) Tj T* 0 Tw -11 0 Td 3.932367 Tw (person open the source, see what I relied on and) Tj ( ) Tj T* 0 Tw (understand why I made the recommendation?) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+/Artifact BMC
+.7 w
+.607843 .705882 .788235 RG
+n 46.8 185 m 565.2 185 l S
+EMC
+/H2 <</MCID 24>> BDC
+BT /F2 10.4 Tf 12.48 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 46.8 169 Tm (Technical references) Tj T* ET
+EMC
+/Span <</MCID 25>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 46.8 154 Tm ([1] Amazon Web Services. ) Tj T* ET
+EMC
+/Link <</MCID 26>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 160.767 154 Tm (What is Amazon EC2?) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 160.767 152.2 m 255.8245 152.2 l S
+EMC
+/Span <</MCID 27>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 46.8 141 Tm ([2] Docker. ) Tj T* ET
+EMC
+/Link <</MCID 28>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 95.11785 141 Tm (Networking in Compose) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 95.11785 139.2 m 195.4202 139.2 l S
+EMC
+/Span <</MCID 29>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 46.8 128 Tm ([3] NGINX. ) Tj T* ET
+EMC
+/Link <</MCID 30>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 95.11785 128 Tm (Beginner\222s Guide) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 95.11785 126.2 m 167.5994 126.2 l S
+EMC
+/Span <</MCID 31>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 46.8 115 Tm ([4] vLLM. ) Tj T* ET
+EMC
+/Link <</MCID 32>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 88.29495 115 Tm (Online Serving) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 88.29495 113.2 m 150.268 113.2 l S
+EMC
+/Span <</MCID 33>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 316.5 154 Tm ([5] Qwen. ) Tj T* ET
+EMC
+/Link <</MCID 34>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 359.5731 154 Tm (Qwen2.5-0.5B-Instruct model card) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 359.5731 152.2 m 503.4777 152.2 l S
+EMC
+/Span <</MCID 35>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 316.5 141 Tm ([6] Amazon Web Services. ) Tj T* ET
+EMC
+/Link <</MCID 36>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 430.467 141 Tm (Amazon EBS volumes) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 430.467 139.2 m 524.4756 139.2 l S
+EMC
+/Span <</MCID 37>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 316.5 128 Tm ([7] SQLite. ) Tj T* ET
+EMC
+/Link <</MCID 38>> BDC
+BT /F1 9.45 Tf 11.34 TL ET
+.062745 .337255 .494118 rg
+BT 1 0 0 1 363.7783 128 Tm (Write-Ahead Logging) Tj T* ET
+.4 w
+.062745 .337255 .494118 RG
+n 363.7783 126.2 m 452.5422 126.2 l S
+EMC
+/Artifact BMC
+.7 w
+.607843 .705882 .788235 RG
+n 46.8 105 m 565.2 105 l S
+EMC
+/P <</MCID 39>> BDC
+q
+1 0 0 1 46.8 74 cm
+q
+BT 1 0 0 1 0 13.75 Tm 11.5 TL /F2 9.25 Tf .094118 .172549 .243137 rg (Author\222s note.) Tj /F1 9.25 Tf ( I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the) Tj ( ) Tj T* (project materials. I am responsible for checking the work and explaining the design.) Tj ( ) Tj T* ET
+Q
+Q
+EMC
+ 
+
+endstream
 endobj
 
-17 0 obj
-<</A<</S/GoTo/D[9 0 R/XYZ 72 756 0]>>/Parent 15 0 R/Prev 16 0 R/Title(Design, testing and other uses)>>
+27 0 obj
+<</Title(Reviewing Government Records for Public Release | declassify)/Author(Kyle GW)/Subject(How I built a cloud workspace for checking sources and documenting recommendations)/Keywords(government records, public release, cloud computing, human review, declassify)>>
+endobj
+
+28 0 obj
+<</Type/Outlines/Count 5/First 29 0 R/Last 33 0 R>>
+endobj
+
+29 0 obj
+<</A<</S/GoTo/D[8 0 R/XYZ 72 756 0]>>/Next 30 0 R/Parent 28 0 R/Title(The review question)>>
+endobj
+
+30 0 obj
+<</A<</S/GoTo/D[9 0 R/XYZ 72 756 0]>>/Next 31 0 R/Parent 28 0 R/Prev 29 0 R/Title(Cloud architecture)>>
+endobj
+
+31 0 obj
+<</A<</S/GoTo/D[10 0 R/XYZ 72 756 0]>>/Next 32 0 R/Parent 28 0 R/Prev 30 0 R/Title(A model request)>>
+endobj
+
+32 0 obj
+<</A<</S/GoTo/D[11 0 R/XYZ 72 756 0]>>/Next 33 0 R/Parent 28 0 R/Prev 31 0 R/Title(Storage and access)>>
+endobj
+
+33 0 obj
+<</A<</S/GoTo/D[19 0 R/XYZ 72 756 0]>>/Parent 28 0 R/Prev 32 0 R/Title(Results and limitations)>>
+endobj
+
+34 0 obj
+<</Type/StructTreeRoot/K[35 0 R]/ParentTree 148 0 R/ParentTreeNextKey 12>>
+endobj
+
+35 0 obj
+<</Type/StructElem/S/Document/P 34 0 R/K[36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 129 0 R 132 0 R 135 0 R 138 0 R 141 0 R 144 0 R 147 0 R]>>
+endobj
+
+36 0 obj
+<</Type/StructElem/S/H1/P 35 0 R/Pg 8 0 R/K 0>>
+endobj
+
+37 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 1>>
+endobj
+
+38 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 2>>
+endobj
+
+39 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 3>>
+endobj
+
+40 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 4>>
+endobj
+
+41 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 8 0 R/K 5>>
+endobj
+
+42 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 6>>
+endobj
+
+43 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 7>>
+endobj
+
+44 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 8>>
+endobj
+
+45 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 9>>
+endobj
+
+46 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 8 0 R/K 10>>
+endobj
+
+47 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 11>>
+endobj
+
+48 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 12>>
+endobj
+
+49 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 13>>
+endobj
+
+50 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 14>>
+endobj
+
+51 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 8 0 R/K 15>>
+endobj
+
+52 0 obj
+<</Type/StructElem/S/Figure/P 35 0 R/Pg 8 0 R/K 16/Alt(Read the record. Ask a narrow question. Find the relevant passage. Check the draft. Compare the answer with the original wording. Explain the finding. Record the reason and what still needs checking.)>>
+endobj
+
+53 0 obj
+<</Type/StructElem/S/Caption/P 35 0 R/Pg 8 0 R/K 17>>
+endobj
+
+54 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 9 0 R/K 0>>
+endobj
+
+55 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 1>>
+endobj
+
+56 0 obj
+<</Type/StructElem/S/Figure/P 35 0 R/Pg 9 0 R/K 2/Alt(Browser to NGINX. The browser connects over HTTPS to the reverse proxy on one AWS EC2 host. Proxy to application. An internal Docker network connects NGINX and the FastAPI application. Application to model. A separate internal network connects FastAPI to the private vLLM service running Qwen. Application to storage. FastAPI opens a SQLite file on encrypted EBS storage. The database has no network listener.)>>
+endobj
+
+57 0 obj
+<</Type/StructElem/S/Caption/P 35 0 R/Pg 9 0 R/K 3>>
+endobj
+
+58 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 9 0 R/K 4>>
+endobj
+
+59 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 5>>
+endobj
+
+60 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 6>>
+endobj
+
+61 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 7>>
+endobj
+
+62 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 8>>
+endobj
+
+63 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 9 0 R/K 9>>
+endobj
+
+64 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 10>>
+endobj
+
+65 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 11>>
+endobj
+
+66 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 12>>
+endobj
+
+67 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 9 0 R/K 13>>
+endobj
+
+68 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 10 0 R/K 0>>
+endobj
+
+69 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 1>>
+endobj
+
+70 0 obj
+<</Type/StructElem/S/Figure/P 35 0 R/Pg 10 0 R/K 2/Alt<FEFF00420072006F007700730065007200200074006F00200046006100730074004100500049002E002000530065006E00640020007400680065002000720065007600690065007700650072201900730020007100750065007300740069006F006E0020007400680072006F0075006700680020007400680065002000700072006F00780079002E0020004600610073007400410050004900200061006E0064002000530051004C006900740065002E00200043006800650063006B0020006100630063006500730073002C002000730065006C006500630074002000740068006500200073006F007500720063006500200061006E00640020007200650063006F00720064002000740068006500200061007400740065006D00700074002E0020004600610073007400410050004900200074006F0020007000720069007600610074006500200076004C004C004D002E002000530065006E006400200074006800650020007100750065007300740069006F006E00200061006E0064002000730065006C00650063007400650064002000700061007300730061006700650073002E0020005000720069007600610074006500200076004C004C004D00200074006F00200046006100730074004100500049002E002000520065007400750072006E0020006100200063006F006D0070006C006500740065002000640072006100660074002E0020004600610073007400410050004900200061006E0064002000530051004C006900740065002E0020005200650063006800650063006B002000610063006300650073007300200061006E00640020007300610076006500200074006800650020007200650070006C00790020007700690074006800200069007400730020006F0077006E00650072002E0020004600610073007400410050004900200074006F002000620072006F0077007300650072002E002000520065007400750072006E002000740068006500200061006E007300770065007200200061006E0064002000690074007300200073006F007500720063006500730020007400680072006F0075006700680020007400680065002000700072006F00780079002E>>>
+endobj
+
+71 0 obj
+<</Type/StructElem/S/Caption/P 35 0 R/Pg 10 0 R/K 3>>
+endobj
+
+72 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 10 0 R/K 4>>
+endobj
+
+73 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 5>>
+endobj
+
+74 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 6>>
+endobj
+
+75 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 7>>
+endobj
+
+76 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 8>>
+endobj
+
+77 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 10 0 R/K 9>>
+endobj
+
+78 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 10>>
+endobj
+
+79 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 11>>
+endobj
+
+80 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 12>>
+endobj
+
+81 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 10 0 R/K 13>>
+endobj
+
+82 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 11 0 R/K 0>>
+endobj
+
+83 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 1>>
+endobj
+
+84 0 obj
+<</Type/StructElem/S/Figure/P 35 0 R/Pg 11 0 R/K 2/Alt<FEFF004200650066006F007200650020007200650070006C006100630065006D0065006E0074002E00200054006800650020006F0072006900670069006E0061006C0020006100700070006C00690063006100740069006F006E00200077007200690074006500730020007400680065002000720065007600690065007700650072201900730020007100750065007300740069006F006E002C00200061006E007300770065007200200061006E006400200073006F007500720063006500200074006F002000530051004C006900740065002E00200044007500720069006E00670020007200650070006C006100630065006D0065006E0074002E0020005200650070006C00610063006500200074006800650020006100700070006C00690063006100740069006F006E00200063006F006E007400610069006E006500720020007700680069006C00650020006B0065006500700069006E006700200074006800650020006400610074006100620061007300650020006400690072006500630074006F007200790020006F006E00200065006E00630072007900700074006500640020004500420053002000730074006F0072006100670065002E0020004100660074006500720020007200650070006C006100630065006D0065006E0074002E00200054006800650020006E006500770020006100700070006C00690063006100740069006F006E0020006F00700065006E00730020007400680065002000730061006D0065002000640061007400610062006100730065002E0020004100660074006500720020007300690067006E002D0069006E00200061006E006400200061006E002000610063006300650073007300200063006800650063006B002C00200069007400200072006500610064007300200074006800650020006F0077006E00650072201900730020007300610076006500640020007200650070006C0079002E>>>
+endobj
+
+85 0 obj
+<</Type/StructElem/S/Caption/P 35 0 R/Pg 11 0 R/K 3>>
+endobj
+
+86 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 11 0 R/K 4>>
+endobj
+
+87 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 5>>
+endobj
+
+88 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 6>>
+endobj
+
+89 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 7>>
+endobj
+
+90 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 8>>
+endobj
+
+91 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 11 0 R/K 9>>
+endobj
+
+92 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 10>>
+endobj
+
+93 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 11>>
+endobj
+
+94 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 12>>
+endobj
+
+95 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 11 0 R/K 13>>
+endobj
+
+96 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 19 0 R/K 0>>
+endobj
+
+97 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 1>>
+endobj
+
+98 0 obj
+<</Type/StructElem/S/Table/P 35 0 R/Pg 19 0 R/K[99 0 R 100 0 R 104 0 R 108 0 R 112 0 R]>>
+endobj
+
+99 0 obj
+<</Type/StructElem/S/Caption/P 98 0 R/Pg 19 0 R/K 2>>
+endobj
+
+100 0 obj
+<</Type/StructElem/S/TR/P 98 0 R/Pg 19 0 R/K[101 0 R 102 0 R 103 0 R]>>
+endobj
+
+101 0 obj
+<</Type/StructElem/S/TH/P 100 0 R/Pg 19 0 R/K 3/A<</O/Table/Scope/Column>>>>
+endobj
+
+102 0 obj
+<</Type/StructElem/S/TH/P 100 0 R/Pg 19 0 R/K 4/A<</O/Table/Scope/Column>>>>
+endobj
+
+103 0 obj
+<</Type/StructElem/S/TH/P 100 0 R/Pg 19 0 R/K 5/A<</O/Table/Scope/Column>>>>
+endobj
+
+104 0 obj
+<</Type/StructElem/S/TR/P 98 0 R/Pg 19 0 R/K[105 0 R 106 0 R 107 0 R]>>
+endobj
+
+105 0 obj
+<</Type/StructElem/S/TH/P 104 0 R/Pg 19 0 R/K 6/A<</O/Table/Scope/Row>>>>
+endobj
+
+106 0 obj
+<</Type/StructElem/S/TD/P 104 0 R/Pg 19 0 R/K 7>>
+endobj
+
+107 0 obj
+<</Type/StructElem/S/TD/P 104 0 R/Pg 19 0 R/K 8>>
+endobj
+
+108 0 obj
+<</Type/StructElem/S/TR/P 98 0 R/Pg 19 0 R/K[109 0 R 110 0 R 111 0 R]>>
+endobj
+
+109 0 obj
+<</Type/StructElem/S/TH/P 108 0 R/Pg 19 0 R/K 9/A<</O/Table/Scope/Row>>>>
+endobj
+
+110 0 obj
+<</Type/StructElem/S/TD/P 108 0 R/Pg 19 0 R/K 10>>
+endobj
+
+111 0 obj
+<</Type/StructElem/S/TD/P 108 0 R/Pg 19 0 R/K 11>>
+endobj
+
+112 0 obj
+<</Type/StructElem/S/TR/P 98 0 R/Pg 19 0 R/K[113 0 R 114 0 R 115 0 R]>>
+endobj
+
+113 0 obj
+<</Type/StructElem/S/TH/P 112 0 R/Pg 19 0 R/K 12/A<</O/Table/Scope/Row>>>>
+endobj
+
+114 0 obj
+<</Type/StructElem/S/TD/P 112 0 R/Pg 19 0 R/K 13>>
+endobj
+
+115 0 obj
+<</Type/StructElem/S/TD/P 112 0 R/Pg 19 0 R/K 14>>
+endobj
+
+116 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 19 0 R/K 15>>
+endobj
+
+117 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 16>>
+endobj
+
+118 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 17>>
+endobj
+
+119 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 18>>
+endobj
+
+120 0 obj
+<</Type/StructElem/S/H3/P 35 0 R/Pg 19 0 R/K 19>>
+endobj
+
+121 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 20>>
+endobj
+
+122 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 21>>
+endobj
+
+123 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 22>>
+endobj
+
+124 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 23>>
+endobj
+
+125 0 obj
+<</Type/StructElem/S/H2/P 35 0 R/Pg 19 0 R/K 24>>
+endobj
+
+126 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[127 0 R 128 0 R]>>
+endobj
+
+127 0 obj
+<</Type/StructElem/S/Span/P 126 0 R/Pg 19 0 R/K 25>>
+endobj
+
+128 0 obj
+<</Type/StructElem/S/Link/P 126 0 R/Pg 19 0 R/K[26<</Type/OBJR/Pg 19 0 R/Obj 12 0 R>>]>>
+endobj
+
+129 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[130 0 R 131 0 R]>>
+endobj
+
+130 0 obj
+<</Type/StructElem/S/Span/P 129 0 R/Pg 19 0 R/K 27>>
+endobj
+
+131 0 obj
+<</Type/StructElem/S/Link/P 129 0 R/Pg 19 0 R/K[28<</Type/OBJR/Pg 19 0 R/Obj 13 0 R>>]>>
+endobj
+
+132 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[133 0 R 134 0 R]>>
+endobj
+
+133 0 obj
+<</Type/StructElem/S/Span/P 132 0 R/Pg 19 0 R/K 29>>
+endobj
+
+134 0 obj
+<</Type/StructElem/S/Link/P 132 0 R/Pg 19 0 R/K[30<</Type/OBJR/Pg 19 0 R/Obj 14 0 R>>]>>
+endobj
+
+135 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[136 0 R 137 0 R]>>
+endobj
+
+136 0 obj
+<</Type/StructElem/S/Span/P 135 0 R/Pg 19 0 R/K 31>>
+endobj
+
+137 0 obj
+<</Type/StructElem/S/Link/P 135 0 R/Pg 19 0 R/K[32<</Type/OBJR/Pg 19 0 R/Obj 15 0 R>>]>>
+endobj
+
+138 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[139 0 R 140 0 R]>>
+endobj
+
+139 0 obj
+<</Type/StructElem/S/Span/P 138 0 R/Pg 19 0 R/K 33>>
+endobj
+
+140 0 obj
+<</Type/StructElem/S/Link/P 138 0 R/Pg 19 0 R/K[34<</Type/OBJR/Pg 19 0 R/Obj 16 0 R>>]>>
+endobj
+
+141 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[142 0 R 143 0 R]>>
+endobj
+
+142 0 obj
+<</Type/StructElem/S/Span/P 141 0 R/Pg 19 0 R/K 35>>
+endobj
+
+143 0 obj
+<</Type/StructElem/S/Link/P 141 0 R/Pg 19 0 R/K[36<</Type/OBJR/Pg 19 0 R/Obj 17 0 R>>]>>
+endobj
+
+144 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K[145 0 R 146 0 R]>>
+endobj
+
+145 0 obj
+<</Type/StructElem/S/Span/P 144 0 R/Pg 19 0 R/K 37>>
+endobj
+
+146 0 obj
+<</Type/StructElem/S/Link/P 144 0 R/Pg 19 0 R/K[38<</Type/OBJR/Pg 19 0 R/Obj 18 0 R>>]>>
+endobj
+
+147 0 obj
+<</Type/StructElem/S/P/P 35 0 R/Pg 19 0 R/K 39>>
+endobj
+
+148 0 obj
+<</Nums[0[36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R]1[54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R]2[68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R]3[82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R]4[96 0 R 97 0 R 99 0 R 101 0 R 102 0 R 103 0 R 105 0 R 106 0 R 107 0 R 109 0 R 110 0 R 111 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 125 0 R 127 0 R 128 0 R 130 0 R 131 0 R 133 0 R 134 0 R 136 0 R 137 0 R 139 0 R 140 0 R 142 0 R 143 0 R 145 0 R 146 0 R 147 0 R]5 128 0 R 6 131 0 R 7 134 0 R 8 137 0 R 9 140 0 R 10 143 0 R 11 146 0 R]>>
 endobj
 
 xref
-0 18
+0 149
 0000000000 65535 f 
 0000000042 00000 n 
 0000000117 00000 n 
@@ -468,18 +1934,149 @@ xref
 0000000518 00000 n 
 0000000617 00000 n 
 0000000717 00000 n 
-0000000884 00000 n 
-0000001051 00000 n 
-0000001132 00000 n 
-0000001191 00000 n 
-0000009614 00000 n 
-0000018900 00000 n 
-0000019152 00000 n 
-0000019221 00000 n 
-0000019332 00000 n 
+0000000907 00000 n 
+0000001097 00000 n 
+0000001288 00000 n 
+0000001479 00000 n 
+0000001712 00000 n 
+0000001934 00000 n 
+0000002198 00000 n 
+0000002415 00000 n 
+0000002646 00000 n 
+0000002879 00000 n 
+0000003080 00000 n 
+0000003328 00000 n 
+0000003511 00000 n 
+0000003591 00000 n 
+0000012396 00000 n 
+0000022268 00000 n 
+0000032997 00000 n 
+0000042224 00000 n 
+0000053185 00000 n 
+0000053471 00000 n 
+0000053540 00000 n 
+0000053650 00000 n 
+0000053771 00000 n 
+0000053890 00000 n 
+0000054012 00000 n 
+0000054127 00000 n 
+0000054219 00000 n 
+0000054865 00000 n 
+0000054930 00000 n 
+0000054994 00000 n 
+0000055058 00000 n 
+0000055122 00000 n 
+0000055186 00000 n 
+0000055251 00000 n 
+0000055315 00000 n 
+0000055379 00000 n 
+0000055443 00000 n 
+0000055507 00000 n 
+0000055573 00000 n 
+0000055638 00000 n 
+0000055703 00000 n 
+0000055768 00000 n 
+0000055833 00000 n 
+0000055898 00000 n 
+0000056173 00000 n 
+0000056244 00000 n 
+0000056309 00000 n 
+0000056373 00000 n 
+0000056857 00000 n 
+0000056927 00000 n 
+0000056992 00000 n 
+0000057056 00000 n 
+0000057120 00000 n 
+0000057184 00000 n 
+0000057248 00000 n 
+0000057313 00000 n 
+0000057378 00000 n 
+0000057443 00000 n 
+0000057508 00000 n 
+0000057573 00000 n 
+0000057639 00000 n 
+0000057704 00000 n 
+0000059392 00000 n 
+0000059463 00000 n 
+0000059529 00000 n 
+0000059594 00000 n 
+0000059659 00000 n 
+0000059724 00000 n 
+0000059789 00000 n 
+0000059855 00000 n 
+0000059921 00000 n 
+0000059987 00000 n 
+0000060053 00000 n 
+0000060119 00000 n 
+0000060185 00000 n 
+0000060250 00000 n 
+0000061750 00000 n 
+0000061821 00000 n 
+0000061887 00000 n 
+0000061952 00000 n 
+0000062017 00000 n 
+0000062082 00000 n 
+0000062147 00000 n 
+0000062213 00000 n 
+0000062279 00000 n 
+0000062345 00000 n 
+0000062411 00000 n 
+0000062477 00000 n 
+0000062543 00000 n 
+0000062608 00000 n 
+0000062715 00000 n 
+0000062786 00000 n 
+0000062876 00000 n 
+0000062971 00000 n 
+0000063066 00000 n 
+0000063161 00000 n 
+0000063251 00000 n 
+0000063343 00000 n 
+0000063411 00000 n 
+0000063479 00000 n 
+0000063569 00000 n 
+0000063661 00000 n 
+0000063730 00000 n 
+0000063799 00000 n 
+0000063889 00000 n 
+0000063982 00000 n 
+0000064051 00000 n 
+0000064120 00000 n 
+0000064188 00000 n 
+0000064255 00000 n 
+0000064322 00000 n 
+0000064389 00000 n 
+0000064457 00000 n 
+0000064524 00000 n 
+0000064591 00000 n 
+0000064658 00000 n 
+0000064725 00000 n 
+0000064793 00000 n 
+0000064874 00000 n 
+0000064945 00000 n 
+0000065052 00000 n 
+0000065133 00000 n 
+0000065204 00000 n 
+0000065311 00000 n 
+0000065392 00000 n 
+0000065463 00000 n 
+0000065570 00000 n 
+0000065651 00000 n 
+0000065722 00000 n 
+0000065829 00000 n 
+0000065910 00000 n 
+0000065981 00000 n 
+0000066088 00000 n 
+0000066169 00000 n 
+0000066240 00000 n 
+0000066347 00000 n 
+0000066428 00000 n 
+0000066499 00000 n 
+0000066606 00000 n 
+0000066673 00000 n 
 
 trailer
-<</Size 18/Info 14 0 R/Root 10 0 R/ID[<1C178198FBDFA51B25995D89D4102043><1C178198FBDFA51B25995D89D4102043>]>>
+<</Size 149/Info 27 0 R/Root 20 0 R/ID[<1C178198FBDFA51B25995D89D4102043><1C178198FBDFA51B25995D89D4102043>]>>
 startxref
-19453
+67521
 %%EOF
