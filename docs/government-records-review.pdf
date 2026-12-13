@@ -1,0 +1,485 @@
+%PDF-1.4
+%µ¶
+% Written by MuPDF 1.27.2
+
+1 0 obj
+<</F1 2 0 R/F2 3 0 R/F3 4 0 R/F4 5 0 R/F5 6 0 R/F6 7 0 R>>
+endobj
+
+2 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding/Name/F1>>
+endobj
+
+3 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding/Name/F2>>
+endobj
+
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-BoldItalic/Encoding/WinAnsiEncoding/Name/F3>>
+endobj
+
+5 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-Bold/Encoding/WinAnsiEncoding/Name/F4>>
+endobj
+
+6 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-Roman/Encoding/WinAnsiEncoding/Name/F5>>
+endobj
+
+7 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Times-Italic/Encoding/WinAnsiEncoding/Name/F6>>
+endobj
+
+8 0 obj
+<</Type/Page/Contents 12 0 R/MediaBox[0 0 612 792]/Parent 11 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
+endobj
+
+9 0 obj
+<</Type/Page/Contents 13 0 R/MediaBox[0 0 612 792]/Parent 11 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
+endobj
+
+10 0 obj
+<</Type/Catalog/PageMode/UseNone/Pages 11 0 R/Outlines 15 0 R>>
+endobj
+
+11 0 obj
+<</Type/Pages/Count 2/Kids[8 0 R 9 0 R]>>
+endobj
+
+12 0 obj
+<</Length 8412>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.68 w
+.666667 .74902 .8 RG
+n 46.8 48 m 565.2 48 l S
+BT /F1 8.5 Tf 10.2 TL ET
+.301961 .396078 .470588 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+.301961 .396078 .470588 rg
+BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
+BT /F2 8.5 Tf 10.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 560.474 31 Tm (1) Tj T* ET
+BT /F2 23 Tf 27.6 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 98.2985 736 Tm (Government Records Declassification) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 109.4725 714 Tm (A cloud workspace for checking sources and documenting decisions) Tj T* ET
+BT /F2 10.7 Tf 12.84 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 284.0008 692 Tm (Kyle GW) Tj T* ET
+1.2 w
+.698039 .121569 .172549 RG
+n 46.8 679 m 565.2 679 l S
+q
+1 0 0 1 46.8 599.5 cm
+q
+BT 1 0 0 1 0 55.9 Tm .661613 Tw 13.3 TL /F3 10.6 Tf .094118 .172549 .243137 rg (Abstract) Tj /F4 10.6 Tf (\227) Tj /F5 10.6 Tf (When a government record comes up for declassification review, the person reading it needs to explain what) Tj T* 0 Tw .21977 Tw (the record supports and what still needs checking. I built a cloud prototype that keeps the original passage, a draft answer) Tj T* 0 Tw .621305 Tw (and the reviewer\222s reasoning together. A reviewer can ask a question, compare the answer with the source and return to) Tj T* 0 Tw 1.23525 Tw (the same work later. This paper uses a fictional example to show why a plausible answer can still leave an important) Tj T* 0 Tw (question open.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 581.3 cm
+q
+BT 1 0 0 1 0 2.5 Tm 12.7 TL /F3 10.2 Tf .094118 .172549 .243137 rg (Index Terms) Tj /F4 10.2 Tf (\227) Tj /F5 10.2 Tf (Cloud computing, document review, declassification, human judgment.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 129.45 556.8 Tm (I.  WHY I BUILT IT) Tj T* ET
+q
+1 0 0 1 46.8 483.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .351436 Tw (I started with a simple question. If I picked up a review) Tj T* 0 Tw -11 0 Td 1.261783 Tw (a week after putting it down, could I still tell why I had) Tj T* 0 Tw -0.020543 Tw (made a recommendation? A one-line answer might remind) Tj T* 0 Tw 1.7484 Tw (me of my conclusion. It would tell me very little about) Tj T* 0 Tw (how I got there.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 415.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .005533 Tw (That matters when a reviewer has to work through older) Tj T* 0 Tw -11 0 Td 1.513327 Tw (records on a schedule. A date in a file might describe a) Tj T* 0 Tw .95764 Tw (plan, a deadline or an event that actually took place. The) Tj T* 0 Tw 1.8284 Tw (distinction can disappear when someone copies a single) Tj T* 0 Tw (sentence into a separate set of notes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 346.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.641467 Tw (My first version was a browser exercise about how a) Tj T* 0 Tw -11 0 Td .938675 Tw (person should evaluate a proposed decision. I wanted the) Tj T* 0 Tw 4.105067 Tw (next version to let a reviewer sign in from another) Tj T* 0 Tw .313275 Tw (computer and continue the work with the relevant passage) Tj T* 0 Tw (still in view.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 291.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .82754 Tw (The paper was optional. I wrote it to work through the) Tj T* 0 Tw -11 0 Td 1.2254 Tw (choices I made while building the prototype and to have) Tj T* 0 Tw 3.55025 Tw (something I could refer back to when discussing the) Tj T* 0 Tw (project later.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 93.33 269.8 Tm (II.  ONE QUESTION, TWO DATES) Tj T* ET
+q
+1 0 0 1 46.8 209.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.5065 Tw (Consider a fictional file about a footbridge. A work) Tj T* 0 Tw -11 0 Td 2.154145 Tw (order calls for repairs to finish by June 18. A June 20) Tj T* 0 Tw .834378 Tw (inspection note says that the repairs are complete and the) Tj T* 0 Tw (gate will stay closed pending a final check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 514.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 2.177044 Tw (Suppose I ask, \223When did the bridge reopen?\224 A draft) Tj T* 0 Tw 1.860236 Tw (might offer June 18. That date appears in the file, so a) Tj T* 0 Tw .39796 Tw (search would find a match. The work order only gives the) Tj T* 0 Tw (contractor a target for finishing the repairs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 459.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .099756 Tw (June 20 is a tempting second answer. But the inspection) Tj T* 0 Tw -11 0 Td .4938 Tw (note tells me the gate was still closed. I would record that) Tj T* 0 Tw .628709 Tw (the file does not establish a reopening date and look for a) Tj T* 0 Tw (later notice confirming when people could use the bridge.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 377.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 3.46315 Tw (In a declassification review, a date like this might) Tj T* 0 Tw -11 0 Td .31104 Tw (matter if the guidance calls for another look after an event) Tj T* 0 Tw .216044 Tw (takes place. I would need evidence that the event occurred) Tj T* 0 Tw .716075 Tw (before relying on that condition. The reviewer would still) Tj T* 0 Tw 4.8037 Tw (need to consider the whole record and explain the) Tj T* 0 Tw (recommendation.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 355.025 356.3 Tm (III.  KEEPING THE SOURCE IN VIEW) Tj T* ET
+q
+1 0 0 1 316 283.3 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.261 Tw (The workspace gives the reviewer a queue of records.) Tj T* 0 Tw -11 0 Td .552582 Tw (In a preview, the reviewer can read a document and ask a) Tj T* 0 Tw 2.964114 Tw (question before taking on the assignment. The answer) Tj T* 0 Tw 2.92485 Tw (comes with the passages selected for that question. A) Tj T* 0 Tw (reviewer can open them and read the surrounding text.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 201.8 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 3.205286 Tw (I kept the reviewer\222s explanation separate from the) Tj T* 0 Tw -11 0 Td -0.081933 Tw (conversation. In the bridge example, I would want the next) Tj T* 0 Tw .019356 Tw (reader to see why neither date answered the question, even) Tj T* 0 Tw 1.912044 Tw (if the draft sounded convincing. I would also want that) Tj T* 0 Tw .932133 Tw (reader to know exactly which document to look for next.) Tj T* 0 Tw (Figure 1 shows the three steps I had in mind.) Tj T* ET
+Q
+Q
+.917647 .94902 .968627 rg
+n 46.8 95 158.8 65 re f*
+BT /F2 11 Tf 13.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 84.3285 142 Tm (Read the record) Tj T* ET
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 76.87065 124 Tm (Ask a narrow question.) Tj T* ET
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 69.0476 111 Tm (Find the relevant passage.) Tj T* ET
+1.25 w
+.039216 .196078 .333333 RG
+n 209.6 128 m 222.6 128 l S
+1.25 w
+.039216 .196078 .333333 RG
+n 218.6 131.2 m 222.6 128 l S
+1.25 w
+.039216 .196078 .333333 RG
+n 218.6 124.8 m 222.6 128 l S
+.917647 .94902 .968627 rg
+n 226.6 95 158.8 65 re f*
+BT /F2 11 Tf 13.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 265.9655 142 Tm (Check the draft) Tj T* ET
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 251.0155 124 Tm (Compare the answer with) Tj T* ET
+BT /F1 9.7 Tf 11.64 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 262.6022 111 Tm (the original wording.) Tj T* ET
+1.25 w
+.039216 .196078 .333333 RG
+n 389.4 128 m 402.4 128 l S
+1.25 w
+.039216 .196078 .333333 RG
+n 398.4 131.2 m 402.4 128 l S
+1.25 w
+.039216 .196078 .333333 RG
+n 398.4 124.8 m 402.4 128 l S
+.039216 .196078 .333333 rg
+n 406.4 95 158.8 65 re f*
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 436.597 142 Tm (Explain the finding) Tj T* ET
+BT /F1 9.7 Tf 11.64 TL ET
+1 1 1 rg
+BT 1 0 0 1 436.4658 124 Tm (Record the reason and) Tj T* ET
+BT /F1 9.7 Tf 11.64 TL ET
+1 1 1 rg
+BT 1 0 0 1 430.8107 111 Tm (what still needs checking.) Tj T* ET
+BT /F6 9.6 Tf 11.52 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 46.8 78 Tm (Fig. 1.  The reviewer checks the source before deciding what to recommend.) Tj T* ET
+ 
+
+endstream
+endobj
+
+13 0 obj
+<</Length 9229>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 9.2 Tf 11.04 TL ET
+.301961 .396078 .470588 rg
+BT 1 0 0 1 46.8 758 Tm (declassify   /   Government records declassification) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 498.3352 758 Tm (PUBLIC EDITION) Tj T* ET
+1.1 w
+.698039 .121569 .172549 RG
+n 46.8 748 m 565.2 748 l S
+.68 w
+.666667 .74902 .8 RG
+n 46.8 48 m 565.2 48 l S
+BT /F1 8.5 Tf 10.2 TL ET
+.301961 .396078 .470588 rg
+BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT /F1 8.5 Tf 10.2 TL ET
+.301961 .396078 .470588 rg
+BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
+BT /F2 8.5 Tf 10.2 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 560.474 31 Tm (2) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 105.56 723 Tm (IV.  WHY USE THE CLOUD?) Tj T* ET
+q
+1 0 0 1 46.8 663 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.522444 Tw (A browser can display a document on its own. The) Tj T* 0 Tw -11 0 Td .7696 Tw (harder part is letting a person change computers and pick) Tj T* 0 Tw 1.095844 Tw (up the same review without sending copies of the record) Tj T* 0 Tw (and notes back and forth.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 581.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.473375 Tw (The cloud service keeps a reviewer\222s work with the) Tj T* 0 Tw -11 0 Td 2.74465 Tw (account. When a reviewer asks a factual question, the) Tj T* 0 Tw .235371 Tw (application selects passages from records the reviewer can) Tj T* 0 Tw 2.372556 Tw (read. A language model uses those passages to draft a) Tj T* 0 Tw .866178 Tw (reply. The application keeps the result with the source so) Tj T* 0 Tw (the reviewer can reopen it later.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 526 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .4077 Tw (Retrieving that reply is different from asking the model) Tj T* 0 Tw -11 0 Td -0.05375 Tw (the same question twice. The second answer could change.) Tj T* 0 Tw 1.6767 Tw (To understand an earlier recommendation, I need to see) Tj T* 0 Tw (the answer that was available at the time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 470.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .560267 Tw (Some questions are simpler. If I ask how many records) Tj T* 0 Tw -11 0 Td .899156 Tw (are in my queue, the application can count them directly.) Tj T* 0 Tw .07254 Tw (Using a model to estimate the answer would add work and) Tj T* 0 Tw (give it a chance to get an exact count wrong.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 389.21 723 Tm (V.  WHAT I CHECKED) Tj T* ET
+q
+1 0 0 1 316 650 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.445114 Tw (I tried the workflow with separate administrator and) Tj T* 0 Tw -11 0 Td 2.885371 Tw (reviewer accounts. The reviewer asked a question and) Tj T* 0 Tw .97445 Tw (signed out. After restarting the application, I signed back) Tj T* 0 Tw .998089 Tw (in and compared the saved answer with the original. The) Tj T* 0 Tw (text matched.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 594.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .745575 Tw (I also checked what happened when access ended. The) Tj T* 0 Tw -11 0 Td .9062 Tw (administrator revoked the test account while a reviewer\222s) Tj T* 0 Tw 1.30835 Tw (session was open. The reviewer could no longer retrieve) Tj T* 0 Tw (the answer or sign in again.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 513 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.216289 Tw (The most useful check was reading the source. In one) Tj T* 0 Tw -11 0 Td 2.111089 Tw (exercise, a model identified the subject of a record but) Tj T* 0 Tw .459025 Tw (skipped a distinction between what was planned and what) Tj T* 0 Tw 1.537657 Tw (the available material confirmed. The answer helped me) Tj T* 0 Tw 3.81116 Tw (find my bearings. I still had to read the passage to) Tj T* 0 Tw (understand what I could reasonably conclude.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 470.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 28.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 4.424967 Tw (Table I separates these observations. A successful) Tj T* 0 Tw -11 0 Td 2.145244 Tw (sign-in and an accurate reading of a document are two) Tj T* 0 Tw (different things to test.) Tj T* ET
+Q
+Q
+BT /F2 9.6 Tf 11.52 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 287.3328 446 Tm (TABLE I) Tj T* ET
+BT /F6 10.3 Tf 12.36 TL ET
+.094118 .172549 .243137 rg
+BT 1 0 0 1 200.2962 432 Tm (What the checks on the cloud prototype established) Tj T* ET
+.039216 .196078 .333333 rg
+n 46.8 401 518.4 22 re f*
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 54.8 408.5 Tm (Check) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 166.8 408.5 Tm (Observed result) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 368.8 408.5 Tm (Limit of the result) Tj T* ET
+.917647 .94902 .968627 rg
+n 46.8 364 518.4 37 re f*
+BT /F2 9.4 Tf 11.28 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 54.8 379.5 Tm (Return to a record) Tj T* ET
+q
+1 0 0 1 166.8 370.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL -0.124286 Tw (A reviewer retrieved the same answer after the) Tj T* 0 Tw (application restarted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368.8 370.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (This did not test recovery after the loss of the) Tj T* (underlying storage.) Tj T* ET
+Q
+Q
+.964706 .976471 .984314 rg
+n 46.8 327 518.4 37 re f*
+BT /F2 9.4 Tf 11.28 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 54.8 342.5 Tm (End access) Tj T* ET
+q
+1 0 0 1 166.8 333.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (Revocation blocked both an open session and) Tj T* (a new sign-in.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368.8 333.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (The check covered a test account and the) Tj T* (actions exercised.) Tj T* ET
+Q
+Q
+.917647 .94902 .968627 rg
+n 46.8 290 518.4 37 re f*
+BT /F2 9.4 Tf 11.28 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 54.8 305.5 Tm (Check an answer) Tj T* ET
+q
+1 0 0 1 166.8 296.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (One draft identified the subject but missed a) Tj T* (qualification in the record.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368.8 296.6 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 14.2 Tm /F5 10 Tf 12.1 TL (A useful summary can still leave a material) Tj T* (detail unresolved.) Tj T* ET
+Q
+Q
+.8 w
+.039216 .196078 .333333 RG
+n 46.8 290 m 565.2 290 l S
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 130 263 Tm (VI.  OTHER USES) Tj T* ET
+q
+1 0 0 1 46.8 190 cm
+q
+BT 1 0 0 1 0 54.4 Tm 11 0 Td 1.816686 Tw 13 TL /F6 10.6 Tf .094118 .172549 .243137 rg (Procurement records.) Tj /F5 10.6 Tf ( A records officer might need a) Tj T* 0 Tw -11 0 Td 1.391467 Tw (contract closeout date to apply a retention schedule. If a) Tj T* 0 Tw .537578 Tw (file contains a final invoice but no signed closeout notice,) Tj T* 0 Tw 2.446525 Tw (the reviewer could flag the missing notice and explain) Tj T* 0 Tw (why the date remains open.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 134.5 cm
+q
+BT 1 0 0 1 0 41.4 Tm 11 0 Td 4.7147 Tw 13 TL /F6 10.6 Tf .094118 .172549 .243137 rg (Legal discovery.) Tj /F5 10.6 Tf ( Two emails might give different) Tj T* 0 Tw -11 0 Td 1.0664 Tw (delivery dates for the same order. A reviewer could save) Tj T* 0 Tw 1.195725 Tw (both passages with a note explaining the discrepancy for) Tj T* 0 Tw (counsel to consider.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 105 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 15.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.9182 Tw (Both are proposals. Each would need its own review) Tj T* 0 Tw -11 0 Td (rules and permissions.) Tj T* ET
+Q
+Q
+BT /F2 10 Tf 12 TL ET
+.039216 .196078 .333333 rg
+BT 1 0 0 1 375.315 263 Tm (VII.  WHAT REMAINS OPEN) Tj T* ET
+q
+1 0 0 1 316 190 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .887689 Tw (I tested the prototype with fictional records. I have yet) Tj T* 0 Tw -11 0 Td 1.028711 Tw (to measure whether it saves time or improves the quality) Tj T* 0 Tw 3.43895 Tw (of recommendations. A useful next step would be to) Tj T* 0 Tw 3.342686 Tw (compare reviews of unfamiliar files with and without) Tj T* 0 Tw (model assistance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316 121.5 cm
+q
+.094118 .172549 .243137 rg
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.212756 Tw (I would track missed qualifications as well as time. A) Tj T* 0 Tw -11 0 Td .01636 Tw (faster review would mean little to me if another reader had) Tj T* 0 Tw .213689 Tw (to reopen the file to reconstruct the decision. The practical) Tj T* 0 Tw .89934 Tw (test is whether that reader can find the source and follow) Tj T* 0 Tw (the reasoning.) Tj T* ET
+Q
+Q
+.68 w
+.666667 .74902 .8 RG
+n 46.8 93 m 565.2 93 l S
+q
+1 0 0 1 46.8 61 cm
+q
+BT 1 0 0 1 0 14.8 Tm 12 TL /F2 9.2 Tf .301961 .396078 .470588 rg (Author\222s note.) Tj /F1 9.2 Tf ( I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the) Tj T* (project materials. Reviewers remain responsible for checking sources and explaining their recommendations.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+
+14 0 obj
+<</Title(Government Records Declassification)/Author(Kyle GW)/Subject(A cloud workspace for checking sources and documenting decisions)/Keywords(government records, declassification, cloud computing, document review)>>
+endobj
+
+15 0 obj
+<</Type/Outlines/Count 2/First 16 0 R/Last 17 0 R>>
+endobj
+
+16 0 obj
+<</A<</S/GoTo/D[8 0 R/XYZ 72 756 0]>>/Next 17 0 R/Parent 15 0 R/Title(Reviewing the source)>>
+endobj
+
+17 0 obj
+<</A<</S/GoTo/D[9 0 R/XYZ 72 756 0]>>/Parent 15 0 R/Prev 16 0 R/Title(Design, testing and other uses)>>
+endobj
+
+xref
+0 18
+0000000000 65535 f 
+0000000042 00000 n 
+0000000117 00000 n 
+0000000214 00000 n 
+0000000316 00000 n 
+0000000420 00000 n 
+0000000518 00000 n 
+0000000617 00000 n 
+0000000717 00000 n 
+0000000884 00000 n 
+0000001051 00000 n 
+0000001132 00000 n 
+0000001191 00000 n 
+0000009655 00000 n 
+0000018936 00000 n 
+0000019172 00000 n 
+0000019241 00000 n 
+0000019352 00000 n 
+
+trailer
+<</Size 18/Info 14 0 R/Root 10 0 R/ID[<1C178198FBDFA51B25995D89D4102043><1C178198FBDFA51B25995D89D4102043>]>>
+startxref
+19473
+%%EOF

@@ -1,0 +1,13 @@
+# Only the public site and its two reviewed publications belong here.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/404.html
+!/docs/mark.svg
+!/docs/site.css
+!/docs/government-records-overview.pdf
+!/docs/government-records-review.pdf
