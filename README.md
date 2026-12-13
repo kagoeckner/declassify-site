@@ -8,4 +8,4 @@ This public site introduces a cloud prototype for government records declassific
 
 GitHub Pages publishes the static files in `docs/` on `main`. Open `docs/index.html` in a browser for a local preview. The site has no build step, external scripts or analytics.
 
-The working application and technical review materials are available by invitation. See [project access](https://kagoeckner.github.io/declassify-site/#deployment). Please keep access requests and personal details out of public GitHub comments.
+Repository review and demo accounts are available by separate invitation. See [project access](https://kagoeckner.github.io/declassify-site/#deployment). Please keep access requests and personal details out of public GitHub comments.
