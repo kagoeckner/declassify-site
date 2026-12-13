@@ -6,7 +6,7 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="description" content="Help agencies review government records for public release sooner, improve transparency and make it easier for people to hold officials accountable.">
-  <title>declassify · Government records for public release</title>
+  <title>Public Release Review · Government records</title>
   <script src="access.js" defer></script>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
@@ -14,12 +14,12 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap home-header">
-    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
+    <span class="brand"><img src="mark.svg" width="43" height="43" alt="">Public Release Review</span>
     <nav aria-label="Project">
       <a href="#materials">Paper and slides</a>
-      <a href="#deployment">Request access</a>
+      <a href="#deployment">Repositories</a>
     </nav>
-    <a class="button navy login" id="login" href="#deployment" rel="noreferrer">Demo access</a>
+    <a class="button navy login" id="login" href="#session" rel="noreferrer">Demo info</a>
   </header>
   <main id="main">
     <div class="hero">
@@ -27,10 +27,11 @@
         <div>
           <h1>Release government records sooner</h1>
           <p class="lead">Timely access to government records strengthens transparency and accountability. AI helps reviewers find key passages and explain what still needs protection, so agencies can decide sooner what to release to the public.</p>
-          <div class="actions">
-            <a class="button gold" href="government-records-overview.pdf">View presentation <span>PDF</span></a>
-            <a class="button outline" href="#deployment">Review deployment</a>
+          <div class="request-box">
+            <a class="button gold request" href="https://docs.google.com/forms/d/e/1FAIpQLScHQqSMyt-FK5Xy5IRy5DfVht3HRORDdmK3zoig3_XQ4tdbZQ/viewform" rel="noreferrer" aria-describedby="form-note">Request access</a>
+            <p id="form-note">Ask for a demo account, private repository access or both.</p>
           </div>
+          <p id="session">Sign-in is available during scheduled sessions with an assigned account.</p>
         </div>
         <figure>
           <figcaption>Review example <span>Fictional record</span></figcaption>
@@ -39,34 +40,10 @@
             <dt>Review question</dt>
             <dd>Can the entire report be released to the public?</dd>
             <dt>Reviewer’s note</dt>
-            <dd>I recommend declassifying the passages that match the published findings. The appendix needs a separate review before the agency decides what to release.</dd>
+            <dd>I recommend releasing the passages that match the published findings. The agency should review the appendix separately before deciding whether to release it.</dd>
           </dl>
         </figure>
       </div>
-    </div>
-    <div class="tint">
-      <section class="wrap access" id="deployment" aria-labelledby="access">
-        <h2 id="access">Project access</h2>
-        <p id="availability">Use the sign-in instructions in your invitation for scheduled sessions.</p>
-        <p id="active-session" hidden>Already have a demo account? <a id="login-inline" href="#deployment" rel="noreferrer">Log in to the workspace</a>.</p>
-        <div class="pair requests">
-          <div>
-            <h3>Try the workspace</h3>
-            <p>Review a fictional record, check an AI draft against the source and save your recommendation.</p>
-            <a class="button navy request" href="https://docs.google.com/forms/d/e/1FAIpQLScHQqSMyt-FK5Xy5IRy5DfVht3HRORDdmK3zoig3_XQ4tdbZQ/viewform?usp=pp_url&amp;entry.2018355712=Request+a+demo+user+account" rel="noreferrer" aria-describedby="form-note">Request a demo account</a>
-          </div>
-          <div>
-            <h3>Review the private repository</h3>
-            <p>Inspect the application code, backend, deployment configuration and test results on GitHub.</p>
-            <a class="button navy request" href="https://docs.google.com/forms/d/e/1FAIpQLScHQqSMyt-FK5Xy5IRy5DfVht3HRORDdmK3zoig3_XQ4tdbZQ/viewform?usp=pp_url&amp;entry.2018355712=Review+the+private+repository" rel="noreferrer" aria-describedby="form-note">Request repository access</a>
-          </div>
-        </div>
-        <p id="form-note">You can select either or both options on the Google Form. I’ll follow up by email.</p>
-        <div class="repo-links">
-          <a rel="noreferrer" href="https://github.com/kagoeckner/declassify-site">Public site repository</a>
-          <a rel="noreferrer" href="https://github.com/kagoeckner/declassify">Private repository for invited reviewers</a>
-        </div>
-      </section>
     </div>
     <section class="wrap materials" id="materials" aria-labelledby="read">
       <p class="label">Paper and slides</p>
@@ -85,7 +62,22 @@
         </article>
       </div>
     </section>
+    <div class="tint">
+      <section class="wrap access" id="deployment" aria-labelledby="access">
+        <h2 id="access">Project repositories</h2>
+        <div class="pair resources">
+          <article>
+            <h3><a rel="noreferrer" href="https://github.com/kagoeckner/declassify-site">Public site repository</a></h3>
+            <p>Explore the source for this overview, the paper and the slides.</p>
+          </article>
+          <article>
+            <h3><a rel="noreferrer" href="https://github.com/kagoeckner/declassify">Private application repository</a></h3>
+            <p>Invited reviewers can inspect the web application, backend, deployment configuration and test results. Sign in to GitHub with the invited account.</p>
+          </article>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap"><span>Public Release Review · Kyle GW</span></footer>
 </body>
 </html>

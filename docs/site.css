@@ -19,13 +19,13 @@ a:hover { text-decoration-thickness: 2px }
 .skip { position: absolute; top: .4rem; left: .4rem; background: white; padding: .7rem; transform: translateY(-160%) }
 .skip:focus { transform: none }
 .wrap { width: min(70rem, 90%); margin-inline: auto }
-header, footer, .brand, nav, .actions, .button, figcaption {
+header, footer, .brand, nav, .button, figcaption {
   display: flex; align-items: center; flex-wrap: wrap; gap: 1rem;
 }
 header, footer, figcaption { justify-content: space-between }
 header { padding-block: 1rem }
 .brand, nav a { color: var(--navy); text-decoration: none; font-weight: 650 }
-.brand { font-size: 1.48rem; letter-spacing: -.035em; gap: .6rem }
+.brand { font-size: clamp(1.12rem, 2.1vw, 1.4rem); letter-spacing: -.035em; line-height: 1.15; gap: .6rem; flex-wrap: nowrap }
 nav { gap: clamp(.9rem, 4vw, 2rem); font-size: .96rem }
 nav a:hover { text-decoration: underline }
 nav a, footer a { padding-block: .55rem }
@@ -38,13 +38,15 @@ h1, h2 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.09; marg
 h1 { font-size: clamp(1.9rem, 4.3vw, 3.85rem); overflow-wrap: anywhere }
 h2 { color: var(--navy); font-size: clamp(1.85rem, 3.5vw, 2.65rem) }
 .lead { color: #e2edf6; font-size: 1.17rem; max-width: 45ch; text-wrap: pretty }
-.actions { margin-top: 1.6rem; gap: .8rem }
+.request-box { display: flex; gap: 1.1rem; align-items: center; margin-top: 1.65rem }
+#form-note { color: #e2edf6; font-size: .98rem; max-width: 34ch; line-height: 1.45 }
+#session { margin-top: 1rem; font-size: .95rem; color: var(--gold) }
 .button { text-decoration: none; padding: .75rem 1.1rem; border: 1px solid transparent; font-weight: 680; border-radius: .28rem; line-height: 1.4; gap: .65rem }
-.button span { font-size: .72em; letter-spacing: .05em; border-left: 1px solid; padding-left: .6rem }
+.request { flex-shrink: 0 }
 .button:hover { text-decoration: underline }
 .gold { background: var(--gold); color: var(--navy) }
 .navy { background: var(--navy); color: white }
-.outline { border-color: currentColor; color: inherit }
+.hero :focus-visible { outline-color: white }
 figure { background: white; color: var(--ink); border-radius: .28rem; padding: clamp(1.25rem, 2.9vw, 2.3rem); border-top: .3rem solid var(--gold) }
 figcaption { gap: .25rem }
 figcaption span { color: var(--muted); font-weight: 520; letter-spacing: normal; text-transform: none; font-size: .91rem }
@@ -70,7 +72,8 @@ footer { padding-block: 1.1rem }
 }
 @media (max-width: 35rem) {
   header { flex-direction: column; align-items: start; gap: .2rem; padding-bottom: .5rem }
-  .actions { align-items: stretch; flex-direction: column }
+  .request-box { align-items: flex-start; flex-direction: column; gap: .7rem }
+  #form-note { max-width: 38ch }
   .button { justify-content: center }
 }
 .home-header { justify-content: flex-start; column-gap: 2rem }
@@ -78,22 +81,18 @@ footer { padding-block: 1.1rem }
 .login { padding: .66rem 1.3rem; justify-content: center }
 .access { padding-block: clamp(2rem, 4vw, 3.5rem) }
 .access h2 { margin-block: 0 .65rem }
-.requests { grid-template-columns: 1fr 1fr; gap: 2.4rem; align-items: start; margin-block: 1.75rem }
-.requests h3 { color: var(--navy); margin-bottom: .4rem }
-.requests p { max-width: 51ch }
-.requests > div { display: flex; flex-direction: column; align-items: flex-start; height: 100% }
-.requests p { margin-bottom: 1rem }
-.request { margin-top: auto }
-#form-note { font-size: .98rem; color: var(--muted); margin-bottom: 1.3rem }
-.repo-links { display: flex; flex-wrap: wrap; gap: .7rem 2rem; border-top: 1px solid var(--line); padding-top: 1.3rem; font-weight: 600 }
-@media (max-width: 46rem) {
+.access .resources { margin-top: 1.2rem }
+@media (min-width: 55.01rem) and (max-width: 67rem) {
+  .request-box { align-items: flex-start; flex-direction: column; gap: .65rem }
+}
+@media (max-width: 50rem) {
   .home-header { display: grid; grid-template-columns: 1fr auto; gap: .5rem; padding-bottom: .5rem; align-items: center }
   .home-header nav { grid-area: 2 / 1 / 3 / 3; margin-left: 0; gap: clamp(.85rem, 6vw, 2rem); font-size: .93rem }
   .home-header .login { grid-area: 1 / 2; padding: .6rem .8rem }
-  .requests { grid-template-columns: 1fr; gap: 1.7rem }
+  .brand img { flex-shrink: 0 }
 }
-@media (max-width: 23rem) {
-  .home-header .brand { font-size: 1.17rem; gap: .35rem }
+@media (max-width: 28rem) {
+  .home-header .brand { font-size: 1.1rem; gap: .48rem; text-wrap: balance }
   .home-header .brand img { width: 33px; height: 33px }
   .home-header .login, .request { font-size: .93rem; padding: .7rem }
 }

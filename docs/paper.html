@@ -5,26 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="description" content="A cloud workspace for checking sources and documenting decisions. Read the full public paper, including the review example, tests and limitations.">
-  <title>Government Records Declassification · Public paper · declassify</title>
+  <meta name="description" content="A cloud workspace for checking sources and documenting recommendations. Read how a reviewer checks an AI draft before recommending what to release to the public.">
+  <title>Reviewing Government Records for Public Release · Public Release Review</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
-    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Deployment</a></nav>
+    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">Public Release Review</a>
+    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Repositories</a></nav>
   </header>
   <main class="reading" id="main">
     <p class="label">Public edition</p>
-    <h1>Government Records Declassification</h1>
-    <p>A cloud workspace for checking sources and documenting decisions</p>
+    <h1>Reviewing Government Records for Public Release</h1>
+    <p>A cloud workspace for checking sources and documenting recommendations</p>
     <p>By Kyle GW · <a href="government-records-review.pdf">Read the paper as a PDF (2 pages)</a></p>
 
     <h2>Abstract</h2>
-    <p>When a government record comes up for declassification review, the person reading it needs to explain what the record supports and what still needs checking. I built a cloud prototype that keeps the original passage, a draft answer and the reviewer’s reasoning together. A reviewer can ask a question, compare the answer with the source and return to the same work later. This paper uses a fictional example to show why a plausible answer can still leave an important question open.</p>
-    <p><strong>Index terms</strong> — Cloud computing, document review, declassification, human judgment.</p>
+    <p>If a town says it finished a project on time, residents should be able to check that claim while it still matters. Timely access to government records helps people hold officials accountable. I built a cloud prototype to help reviewers prepare records for public release. A reviewer can compare an AI draft with the original passage, explain a recommendation and return to the work later. A fictional repair file shows what can go wrong when an answer drops an important detail.</p>
+    <p><strong>Index terms</strong> — Cloud computing, document review, public release, human judgment.</p>
 
     <h2>I. Why I built it</h2>
     <p>I started with a simple question. If I picked up a review a week after putting it down, could I still tell why I had made a recommendation? A one-line answer might remind me of my conclusion. It would tell me very little about how I got there.</p>
@@ -36,7 +36,7 @@
     <p>Consider a fictional file about a footbridge. A work order calls for repairs to finish by June 18. A June 20 inspection note says that the repairs are complete and the gate will stay closed pending a final check.</p>
     <p>Suppose I ask, “When did the bridge reopen?” A draft might offer June 18. That date appears in the file, so a search would find a match. The work order only gives the contractor a target for finishing the repairs.</p>
     <p>June 20 is a tempting second answer. But the inspection note tells me the gate was still closed. I would record that the file does not establish a reopening date and look for a later notice confirming when people could use the bridge.</p>
-    <p>In a declassification review, a date like this might matter if the guidance calls for another look after an event takes place. I would need evidence that the event occurred before relying on that condition. The reviewer would still need to consider the whole record and explain the recommendation.</p>
+    <p>I could recommend releasing the work order and the inspection note if both passed review, even with the reopening date unresolved. The prototype records my recommendation and the reasons for it. An authorized official decides what to release to the public.</p>
 
     <h2>III. Keeping the source in view</h2>
     <p>The workspace gives the reviewer a queue of records. In a preview, the reviewer can read a document and ask a question before taking on the assignment. The answer comes with the passages selected for that question. A reviewer can open them and read the surrounding text.</p>
@@ -103,6 +103,6 @@
     <h2>Author’s note</h2>
     <p>I used AI tools to help design and build the prototype, prepare fictional examples, write tests and draft the project materials. Reviewers remain responsible for checking sources and explaining their recommendations.</p>
   </main>
-  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap"><span>Public Release Review · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

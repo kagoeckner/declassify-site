@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="description" content="Read the eight-slide presentation on government records declassification, including text descriptions of the review process and cloud workspace.">
-  <title>Government records declassification · Presentation outline · declassify</title>
+  <meta name="description" content="Read the eight-slide presentation on reviewing government records for public release, including text descriptions of the review process and cloud workspace.">
+  <title>Reviewing Government Records for Public Release · Presentation outline · Public Release Review</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
-    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Deployment</a></nav>
+    <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">Public Release Review</a>
+    <nav aria-label="Project"><a href="./#materials">Paper and slides</a><a href="./#deployment">Repositories</a></nav>
   </header>
   <main class="reading" id="main">
     <p class="label">Presentation outline</p>
-    <h1>Government records declassification</h1>
+    <h1>Reviewing Government Records for Public Release</h1>
     <p>This outline includes the text and diagrams from all eight slides. <a href="government-records-overview.pdf">View the presentation (PDF)</a>.</p>
 
     <h2 id="slide-1">Slide 1 · A cloud workspace for review</h2>
-    <p>An analyst can ask a question, compare an AI draft with the record and explain a recommendation in their own words.</p>
+    <p>People need reliable information about how government works. Reviewers can check an AI draft against the original record and explain what they recommend releasing.</p>
     <p>This is a prototype using fictional records. The reviewer works through three questions in order.</p>
     <ol>
       <li><strong>Record</strong> — What does the source say?</li>
@@ -31,7 +31,7 @@
     </ol>
 
     <h2 id="slide-2">Slide 2 · What does the date actually tell us?</h2>
-    <p>A reviewer needs to establish when a report was sent. The file contains a planning note.</p>
+    <p>A reviewer preparing a public timeline needs to know when a report was sent. The file contains a planning note.</p>
     <dl>
       <dt>Planning note, 8 May</dt>
       <dd>“The team <strong>plans to send</strong> the final report by 14 May.”</dd>
@@ -43,7 +43,7 @@
     <p>The note gives a target date. The file contains no delivery receipt. The words “plans to” change what a reviewer can reasonably conclude.</p>
 
     <h2 id="slide-3">Slide 3 · How a reviewer builds a recommendation</h2>
-    <p>In a declassification review, the analyst checks the source and explains what still needs verification.</p>
+    <p>Before recommending public release, the reviewer checks the source and explains what still needs verification.</p>
     <ol>
       <li><strong>Open a record.</strong> Read the assigned record. Identify the passages that bear on the question under review.</li>
       <li><strong>Ask a question.</strong> Ask the assistant a narrow question. Open the passages that informed its reply.</li>
@@ -55,7 +55,7 @@
     <p>A reviewer can return from another browser and recover the conversation with its source.</p>
     <p>The diagram follows a question from the reviewer to the cloud workspace. The workspace handles both the AI request and the saved conversation.</p>
     <ol>
-      <li><strong>Reviewer.</strong> Sign in and ask about a record.</li>
+      <li><strong>Reviewer.</strong> Ask about an assigned record.</li>
       <li><strong>Cloud workspace.</strong> Check access and select the relevant source passages.
         <ul>
           <li><strong>AI assistance.</strong> Draft a reply using the selected passages.</li>
@@ -85,9 +85,9 @@
       <dt>Read a source</dt>
       <dd>A reviewer asked about a record from its preview, opened the supporting passage and compared it with the model’s answer.</dd>
       <dt>Return to saved work</dt>
-      <dd>In a separate test, the reviewer signed in after an application restart and retrieved the original answer.</dd>
+      <dd>In a separate test, the reviewer reopened the saved conversation after an application restart and retrieved the original answer.</dd>
       <dt>End account access</dt>
-      <dd>After the administrator revoked access, the open session could no longer retrieve the conversation. A new sign-in also failed.</dd>
+      <dd>After the administrator revoked access, the open session could no longer retrieve the conversation. A new session was also denied.</dd>
     </dl>
     <p>These checks tested access and persistence. Model accuracy needs its own evaluation.</p>
 
@@ -109,8 +109,8 @@
       <dt>Readiness</dt>
       <dd>Use fictional cases to test permissions, handoffs and recovery. Confirm who can make each decision before expanding the pilot.</dd>
     </dl>
-    <p>The analyst explains the recommendation. The responsible authority makes the decision.</p>
+    <p>The reviewer explains what to release and why. Only the authorized decision maker can approve public release.</p>
   </main>
-  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
+  <footer class="wrap"><span>Public Release Review · Kyle GW</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

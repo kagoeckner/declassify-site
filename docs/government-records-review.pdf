@@ -47,7 +47,7 @@ endobj
 endobj
 
 12 0 obj
-<</Length 8412>>
+<</Length 8371>>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .68 w
@@ -55,19 +55,19 @@ stream
 n 46.8 48 m 565.2 48 l S
 BT /F1 8.5 Tf 10.2 TL ET
 .301961 .396078 .470588 rg
-BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT 1 0 0 1 46.8 31 Tm (Public Release Review   /   Public edition) Tj T* ET
 BT /F1 8.5 Tf 10.2 TL ET
 .301961 .396078 .470588 rg
 BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
 BT /F2 8.5 Tf 10.2 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 560.474 31 Tm (1) Tj T* ET
-BT /F2 23 Tf 27.6 TL ET
+BT /F2 21 Tf 25.2 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 98.2985 736 Tm (Government Records Declassification) Tj T* ET
+BT 1 0 0 1 50.4195 736 Tm (Reviewing Government Records for Public Release) Tj T* ET
 BT /F1 13 Tf 15.6 TL ET
 .094118 .172549 .243137 rg
-BT 1 0 0 1 109.4725 714 Tm (A cloud workspace for checking sources and documenting decisions) Tj T* ET
+BT 1 0 0 1 84.909 714 Tm (A cloud workspace for checking sources and documenting recommendations) Tj T* ET
 BT /F2 10.7 Tf 12.84 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 284.0008 692 Tm (Kyle GW) Tj T* ET
@@ -77,13 +77,13 @@ n 46.8 679 m 565.2 679 l S
 q
 1 0 0 1 46.8 599.5 cm
 q
-BT 1 0 0 1 0 55.9 Tm .661613 Tw 13.3 TL /F3 10.6 Tf .094118 .172549 .243137 rg (Abstract) Tj /F4 10.6 Tf (\227) Tj /F5 10.6 Tf (When a government record comes up for declassification review, the person reading it needs to explain what) Tj T* 0 Tw .21977 Tw (the record supports and what still needs checking. I built a cloud prototype that keeps the original passage, a draft answer) Tj T* 0 Tw .621305 Tw (and the reviewer\222s reasoning together. A reviewer can ask a question, compare the answer with the source and return to) Tj T* 0 Tw 1.23525 Tw (the same work later. This paper uses a fictional example to show why a plausible answer can still leave an important) Tj T* 0 Tw (question open.) Tj T* ET
+BT 1 0 0 1 0 55.9 Tm .613114 Tw 13.3 TL /F3 10.6 Tf .094118 .172549 .243137 rg (Abstract) Tj /F4 10.6 Tf (\227) Tj /F5 10.6 Tf (If a town says it finished a project on time, residents should be able to check that claim while it still matters.) Tj T* 0 Tw .501106 Tw (Timely access to government records helps people hold officials accountable. I built a cloud prototype to help reviewers) Tj T* 0 Tw 3.881882 Tw (prepare records for public release. A reviewer can compare an AI draft with the original passage, explain a) Tj T* 0 Tw .5595 Tw (recommendation and return to the work later. A fictional repair file shows what can go wrong when an answer drops an) Tj T* 0 Tw (important detail.) Tj T* ET
 Q
 Q
 q
 1 0 0 1 46.8 581.3 cm
 q
-BT 1 0 0 1 0 2.5 Tm 12.7 TL /F3 10.2 Tf .094118 .172549 .243137 rg (Index Terms) Tj /F4 10.2 Tf (\227) Tj /F5 10.2 Tf (Cloud computing, document review, declassification, human judgment.) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm 12.7 TL /F3 10.2 Tf .094118 .172549 .243137 rg (Index Terms) Tj /F4 10.2 Tf (\227) Tj /F5 10.2 Tf (Cloud computing, document review, public release, human judgment.) Tj T* ET
 Q
 Q
 BT /F2 10 Tf 12 TL ET
@@ -142,24 +142,24 @@ BT 1 0 0 1 0 41.4 Tm /F5 10.6 Tf 13 TL 11 0 Td .099756 Tw (June 20 is a tempting
 Q
 Q
 q
-1 0 0 1 316 377.8 cm
+1 0 0 1 316 390.8 cm
 q
 .094118 .172549 .243137 rg
-BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 3.46315 Tw (In a declassification review, a date like this might) Tj T* 0 Tw -11 0 Td .31104 Tw (matter if the guidance calls for another look after an event) Tj T* 0 Tw .216044 Tw (takes place. I would need evidence that the event occurred) Tj T* 0 Tw .716075 Tw (before relying on that condition. The reviewer would still) Tj T* 0 Tw 4.8037 Tw (need to consider the whole record and explain the) Tj T* 0 Tw (recommendation.) Tj T* ET
+BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 2.030825 Tw (I could recommend releasing the work order and the) Tj T* 0 Tw -11 0 Td 3.660225 Tw (inspection note if both passed review, even with the) Tj T* 0 Tw 3.705467 Tw (reopening date unresolved. The prototype records my) Tj T* 0 Tw 2.965629 Tw (recommendation and the reasons for it. An authorized) Tj T* 0 Tw (official decides what to release to the public.) Tj T* ET
 Q
 Q
 BT /F2 10 Tf 12 TL ET
 .039216 .196078 .333333 rg
-BT 1 0 0 1 355.025 356.3 Tm (III.  KEEPING THE SOURCE IN VIEW) Tj T* ET
+BT 1 0 0 1 355.025 369.3 Tm (III.  KEEPING THE SOURCE IN VIEW) Tj T* ET
 q
-1 0 0 1 316 283.3 cm
+1 0 0 1 316 296.3 cm
 q
 .094118 .172549 .243137 rg
 BT 1 0 0 1 0 54.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 1.261 Tw (The workspace gives the reviewer a queue of records.) Tj T* 0 Tw -11 0 Td .552582 Tw (In a preview, the reviewer can read a document and ask a) Tj T* 0 Tw 2.964114 Tw (question before taking on the assignment. The answer) Tj T* 0 Tw 2.92485 Tw (comes with the passages selected for that question. A) Tj T* 0 Tw (reviewer can open them and read the surrounding text.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 316 201.8 cm
+1 0 0 1 316 214.8 cm
 q
 .094118 .172549 .243137 rg
 BT 1 0 0 1 0 67.4 Tm /F5 10.6 Tf 13 TL 11 0 Td 3.205286 Tw (I kept the reviewer\222s explanation separate from the) Tj T* 0 Tw -11 0 Td -0.081933 Tw (conversation. In the bridge example, I would want the next) Tj T* 0 Tw .019356 Tw (reader to see why neither date answered the question, even) Tj T* 0 Tw 1.912044 Tw (if the draft sounded convincing. I would also want that) Tj T* 0 Tw .932133 Tw (reader to know exactly which document to look for next.) Tj T* 0 Tw (Figure 1 shows the three steps I had in mind.) Tj T* ET
@@ -225,12 +225,12 @@ endstream
 endobj
 
 13 0 obj
-<</Length 9229>>
+<</Length 9234>>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 BT /F1 9.2 Tf 11.04 TL ET
 .301961 .396078 .470588 rg
-BT 1 0 0 1 46.8 758 Tm (declassify   /   Government records declassification) Tj T* ET
+BT 1 0 0 1 46.8 758 Tm (Public Release Review   /   Government records) Tj T* ET
 BT /F2 8.3 Tf 9.96 TL ET
 .039216 .196078 .333333 rg
 BT 1 0 0 1 498.3352 758 Tm (PUBLIC EDITION) Tj T* ET
@@ -242,7 +242,7 @@ n 46.8 748 m 565.2 748 l S
 n 46.8 48 m 565.2 48 l S
 BT /F1 8.5 Tf 10.2 TL ET
 .301961 .396078 .470588 rg
-BT 1 0 0 1 46.8 31 Tm (declassify   /   Public edition) Tj T* ET
+BT 1 0 0 1 46.8 31 Tm (Public Release Review   /   Public edition) Tj T* ET
 BT /F1 8.5 Tf 10.2 TL ET
 .301961 .396078 .470588 rg
 BT 1 0 0 1 514.6675 31 Tm (Kyle GW) Tj T* ET
@@ -442,7 +442,7 @@ endstream
 endobj
 
 14 0 obj
-<</Title(Government Records Declassification)/Author(Kyle GW)/Subject(A cloud workspace for checking sources and documenting decisions)/Keywords(government records, declassification, cloud computing, document review)>>
+<</Title(Reviewing Government Records for Public Release)/Author(Kyle GW)/Subject(A cloud workspace for checking sources and documenting recommendations)/Keywords(government records, public release, cloud computing, document review)>>
 endobj
 
 15 0 obj
@@ -472,14 +472,14 @@ xref
 0000001051 00000 n 
 0000001132 00000 n 
 0000001191 00000 n 
-0000009655 00000 n 
-0000018936 00000 n 
-0000019172 00000 n 
-0000019241 00000 n 
-0000019352 00000 n 
+0000009614 00000 n 
+0000018900 00000 n 
+0000019152 00000 n 
+0000019221 00000 n 
+0000019332 00000 n 
 
 trailer
 <</Size 18/Info 14 0 R/Root 10 0 R/ID[<1C178198FBDFA51B25995D89D4102043><1C178198FBDFA51B25995D89D4102043>]>>
 startxref
-19473
+19453
 %%EOF
