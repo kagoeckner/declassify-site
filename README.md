@@ -1,8 +1,10 @@
 # declassify
 
-[**Log in to the workspace**](https://kagoeckner.github.io/declassify-site/#login) · [Project overview](https://kagoeckner.github.io/declassify-site/) · [Presentation](https://kagoeckner.github.io/declassify-site/government-records-overview.pdf) · [Paper](https://kagoeckner.github.io/declassify-site/government-records-review.pdf)
+[![Log in to the workspace](docs/login.svg)](https://kagoeckner.github.io/declassify-site/?login=1)
 
-When the workspace is online, select **Log in** in the site header. Sign in with your assigned demo account and choose **Technical walkthrough** to watch the full demonstration. The overview, paper, and slides remain available between sessions.
+[Project overview](https://kagoeckner.github.io/declassify-site/) · [Presentation](https://kagoeckner.github.io/declassify-site/government-records-overview.pdf) · [Paper](https://kagoeckner.github.io/declassify-site/government-records-review.pdf)
+
+When the workspace is online, the button opens the verified sign-in page. You can also select **Log in** in the site header. Sign in with your assigned demo account and choose **Technical walkthrough** to watch the full demonstration. The overview, paper, and slides remain available between sessions.
 
 This prototype helps agencies review government records for public release. The examples show how a reviewer checks an AI draft against the source and documents a recommendation. [Read the slide outline](https://kagoeckner.github.io/declassify-site/slides.html) or [read the paper online](https://kagoeckner.github.io/declassify-site/paper.html) for single-column editions with text descriptions of the graphics.
 

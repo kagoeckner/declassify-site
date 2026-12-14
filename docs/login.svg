@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="46" viewBox="0 0 228 46" role="img" aria-label="Log in to the workspace">
+  <rect x=".5" y=".5" width="227" height="45" rx="7" fill="#162e51" stroke="#7189a5"/>
+  <path d="M18 23h17m-6-6 6 6-6 6m4-16h7v20h-7" stroke="#ffcb52" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="28.5" fill="#fff" font-family="Arial, sans-serif" font-size="14.5" font-weight="bold">Log in to the workspace</text>
+</svg>

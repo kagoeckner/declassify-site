@@ -8,6 +8,9 @@
   const status = document.getElementById("workspace");
   const idle = "Sign-in is available during scheduled sessions with an assigned account.";
   let timer, pending, validUntil = 0;
+  // Only a deliberate click from a repository gets a one-time redirect.
+  // A failed first check leaves the visitor on the overview.
+  let requested = new URLSearchParams(location.search).get("login") === "1";
 
   function display(message, origin = "") {
     link.href = origin ? origin + "/login" : note ? "#session" : "./#session";
@@ -24,6 +27,8 @@
       display(idle);
       return;
     }
+    const openLogin = requested;
+    requested = false;
     const controller = new AbortController();
     pending = controller;
     const timeout = setTimeout(() => controller.abort(), 6000);
@@ -57,6 +62,7 @@
         hour: "numeric", minute: "2-digit", timeZoneName: "short"
       }).format(end);
       display("Open until " + until + ". Use your assigned demo account.", origin);
+      if (openLogin) location.replace(link.href);
       next = Math.min(next, end - Date.now());
     } catch {
       if (pending === controller) {
