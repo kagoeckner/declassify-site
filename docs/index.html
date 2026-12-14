@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="description" content="Help agencies review government records for public release sooner, improve transparency and make it easier for people to hold officials accountable.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Help agencies review government records for public release sooner, improve transparency, and make it easier for people to hold officials accountable.">
   <title>declassify · Reviewing government records for public release</title>
   <script src="access.js" defer></script>
   <link rel="icon" href="mark.svg">
@@ -15,7 +15,10 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap home-header">
     <span class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</span>
-    <a class="button navy login" id="login" href="#session" rel="noreferrer">Demo info</a>
+    <div class="workspace-access">
+      <span id="workspace" role="status"></span>
+      <a class="button navy login" id="login" href="#session" rel="noreferrer">Demo info</a>
+    </div>
   </header>
   <main id="main">
     <div class="hero">
@@ -48,12 +51,12 @@
       <div class="pair resources">
         <article>
           <h3><a href="government-records-overview.pdf">View the cloud computing presentation</a></h3>
-          <p>Trace one request through the AWS deployment. See how the app checks access, calls the model and handles competing requests.</p>
+          <p>Trace one request through the AWS deployment. See how the app checks access, calls the model, and handles competing requests.</p>
           <small>14 slides · PDF &nbsp;·&nbsp; <a href="slides.html">Read the slide outline</a></small>
         </article>
         <article>
           <h3><a href="government-records-review.pdf">Read the cloud computing paper</a></h3>
-          <p>I wrote this optional paper to explain how I built the workspace on AWS. Four diagrams trace a request and show how saved work survives a restart.</p>
+          <p>Four diagrams trace a reviewer’s question through the AWS services and show how saved work survives a restart.</p>
           <small>5 pages · PDF &nbsp;·&nbsp; <a href="paper.html">Read the paper online</a></small>
         </article>
       </div>
@@ -74,6 +77,6 @@
       </section>
     </div>
   </main>
-  <footer class="wrap"><span>declassify · Kyle GW</span></footer>
+  <footer class="wrap"><span>declassify · Kyle GW</span><a href="#login">Back to top</a></footer>
 </body>
 </html>

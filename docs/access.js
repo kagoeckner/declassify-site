@@ -1,29 +1,93 @@
 "use strict";
 
-// Use only the verified HTTPS address within its scheduled session.
-// The static link falls back to the access instructions without JavaScript.
-const login = document.getElementById("login");
-const sessionNote = document.getElementById("session");
-const opens = Date.parse("2026-12-13T09:40:00-05:00");
-const closes = Date.parse("2026-12-13T23:00:00-05:00");
-let updateTimer;
+// A restarted EC2 instance may have a different public IP. Never keep a login
+// URL in a cached page after its verified session ends.
+(() => {
+  const link = document.getElementById("login");
+  const note = document.getElementById("session");
+  const status = document.getElementById("workspace");
+  const idle = "Sign-in is available during scheduled sessions with an assigned account.";
+  let timer, pending, validUntil = 0;
 
-function updateLogin() {
-  clearTimeout(updateTimer);
-  const now = Date.now();
-  const active = now >= opens && now < closes;
-  login.href = active ? "https://44.200.67.246/login" : "#session";
-  login.textContent = active ? "Log in" : "Demo info";
-  sessionNote.hidden = active;
-  if (!active) sessionNote.textContent = "The workspace is closed between scheduled sessions.";
-  if (active) {
-    updateTimer = setTimeout(updateLogin, closes - now);
+  function display(message, origin = "") {
+    link.href = origin ? origin + "/login" : note ? "#session" : "./#session";
+    link.textContent = origin ? "Log in" : "Demo info";
+    if (status) status.textContent = origin ? "Online" : "";
+    if (note) note.textContent = message;
+    if (!origin) validUntil = 0;
   }
-}
 
-// Recheck restored or suspended tabs and links activated near the cutoff.
-window.addEventListener("pageshow", updateLogin);
-document.addEventListener("visibilitychange", updateLogin);
-login.addEventListener("click", updateLogin);
-login.addEventListener("auxclick", updateLogin);
-updateLogin();
+  async function refresh() {
+    clearTimeout(timer);
+    pending?.abort();
+    if (document.hidden) {
+      display(idle);
+      return;
+    }
+    const controller = new AbortController();
+    pending = controller;
+    const timeout = setTimeout(() => controller.abort(), 6000);
+    const options = {
+      credentials: "omit", cache: "no-store", redirect: "error",
+      referrerPolicy: "no-referrer", signal: controller.signal
+    };
+    let next = 60000;
+    try {
+      const config = await fetch("workspace.json", options);
+      if (!config.ok) throw new Error("No session");
+      const { origin, opens, closes } = await config.json();
+      const start = Date.parse(opens), end = Date.parse(closes);
+      if (pending !== controller) return;
+      if (!origin || !(start <= Date.now() && Date.now() < end)) {
+        display(idle);
+        if (start > Date.now()) next = Math.min(next, start - Date.now());
+        return;
+      }
+      const url = new URL(origin);
+      if (url.protocol !== "https:" || url.origin !== origin) throw new Error("Invalid origin");
+      const response = await fetch(origin + "/availability", options);
+      if (!response.ok) throw new Error("Unavailable");
+      const result = await response.json();
+      if (pending !== controller) return;
+      if (result.workspace !== "declassify" || result.available !== true || Date.now() >= end)
+        throw new Error("Unavailable");
+      validUntil = Math.min(end, Date.now() + 75000);
+      const until = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York", weekday: "long", month: "long", day: "numeric",
+        hour: "numeric", minute: "2-digit", timeZoneName: "short"
+      }).format(end);
+      display("Open until " + until + ". Use your assigned demo account.", origin);
+      next = Math.min(next, end - Date.now());
+    } catch {
+      if (pending === controller) {
+        display("The workspace is unavailable. This page checks again automatically.");
+        next = 30000;
+      }
+    } finally {
+      clearTimeout(timeout);
+      if (pending === controller && !document.hidden) {
+        timer = setTimeout(() => {
+          if (Date.now() >= validUntil) display(idle);
+          refresh();
+        }, Math.max(0, next));
+      }
+    }
+  }
+
+  function checkDeadline() {
+    if (validUntil && Date.now() >= validUntil) {
+      display(idle);
+      refresh();
+    }
+  }
+  link.addEventListener("click", checkDeadline);
+  link.addEventListener("auxclick", checkDeadline);
+  document.addEventListener("visibilitychange", refresh);
+  window.addEventListener("pageshow", event => { if (event.persisted) refresh(); });
+  window.addEventListener("online", refresh);
+  window.addEventListener("offline", () => {
+    pending?.abort();
+    display("Reconnect to the internet to check workspace access.");
+  });
+  refresh();
+})();

@@ -4,16 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="description" content="A cloud workspace for checking sources and documenting recommendations. Read how a reviewer checks an AI draft before recommending what to release to the public.">
   <title>Reviewing Government Records for Public Release · declassify</title>
+  <script src="access.js" defer></script>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap">
+  <header class="wrap home-header">
     <a href="./" class="brand"><img src="mark.svg" width="43" height="43" alt="">declassify</a>
+    <div class="workspace-access">
+      <span id="workspace" role="status"></span>
+      <a class="button navy login" id="login" href="./#session" rel="noreferrer">Demo info</a>
+    </div>
   </header>
   <main class="reading" id="main">
     <p class="label">Public edition</p>

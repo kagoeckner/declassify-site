@@ -119,3 +119,19 @@ footer { padding-block: 1.1rem }
   .reading h2, .reading h3, .reading dt { break-after: avoid }
   .reading tr, .reading figure { break-inside: avoid }
 }
+.workspace-access { display: flex; align-items: center; gap: .85rem }
+.workspace-access .login { min-width: 7.5rem }
+#workspace { color: #166248; font-size: .9rem; font-weight: 600 }
+#workspace:not(:empty)::before {
+  content: ""; display: inline-block; width: .53rem; height: .53rem;
+  margin-right: .4rem; border-radius: 50%; background: currentColor; vertical-align: .06em;
+}
+#workspace:empty { display: none }
+#login { scroll-margin-top: 2rem }
+@media (max-width: 28rem) {
+  .workspace-access .login { min-width: 5.9rem }
+  .workspace-access { gap: .55rem }
+}
+@media (max-width: 23rem), print {
+  #workspace { display: none }
+}
